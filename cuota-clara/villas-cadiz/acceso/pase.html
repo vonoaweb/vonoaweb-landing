@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es-MX" data-condominio="villas-cadiz" data-nombre="Villas Cádiz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0F110C">
+<title>Tu pase de entrada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="acceso.css?v=2026120701">
+</head>
+<body>
+<main class="app" id="app"><p class="vacio" style="padding-top:40px">Cargando tu pase…</p></main>
+<script>
+/* El pase que recibe la visita por WhatsApp. El token va después del # para que no llegue
+   a ningún servidor en la dirección (solo se pide al Worker por la API). */
+(function () {
+  var LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  var API = LOCAL ? 'http://127.0.0.1:8787/api/cuota-clara' : '/api/cuota-clara';
+  var DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  var app = document.getElementById('app');
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function fecha(iso) { var p = iso.split('-').map(Number); var d = new Date(Date.UTC(p[0], p[1] - 1, p[2])); return DIAS[d.getUTCDay()] + ' ' + p[2] + ' de ' + MESES[p[1] - 1]; }
+  var t = (location.hash.match(/t=([a-f0-9]{32})/) || [])[1];
+  function error(msg) { app.innerHTML = '<div class="tarjeta" style="margin-top:40px"><h2>No se encontró el pase</h2><p>' + esc(msg) + '</p></div>'; }
+  if (!t) { error('La liga está incompleta. Pídele a quien te invitó que te la mande de nuevo.'); return; }
+  fetch(API + '/acceso/pase/' + t, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    if (!d.pase) { error(d.error || 'Pídele a quien te invitó que te la mande de nuevo.'); return; }
+    var p = d.pase;
+    var cuando = p.tipo === 'servicio'
+      ? 'Los ' + p.dias.map(function (x) { return DIAS[x]; }).join(', ') + ', de ' + p.horaIni + ' a ' + p.horaFin + ' h'
+      : (p.desde === p.hasta ? 'El ' + fecha(p.desde) : 'Del ' + fecha(p.desde) + ' al ' + fecha(p.hasta));
+    var estado = p.estado === 'cancelada' ? '<p class="etiqueta etiqueta--rojo">Cancelado por quien te invitó</p>'
+      : p.estado === 'vencida' ? '<p class="etiqueta etiqueta--rojo">Este pase ya venció</p>'
+      : p.vale ? '<p class="etiqueta etiqueta--verde">Vale hoy</p>'
+      : '<p class="etiqueta etiqueta--ambar">' + esc(p.motivo) + '</p>';
+    var mostrarQR = p.estado !== 'cancelada' && p.estado !== 'vencida';
+    document.title = 'Pase · ' + d.condominio;
+    app.innerHTML =
+      '<header class="barra"><div class="barra__marca"><small>Pase de entrada</small><b>' + esc(d.condominio) + '</b></div></header>' +
+      '<section class="tarjeta">' + estado +
+      '<h1 class="titulo" style="margin-top:10px">' + esc(p.nombre) + '</h1>' +
+      '<p class="sub" style="margin-top:4px">Invitado de la casa ' + esc(p.casa) + '</p>' +
+      (mostrarQR ? '<img class="qr" src="' + API + '/acceso/qr/' + t + '.gif" alt="Código QR para la caseta" width="280" height="280">' +
+        '<div class="folio"><small>Folio</small><b class="mono">' + esc(p.folio) + '</b></div>' : '') +
+      '<dl class="datos"><dt>Cuándo</dt><dd>' + esc(cuando) + '</dd>' +
+      (p.personas > 1 ? '<dt>Personas</dt><dd>' + p.personas + '</dd>' : '') +
+      (p.placas ? '<dt>Placas</dt><dd class="mono">' + esc(p.placas) + '</dd>' : '') + '</dl>' +
+      '</section>' +
+      (mostrarQR ? '<div class="tarjeta tarjeta--tinta"><h2>Al llegar</h2><p>Enséñale este código al guardia de la caseta. Si no se lee, dile el folio. Sube el brillo del celular.</p></div>' : '') +
+      '<p class="pie">Cuota Clara · Vonoa Web</p>';
+  }).catch(function () { error('No hay conexión. Revisa tu internet y vuelve a abrir la liga.'); });
+})();
+</script>
+</body>
+</html>
