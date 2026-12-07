@@ -319,6 +319,7 @@ CC.Nube = (function () {
     arrancar: arrancar,
     listo: function () { return listo; },
     rol: function () { return sesion && sesion.rol; },
+    pedir: function (m, r, c) { return pedir(m, r, c).then(function (d) { revisar(d); return d; }); },
     alPrueba: function (fn) { oyentesPrueba.push(fn); if (prueba) fn(prueba); },
     revisarPrueba: function () {
       return pedir('GET', '/version').then(function (d) { revisar(d); return prueba; }, function () { return prueba; });
