@@ -104,6 +104,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- ── PAGINAS WEB CON IA (busqueda principal en Search Console) ── -->
+  <url>
+    <loc>https://vonoaweb.com/paginas-web-con-ia-guadalajara.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- ── PRECIOS (prioridad alta — intención comercial) ── -->
   <url>
     <loc>https://vonoaweb.com/precios.html</loc>
