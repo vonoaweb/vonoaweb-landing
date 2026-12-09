@@ -7,7 +7,7 @@
   <!-- ── INICIO ── -->
   <url>
     <loc>https://vonoaweb.com/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -23,7 +23,7 @@
   <!-- ── SERVICIOS (prioridad alta — página comercial) ── -->
   <url>
     <loc>https://vonoaweb.com/servicios.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -31,7 +31,7 @@
   <!-- ── PAGINAS DE SERVICIO DEDICADAS ── -->
   <url>
     <loc>https://vonoaweb.com/chatbot-whatsapp-ia.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://vonoaweb.com/seo-local-guadalajara.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -98,6 +98,12 @@
   </url>
   <!-- ── PAGINAS POR CIUDAD ── -->
   <url>
+    <loc>https://vonoaweb.com/paginas-web-zapopan.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vonoaweb.com/paginas-web-puerto-vallarta.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -123,7 +129,7 @@
   <!-- ── PORTAFOLIO (evidencia social) ── -->
   <url>
     <loc>https://vonoaweb.com/portafolio.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
