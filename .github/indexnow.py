@@ -1,15 +1,19 @@
 """Avisa a IndexNow (Bing, y con eso ChatGPT y Copilot) de las paginas que
-cambiaron en un push. Lo llama el workflow despues de publicar.
+cambiaron en un push. Lo llama el workflow despues de cada push y espera a que
+GitHub Pages publique la version nueva antes de avisar.
 
 Uso: python3 .github/indexnow.py <landing|blog> [sha_anterior] [--dry-run]
 """
+import email.utils
 import json
 import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
+from datetime import datetime, timedelta, timezone
 
 KEY = '52228c04413911c45ee983da854c55ef'
 SITES = {
@@ -70,6 +74,61 @@ def blog_urls(files, base):
     return urls
 
 
+def pushed_at():
+    """Hora del push, tomada del evento de GitHub Actions (None fuera de Actions)."""
+    path = os.environ.get('GITHUB_EVENT_PATH')
+    if not path or not os.path.exists(path):
+        return None
+    with open(path, encoding='utf-8') as fh:
+        ts = json.load(fh).get('repository', {}).get('pushed_at')
+    if isinstance(ts, (int, float)):
+        return datetime.fromtimestamp(ts, timezone.utc)
+    if isinstance(ts, str):
+        return datetime.fromisoformat(ts.replace('Z', '+00:00'))
+    return None
+
+
+def live_since(url, since):
+    """True si la URL ya responde 200 y su Last-Modified es posterior a `since`.
+    GitHub Pages les pone a los archivos la hora en que los compila, que
+    siempre es posterior al push."""
+    req = urllib.request.Request(f'{url}?indexnow={int(time.time())}', method='HEAD',
+                                 headers={'User-Agent': 'vonoaweb-indexnow'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            lm = r.headers.get('Last-Modified')
+    except Exception:
+        return False  # 404 (pagina nueva aun no publicada), 5xx o sin red
+    if not lm:
+        return True  # sin fecha no se puede comparar: basta con que exista
+    modified = email.utils.parsedate_to_datetime(lm)
+    if modified.tzinfo is None:
+        modified = modified.replace(tzinfo=timezone.utc)
+    return modified >= since
+
+
+def wait_until_live(urls, since, limit=None, every=20):
+    """El 10-dic-2026 GitHub Pages tardo 10 minutos en publicar y el aviso salio
+    antes de que existiera la pagina nueva. Antes de avisar, se espera a que
+    cada URL ya muestre la version nueva; si en `limit` segundos no pasa, se
+    avisa de todos modos."""
+    if limit is None:
+        limit = int(os.environ.get('INDEXNOW_WAIT_MAX', 1200))
+    t0 = time.monotonic()
+    pending = list(urls)
+    while True:
+        pending = [u for u in pending if not live_since(u, since)]
+        waited = int(time.monotonic() - t0)
+        if not pending:
+            print(f'Publicado: las {len(urls)} URL(s) ya muestran la version nueva ({waited} s).')
+            return True
+        if waited >= limit:
+            print(f'::warning::Tras {waited} s, {len(pending)} URL(s) aun no muestran la version nueva; se avisa de todos modos.')
+            return False
+        print(f'Esperando a GitHub Pages ({waited} s): faltan {len(pending)} URL(s).')
+        time.sleep(every)
+
+
 def main():
     site = sys.argv[1]
     before = next((a for a in sys.argv[2:] if not a.startswith('--')), '')
@@ -87,6 +146,9 @@ def main():
         'urlList': urls[:10000],
     }
     print(f'{len(urls)} URL(s):', *urls, sep='\n  ')
+    since = pushed_at()
+    if since and not dry:
+        wait_until_live(urls, since - timedelta(seconds=60))
     if dry:
         print(json.dumps(payload, indent=2))
         return

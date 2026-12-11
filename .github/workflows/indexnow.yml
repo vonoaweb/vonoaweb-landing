@@ -20,13 +20,13 @@ permissions:
 jobs:
   indexnow:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      # GitHub Pages tarda alrededor de un minuto en publicar: se espera para
-      # que Bing encuentre la version nueva cuando venga a revisar.
-      - name: Esperar a que GitHub Pages publique
-        run: sleep 120
-      - name: Avisar a IndexNow
+      # GitHub Pages tarda de 2 a 10 minutos en publicar. El script revisa cada
+      # 20 s si las paginas ya muestran la version nueva y hasta entonces avisa,
+      # para que Bing la encuentre cuando venga a revisar (espera 20 min maximo).
+      - name: Esperar a que GitHub Pages publique y avisar a IndexNow
         run: python3 .github/indexnow.py landing "${{ github.event.before || inputs.desde }}"
