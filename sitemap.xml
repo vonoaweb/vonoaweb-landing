@@ -7,7 +7,7 @@
   <!-- ── INICIO ── -->
   <url>
     <loc>https://vonoaweb.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,7 +31,7 @@
   <!-- ── PAGINAS DE SERVICIO DEDICADAS ── -->
   <url>
     <loc>https://vonoaweb.com/chatbot-whatsapp-ia.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -121,9 +121,17 @@
   <!-- ── PRECIOS (prioridad alta — intención comercial) ── -->
   <url>
     <loc>https://vonoaweb.com/precios.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+
+  <!-- ── COMPARATIVA DE PRECIOS DE AGENCIAS EN GUADALAJARA ── -->
+  <url>
+    <loc>https://vonoaweb.com/precios-paginas-web-guadalajara.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <!-- ── PORTAFOLIO (evidencia social) ── -->
