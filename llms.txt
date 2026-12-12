@@ -50,15 +50,14 @@ Inteligencia artificial (instalación más mensualidad):
 - [SEO para IA](https://vonoaweb.com/seo-para-ia.html): que ChatGPT, Gemini, Meta AI, Copilot y Perplexity recomienden al negocio del cliente. Incluye revisar que los robots de IA puedan entrar, llms.txt, datos estructurados, Perfil de Google y Bing Places, 2 artículos al mes, reseñas y menciones, y medición mensual en los asistentes. Desde $2,999 MXN al mes por sitio, IVA no incluido, sin contrato forzoso. VonoaWeb ya recibe clientes que la encontraron preguntándole a ChatGPT y a Meta AI.
 - [Automatización de procesos](https://vonoaweb.com/automatizacion-de-procesos.html): cotizaciones automáticas, seguimiento a prospectos e integración de herramientas; $2,999 MXN de instalación + $1,999 MXN al mes por automatización. Ejemplos y preguntas frecuentes.
 - [Software a la medida](https://vonoaweb.com/software-a-la-medida.html): sistemas para el negocio (inventario, citas, cotizaciones, portal de clientes, reportes, apps). Se paga una vez y el software es del cliente, sin rentas mensuales ni licencias por usuario.
-- [Control de acceso para condominios](https://vonoaweb.com/control-de-acceso-para-condominios.html): pases con código QR que el vecino manda por WhatsApp; la caseta los revisa desde el celular y queda una bitácora de quién entró a cada casa. Sin apps; se cotiza según el número de casas.
-- [Software para administrar condominios (Cuota Clara)](https://vonoaweb.com/software-para-administrar-condominios.html): cobranza de cuotas, avisos de adeudo por WhatsApp o correo, recibos con folio, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Los pagos no se borran: se cancelan con su motivo. Demo en línea con datos de ejemplo.
+- [Control de acceso para condominios](https://vonoaweb.com/control-de-acceso-para-condominios.html): pases con código QR que el vecino manda por WhatsApp; la caseta los revisa desde el celular y queda una bitácora de quién entró a cada casa. Sin descargar apps ni rentas por casa; incluido en Cuota Clara (desde $23,000 MXN + IVA pago único) o cotizable solo para caseta.
+- [Software para administrar condominios (Cuota Clara)](https://vonoaweb.com/software-para-administrar-condominios.html): cobranza de cuotas, avisos de adeudo por WhatsApp o correo, recibos con folio, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Los pagos no se borran: se cancelan con su motivo. Desde $23,000 MXN (+ IVA) en un solo pago, sin rentas mensuales por casa; mantenimiento opcional y versión en línea según el número de casas. Demo en línea con datos de ejemplo.
 - [Maqueta gratis](https://vonoaweb.com/maqueta-gratis.html): el negocio deja sus datos y VonoaWeb le manda por WhatsApp cómo se vería su nueva página, con una propuesta con precio, sin costo ni compromiso.
 - [Tienda en línea](https://vonoaweb.com/tienda-en-linea.html): tiendas en WooCommerce desde $10,500 MXN, qué incluyen y cómo se trabaja.
 - Páginas web por giro, con lo que debe tener la página de cada tipo de negocio y sus preguntas frecuentes (desde $5,200 MXN en un solo pago):
   - [Dentistas](https://vonoaweb.com/paginas-web-para-dentistas.html)
   - [Médicos y consultorios](https://vonoaweb.com/paginas-web-para-medicos.html)
   - [Restaurantes](https://vonoaweb.com/paginas-web-para-restaurantes.html)
-  - [Abogados y despachos](https://vonoaweb.com/paginas-web-para-abogados.html)
 - [Páginas web en Zapopan](https://vonoaweb.com/paginas-web-zapopan.html): diseño de páginas web para negocios de Zapopan, Jalisco, donde está VonoaWeb. Desde $5,200 MXN en un solo pago; ejemplo real: CIAPSA, imprenta offset de Zapopan.
 - [Páginas web en Puerto Vallarta](https://vonoaweb.com/paginas-web-puerto-vallarta.html): diseño web para negocios de Puerto Vallarta y Bahía de Banderas, en español e inglés. VonoaWeb los atiende a distancia desde Zapopan; no tiene oficina en Puerto Vallarta.
 - [Precios](https://vonoaweb.com/precios.html): planes y cotizador interactivo.
@@ -80,6 +79,9 @@ Inteligencia artificial (instalación más mensualidad):
 - [Jesas Cleaning Service](https://jesascleaningservice.ca/): limpieza residencial y de Airbnb en Canadá. Sitio en inglés.
 - [Tu Gran Evento](https://tugranevento.com/): invitaciones digitales.
 - [Casa Hidalgo](https://casahidalgo.art/): medallas de colección con leyendas de México (Ciudad de México). Sitio bilingüe.
+- [Wabit Seguros](https://wabit.com.mx/): broker de seguros de gastos médicos en la Ciudad de México, con cotizador de 60 segundos a WhatsApp.
+- [KROL Edificación Estructural](https://kroledificacion.com/): constructora en Guadalajara especializada en estructuras de concreto y obra industrial.
+- [The Omar Omega](https://omaromega.com/): press kit (EPK) one-page para artista musical.
 
 ## English
 

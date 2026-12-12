@@ -13,18 +13,18 @@
 <title>Control de Acceso para Condominios con QR | VonoaWeb</title>
 <link rel="icon" type="image/webp" href="assets/vona-icon-104.webp">
 <link rel="apple-touch-icon" href="assets/vona-icon.webp">
-<meta name="description" content="Pases con QR por WhatsApp, caseta que revisa desde el celular y bitácora de quién entró a cada casa. Para condominios y cotos en Guadalajara y Zapopan, sin apps.">
+<meta name="description" content="Pases con QR por WhatsApp, caseta desde el celular y bitácora por casa. Para condominios y cotos en Guadalajara y México, sin apps ni rentas por casa.">
 <link rel="canonical" href="https://vonoaweb.com/control-de-acceso-para-condominios.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vonoaweb.com/control-de-acceso-para-condominios.html">
 <meta property="og:title" content="Control de Acceso para Condominios con QR | VonoaWeb">
-<meta property="og:description" content="Pases con QR por WhatsApp, caseta que revisa desde el celular y bitácora de quién entró a cada casa. Para condominios y cotos en Guadalajara y Zapopan, sin apps.">
+<meta property="og:description" content="Pases con QR por WhatsApp, caseta desde el celular y bitácora por casa. Para condominios y cotos en Guadalajara y México, sin apps ni rentas por casa.">
 <meta property="og:image" content="https://vonoaweb.com/assets/og-voni.jpg">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="VonoaWeb">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Control de Acceso para Condominios con QR | VonoaWeb">
-<meta name="twitter:description" content="Pases con QR por WhatsApp, caseta que revisa desde el celular y bitácora de quién entró a cada casa. Para condominios y cotos en Guadalajara y Zapopan, sin apps.">
+<meta name="twitter:description" content="Pases con QR por WhatsApp, caseta desde el celular y bitácora por casa. Para condominios y cotos en Guadalajara y México, sin apps ni rentas por casa.">
 <meta name="twitter:image" content="https://vonoaweb.com/assets/og-voni.jpg">
   <link rel="dns-prefetch" href="https://connect.facebook.net">
   <link rel="dns-prefetch" href="https://www.clarity.ms">
@@ -64,14 +64,19 @@
       "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#pagina",
       "url": "https://vonoaweb.com/control-de-acceso-para-condominios.html",
       "name": "Control de Acceso para Condominios con QR | VonoaWeb",
-      "description": "Pases con QR por WhatsApp, caseta que revisa desde el celular y bitácora de quién entró a cada casa. Para condominios y cotos en Guadalajara y Zapopan, sin apps.",
+      "description": "Pases con QR por WhatsApp, caseta desde el celular y bitácora por casa. Para condominios y cotos en Guadalajara y México, sin apps ni rentas por casa.",
       "inLanguage": "es-MX",
       "isPartOf": {
         "@id": "https://vonoaweb.com/#sitio"
       },
-      "about": {
-        "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#servicio"
-      },
+      "about": [
+        {
+          "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#servicio"
+        },
+        {
+          "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#software"
+        }
+      ],
       "breadcrumb": {
         "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#migas"
       }
@@ -111,7 +116,7 @@
       "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#servicio",
       "name": "Control de acceso con QR para condominios",
       "serviceType": "Sistema de control de acceso para condominios",
-      "description": "Pases con QR por WhatsApp, caseta que revisa desde el celular y bitácora de quién entró a cada casa. Para condominios y cotos en Guadalajara y Zapopan, sin apps.",
+      "description": "Pases con QR por WhatsApp, caseta desde el celular y bitácora por casa. Para condominios y cotos en Guadalajara y México, sin apps ni rentas por casa.",
       "provider": {
         "@id": "https://vonoaweb.com/#negocio"
       },
@@ -137,6 +142,19 @@
           "name": "México"
         }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vonoaweb.com/control-de-acceso-para-condominios.html#software",
+      "name": "Control de acceso con QR para condominios (Cuota Clara)",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es-MX",
+      "url": "https://vonoaweb.com/control-de-acceso-para-condominios.html",
+      "description": "Sistema web de control de acceso con pases QR por WhatsApp, validación en caseta desde el celular y bitácora de entradas por casa. Sin descargar apps.",
+      "publisher": {
+        "@id": "https://vonoaweb.com/#negocio"
+      }
     },
     {
       "@type": "FAQPage",
@@ -186,7 +204,7 @@
           "name": "¿Cuánto cuesta?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende del número de casas y de qué partes del sistema vayan a usar. Escríbenos por WhatsApp cuántas casas son y te mandamos la cotización por escrito."
+            "text": "Como parte de Cuota Clara (administración + control de acceso) parte desde $23,000 MXN (+ IVA) en un solo pago, sin rentas mensuales por casa; el hospedaje en línea se cotiza según el número de casas. Si solo necesitas el control de acceso con QR para la caseta, escríbenos por WhatsApp cuántas casas son y te mandamos la cotización por escrito."
           }
         }
       ]
@@ -233,6 +251,7 @@
       border-radius:50%;background:var(--vw-cyan)}
     .nota-ejemplo{text-align:center;font-size:13px;color:var(--fg-muted);margin-top:28px}
     .page-hero h1{text-wrap:balance}
+    .hero-note{margin-top:14px;font-size:14px;color:var(--fg-muted)}
     /* En celular el sitio esconde .svc-detail-vis (alla es un icono decorativo);
        aqui lleva capturas del sistema, asi que se queda visible. */
     @media(max-width:900px){.shots{grid-template-columns:1fr;max-width:360px}
@@ -240,7 +259,7 @@
   </style>
 
 </head>
-<body>
+<body data-wa-msg="Hola, vengo de vonoaweb.com 👋 Me interesa el control de acceso con QR para un condominio. ¿Me pueden enseñar cómo funciona?">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGD4B5F5"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -263,7 +282,7 @@
       <a href="contacto.html">Contacto</a>
     <a class="nav-en" href="/en/" hreflang="en" title="English site">EN</a>
       </div>
-    <a class="cta-sm" href="contacto.html">Cotiza gratis →</a>
+    <a class="cta-sm" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20el%20control%20de%20acceso%20con%20QR%20para%20un%20condominio.%20%C2%BFMe%20pueden%20ense%C3%B1ar%20c%C3%B3mo%20funciona%3F" target="_blank" rel="noopener">Pide una demo →</a>
     <button class="burger" aria-label="Menú" id="burger"><span></span><span></span><span></span></button>
   </nav>
 </header>
@@ -276,7 +295,7 @@
   <a href="https://blog.vonoaweb.com/">Blog</a>
   <a href="contacto.html">Contacto</a>
   <a href="/en/" hreflang="en">English site</a>
-  <a class="cta-mobile" href="contacto.html">Cotiza gratis →</a>
+  <a class="cta-mobile" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20el%20control%20de%20acceso%20con%20QR%20para%20un%20condominio.%20%C2%BFMe%20pueden%20ense%C3%B1ar%20c%C3%B3mo%20funciona%3F" target="_blank" rel="noopener">Pide una demo →</a>
 </div>
 
 <!-- ======= PAGE HERO ======= -->
@@ -286,11 +305,12 @@
   <div class="container">
     <span class="overline">Control de acceso para condominios</span>
     <h1>Control de acceso con QR <span class="g">para tu condominio</span></h1>
-    <p class="lede">El vecino le manda a su visita un pase con código QR por WhatsApp, el guardia lo revisa con el celular de la caseta y la entrada queda anotada. Para condominios y cotos en Guadalajara y Zapopan, sin descargar apps.</p>
+    <p class="lede">El vecino le manda a su visita un pase con código QR por WhatsApp, el guardia lo revisa con el celular de la caseta y la entrada queda anotada. Para condominios y cotos en Guadalajara, Zapopan y todo México, sin descargar apps ni pagar rentas por casa.</p>
     <div class="cta-row" style="justify-content:center;margin-top:28px">
       <a class="btn primary" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20el%20control%20de%20acceso%20con%20QR%20para%20un%20condominio.%20%C2%BFMe%20pueden%20ense%C3%B1ar%20c%C3%B3mo%20funciona%3F" target="_blank" rel="noopener">Pide una demostración →</a>
       <a class="btn ghost" href="#como-funciona">Cómo funciona</a>
     </div>
+    <p class="hero-note">Sin descargar apps · Incluido en Cuota Clara (desde $23,000 pago único) o cotizable solo para caseta</p>
   </div>
 </section>
 
@@ -464,7 +484,7 @@
         </details>
         <details>
           <summary>¿Cuánto cuesta?</summary>
-          <p>Depende del número de casas y de qué partes del sistema vayan a usar. Escríbenos por WhatsApp cuántas casas son y te mandamos la cotización por escrito.</p>
+          <p>Como parte de Cuota Clara (administración + control de acceso) parte desde $23,000 MXN (+ IVA) en un solo pago, sin rentas mensuales por casa; el hospedaje en línea se cotiza según el número de casas. Si solo necesitas el control de acceso con QR para la caseta, escríbenos por WhatsApp cuántas casas son y te mandamos la cotización por escrito.</p>
         </details>
     </div>
   </div>
@@ -546,7 +566,7 @@
 <!-- ======= CHATBOT IA: vive en /vona-chat.js (una sola version para todo el sitio) ======= -->
 <script src="/vona-chat.js?v=2" defer></script>
 
-<script src="site.js?v=4" defer></script>
+<script src="site.js?v=5" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>

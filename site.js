@@ -417,7 +417,8 @@
 (() => {
   if (document.getElementById('wa-fab')) return;
   var WA = '5215644645574';
-  var MSG = 'Hola, vengo de vonoaweb.com 👋 Me interesa una página web. ¿Me pasas información?';
+  var MSG = (document.body && document.body.dataset && document.body.dataset.waMsg) ||
+    'Hola, vengo de vonoaweb.com 👋 Me interesa una página web. ¿Me pasas información?';
   var css = document.createElement('style');
   css.textContent =
     '#wa-fab{position:fixed;left:20px;bottom:20px;z-index:9998;display:flex;align-items:center;gap:9px;' +
