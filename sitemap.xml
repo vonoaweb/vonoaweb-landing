@@ -23,7 +23,7 @@
   <!-- ── SERVICIOS (prioridad alta — página comercial) ── -->
   <url>
     <loc>https://vonoaweb.com/servicios.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,9 +44,23 @@
 
   <url>
     <loc>https://vonoaweb.com/software-a-la-medida.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://vonoaweb.com/control-de-acceso-para-condominios.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://vonoaweb.com/software-para-administrar-condominios.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vonoaweb.com/seo-local-guadalajara.html</loc>

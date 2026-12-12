@@ -1,0 +1,580 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+  <!-- All tracking scripts deferred to end of body for PageSpeed -->
+
+  <noscript><img height="1" width="1" alt="" style="display:none"
+  src="https://www.facebook.com/tr?id=823900389572284&ev=PageView&noscript=1"/></noscript>
+  <!-- Meta Pixel & Clarity deferred to end of body for performance -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1628">
+<title>Software para Administrar Condominios | Cuota Clara · VonoaWeb</title>
+<link rel="icon" type="image/webp" href="assets/vona-icon-104.webp">
+<link rel="apple-touch-icon" href="assets/vona-icon.webp">
+<meta name="description" content="Cuota Clara: cobranza de cuotas, avisos de adeudo por WhatsApp, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Prueba el demo.">
+<link rel="canonical" href="https://vonoaweb.com/software-para-administrar-condominios.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vonoaweb.com/software-para-administrar-condominios.html">
+<meta property="og:title" content="Software para Administrar Condominios | Cuota Clara · VonoaWeb">
+<meta property="og:description" content="Cuota Clara: cobranza de cuotas, avisos de adeudo por WhatsApp, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Prueba el demo.">
+<meta property="og:image" content="https://vonoaweb.com/assets/og-voni.jpg">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="VonoaWeb">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Software para Administrar Condominios | Cuota Clara · VonoaWeb">
+<meta name="twitter:description" content="Cuota Clara: cobranza de cuotas, avisos de adeudo por WhatsApp, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Prueba el demo.">
+<meta name="twitter:image" content="https://vonoaweb.com/assets/og-voni.jpg">
+  <link rel="dns-prefetch" href="https://connect.facebook.net">
+  <link rel="dns-prefetch" href="https://www.clarity.ms">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<style>
+  /* Sora y DM Sans (licencia OFL) servidas desde el propio sitio: en celular se
+     ahorran las dos conexiones a Google Fonts. Son los mismos archivos de Google. */
+  @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/dmsans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/dmsans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+  @font-face{font-family:'Sora';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Sora';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+  /* Respaldo con las medidas de Sora y DM Sans: mientras carga la fuente, el texto ocupa
+     casi lo mismo y la pagina no brinca (CLS). size-adjust medido contra Arial. */
+  @font-face{font-family:'Sora Fallback';font-weight:400 500;src:local('Arial'),local('ArialMT'),local('Helvetica');size-adjust:113%;ascent-override:86%;descent-override:26%;line-gap-override:0%}
+  @font-face{font-family:'Sora Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:108%;ascent-override:90%;descent-override:27%;line-gap-override:0%}
+  @font-face{font-family:'DM Sans Fallback';font-weight:400 500;src:local('Arial'),local('ArialMT'),local('Helvetica');size-adjust:104%;ascent-override:95%;descent-override:30%;line-gap-override:0%}
+  @font-face{font-family:'DM Sans Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:102%;ascent-override:97%;descent-override:30%;line-gap-override:0%}
+</style>
+<link rel="stylesheet" href="styles.css?v=7">
+  <style>
+    /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
+       justa (870px de contenido y el burger entra a los 900). */
+    .nav-en{display:none;color:#B6C2D8;font-size:13px;font-weight:600;
+      letter-spacing:.4px;white-space:nowrap;transition:color .18s}
+    .nav-en:hover{color:#fff}
+    @media(min-width:1000px){.nav-en{display:inline}}
+  </style>
+<!-- Datos estructurados: pagina, migas, el servicio y las preguntas frecuentes
+     (copia exacta de la seccion #preguntas del body). Si cambia una respuesta
+     abajo, cambiarla aqui tambien. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vonoaweb.com/software-para-administrar-condominios.html#pagina",
+      "url": "https://vonoaweb.com/software-para-administrar-condominios.html",
+      "name": "Software para Administrar Condominios | Cuota Clara · VonoaWeb",
+      "description": "Cuota Clara: cobranza de cuotas, avisos de adeudo por WhatsApp, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Prueba el demo.",
+      "inLanguage": "es-MX",
+      "isPartOf": {
+        "@id": "https://vonoaweb.com/#sitio"
+      },
+      "about": {
+        "@id": "https://vonoaweb.com/software-para-administrar-condominios.html#servicio"
+      },
+      "breadcrumb": {
+        "@id": "https://vonoaweb.com/software-para-administrar-condominios.html#migas"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vonoaweb.com/software-para-administrar-condominios.html#migas",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://vonoaweb.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Servicios",
+          "item": "https://vonoaweb.com/servicios.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Software a la medida",
+          "item": "https://vonoaweb.com/software-a-la-medida.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Software para administrar condominios",
+          "item": "https://vonoaweb.com/software-para-administrar-condominios.html"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://vonoaweb.com/software-para-administrar-condominios.html#servicio",
+      "name": "Cuota Clara: software para administrar condominios",
+      "serviceType": "Software para administración de condominios",
+      "description": "Cuota Clara: cobranza de cuotas, avisos de adeudo por WhatsApp, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Prueba el demo.",
+      "provider": {
+        "@id": "https://vonoaweb.com/#negocio"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Guadalajara"
+        },
+        {
+          "@type": "City",
+          "name": "Zapopan"
+        },
+        {
+          "@type": "City",
+          "name": "Tlaquepaque"
+        },
+        {
+          "@type": "City",
+          "name": "Tonalá"
+        },
+        {
+          "@type": "Country",
+          "name": "México"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del número de casas y de si lo van a usar en la computadora de la administración o en línea. Escríbenos por WhatsApp cuántas casas son y te mandamos la cotización por escrito."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede borrar un pago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Un pago mal capturado se cancela con su motivo y el folio se queda a la vista. La bitácora anota quién registró, corrigió o canceló cada cosa, y tampoco se puede borrar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La cuota puede ser distinta en cada casa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Se puede calcular con el porcentaje de indiviso de cada casa o cobrar la misma cuota a todas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los vecinos necesitan descargar una app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. En la versión en línea, los vecinos apartan la cancha o la casa club desde el navegador de su celular."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace facturas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No timbra facturas (CFDI): entrega recibos con folio. Si tu condominio necesita facturar las cuotas, platícanos cómo lo hacen hoy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo probarlo antes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El demo trae un condominio inventado de 120 casas. Lo que hagas ahí se queda en tu navegador y no afecta a nadie."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    /* Preguntas frecuentes: mismo diseno que en index.html. */
+    .faq-list{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+    .faq-list details{background:var(--vw-midnight);border:1px solid var(--border);
+      border-radius:14px;padding:18px 22px;transition:border-color .2s}
+    .faq-list details[open]{border-color:rgba(46,233,185,.28)}
+    .faq-list summary{cursor:pointer;font-family:var(--font-display);font-weight:600;
+      font-size:16px;color:#fff;list-style:none;display:flex;
+      justify-content:space-between;align-items:center;gap:16px}
+    .faq-list summary::-webkit-details-marker{display:none}
+    .faq-list summary::after{content:"+";color:#2EE9B9;font-size:22px;line-height:1;flex:0 0 auto}
+    .faq-list details[open] summary::after{content:"\2013"}
+    .faq-list p{margin-top:12px;font-size:14.5px;line-height:1.65;color:var(--fg-muted)}
+    .faq-list a,.svc-card a.more{color:#1CA0F4}
+    .related{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+    .related a{color:#D4DDEF;padding:14px 18px;border:1px solid var(--border);border-radius:12px;
+      background:rgba(15,32,64,.5);transition:border-color .2s}
+    .related a:hover{border-color:rgba(46,233,185,.4);color:#fff}
+  </style>
+  <style>
+    /* Capturas del demo (datos inventados). */
+    .desk-shot{margin:0 auto;max-width:1100px}
+    .desk-shot + .desk-shot{margin-top:64px}
+    .desk-shot img{display:block;width:100%;height:auto;border-radius:14px;
+      border:1px solid var(--border);background:#fff}
+    .desk-shot figcaption{max-width:720px;margin:0 auto 20px;text-align:center;
+      font-size:15.5px;line-height:1.6;color:var(--fg-muted)}
+    .desk-shot figcaption b{display:block;color:#fff;font-family:var(--font-display);
+      font-size:20px;font-weight:600;margin-bottom:6px}
+    .nota-ejemplo{text-align:center;font-size:13px;color:var(--fg-muted);margin-top:24px}
+    .lista-centrada{max-width:780px;margin:0 auto}
+    .grid-2{max-width:900px;margin:0 auto}
+    .page-hero h1{text-wrap:balance}
+    /* En celular se usa la captura del demo en celular (picture/source). */
+    .desk-shot picture{display:block}
+    @media(max-width:700px){.desk-shot img{max-width:340px;margin:0 auto}}
+  </style>
+
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGD4B5F5"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+
+<header class="site-nav">
+  <nav class="nav container">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 210 210" width="26" height="26" aria-hidden="true"><defs><linearGradient id="lg-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE9B9"/><stop offset="1" stop-color="#1CA0F4"/></linearGradient></defs><path fill="url(#lg-brand)" fill-rule="evenodd" d="M 0 18 L 39 91 L 49 72 L 9 0 L 0 18 Z M 161 72 L 171 91 L 210 18 L 201 0 L 161 72 Z M 63 77 L 72 84 C 89 68 121 68 140 84 L 147 77 C 135 65 121 61 105 61 C 89 61 75 65 63 77 Z M 105 173 L 65 100 L 56 119 L 105 210 L 154 119 L 145 100 L 105 173 Z"/></svg>
+      <span class="wm">VONOA<em>WEB</em></span>
+    </a>
+    <div class="links">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html" class="active">Servicios</a>
+      <a href="portafolio.html">Portafolio</a>
+      <a href="precios.html">Precios</a>
+      <a href="https://blog.vonoaweb.com/">Blog</a>
+      <a href="contacto.html">Contacto</a>
+    <a class="nav-en" href="/en/" hreflang="en" title="English site">EN</a>
+      </div>
+    <a class="cta-sm" href="contacto.html">Cotiza gratis →</a>
+    <button class="burger" aria-label="Menú" id="burger"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Inicio</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="servicios.html">Servicios</a>
+  <a href="portafolio.html">Portafolio</a>
+  <a href="precios.html">Precios</a>
+  <a href="https://blog.vonoaweb.com/">Blog</a>
+  <a href="contacto.html">Contacto</a>
+  <a href="/en/" hreflang="en">English site</a>
+  <a class="cta-mobile" href="contacto.html">Cotiza gratis →</a>
+</div>
+
+<!-- ======= PAGE HERO ======= -->
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="overline">Software para administrar condominios</span>
+    <h1>Las cuentas del condominio, <span class="g">claras para todos</span></h1>
+    <p class="lede">Cuota Clara junta la cobranza, los gastos, los recibos, las reservas y los avisos en un solo sistema. Ningún pago se borra y cada movimiento queda con folio, listo para la asamblea.</p>
+    <div class="cta-row" style="justify-content:center;margin-top:28px">
+      <a class="btn primary" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20Cuota%20Clara%20para%20administrar%20un%20condominio.%20%C2%BFMe%20pueden%20ense%C3%B1ar%20c%C3%B3mo%20funciona%3F" target="_blank" rel="noopener">Pide una demostración →</a>
+      <a class="btn ghost" href="https://vonoaweb.github.io/cuota-clara/" target="_blank" rel="noopener">Ver el demo</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="panel">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">El panel</span>
+      <h2>Lo importante del mes, en una pantalla</h2>
+      <p class="lede-sec">Cuánto hay en el banco y en la caja chica, cuánto se cobró, quién falta de pagar y en qué se fue el dinero.</p>
+    </div>
+    <figure class="desk-shot">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/condominios/condominios-panel-cel.webp" width="600" height="1000">
+        <img src="assets/condominios/condominios-panel.webp" width="1440" height="907" loading="lazy" decoding="async" alt="Panel de Cuota Clara: accesos rápidos para registrar pagos y egresos, aviso de casas que no han pagado, saldo de banco y caja chica, cobrado del mes, por cobrar y en qué se fue el dinero">
+      </picture>
+    </figure>
+    <p class="nota-ejemplo">Pantallas del demo de Cuota Clara: el condominio, los vecinos y los importes son inventados.</p>
+  </div>
+</section>
+
+<section class="section alt" id="recorrido">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">Recorrido</span>
+      <h2>Así se ve por dentro</h2>
+    </div>
+    <figure class="desk-shot">
+      <figcaption><b>Cobranza del mes</b>Lo esperado, lo cobrado y lo que falta, con el estado de cada casa: pagado, pendiente, adelantado o vencido.</figcaption>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/condominios/condominios-cobranza-cel.webp" width="600" height="1000">
+        <img src="assets/condominios/condominios-cobranza.webp" width="1440" height="907" loading="lazy" decoding="async" alt="Cobranza de diciembre: esperado del mes, cobrado, por cobrar y cartera vencida, y la lista de casas con su cargo, lo pagado, el saldo y su estado">
+      </picture>
+    </figure>
+    <figure class="desk-shot">
+      <figcaption><b>Recibos firmados</b>Cuando se paga en efectivo, quien recibe el dinero firma con el dedo en la pantalla. Cada recibo lleva folio y se baja en PDF.</figcaption>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/condominios/condominios-recibos-cel.webp" width="600" height="1000">
+        <img src="assets/condominios/condominios-recibos.webp" width="1440" height="907" loading="lazy" decoding="async" alt="Recibos de egreso del mes con folio, fecha, categoría, la firma de quien recibió el dinero y la cantidad entregada">
+      </picture>
+    </figure>
+    <figure class="desk-shot">
+      <figcaption><b>Cierre del mes</b>Lo presupuestado contra lo real en cada concepto, para imprimir o copiar el resumen. Si cambia la administración, el acta de entrega-recepción sale con los saldos, el último folio de cada serie y lo pendiente.</figcaption>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/condominios/condominios-cierre-cel.webp" width="600" height="1000">
+        <img src="assets/condominios/condominios-cierre.webp" width="1440" height="907" loading="lazy" decoding="async" alt="Cierre financiero del mes: ingresos por cuotas y cada gasto con lo presupuestado, lo real y la diferencia">
+      </picture>
+    </figure>
+    <figure class="desk-shot">
+      <figcaption><b>Reservas</b>La cancha y la casa club por día y hora, con su agenda para imprimir. Si el reglamento lo pide, no deja apartar a quien tenga meses de adeudo.</figcaption>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/condominios/condominios-reservas-cel.webp" width="600" height="1000">
+        <img src="assets/condominios/condominios-reservas.webp" width="1440" height="1244" loading="lazy" decoding="async" alt="Agenda de reservas del sábado: cancha de pádel y casa club por hora, con las horas apartadas por número de casa y las libres">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="incluye">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">También incluye</span>
+      <h2>Lo que una administración usa cada semana</h2>
+    </div>
+    <div class="grid-3">
+        <article class="svc-card">
+          <h3>Avisos por WhatsApp o correo</h3>
+          <p>A quien debe, el mensaje ya va escrito con su saldo: solo lo mandas. Y comunicados para todos por correo, con plantillas.</p>
+        </article>
+        <article class="svc-card">
+          <h3>Banco y caja chica</h3>
+          <p>El saldo del banco y de la caja chica, y un conteo rápido para ver si el efectivo cuadra.</p>
+        </article>
+        <article class="svc-card">
+          <h3>Adelantos y anualidad</h3>
+          <p>Quien paga varios meses o el año completo queda registrado, con los meses de regalo que decidan dar.</p>
+        </article>
+        <article class="svc-card">
+          <h3>Historial de cada casa</h3>
+          <p>Su estado de cuenta para imprimir, sus pagos y notas de lo que se habló con el vecino.</p>
+        </article>
+        <article class="svc-card">
+          <h3>Reglamento y expediente</h3>
+          <p>El reglamento con buscador y los documentos del condominio a la mano: escrituras, actas y pólizas.</p>
+        </article>
+        <article class="svc-card">
+          <h3>Control de acceso</h3>
+          <p>Pases con QR para las visitas, revisión en la caseta y bitácora de entradas. <a class="more" href="control-de-acceso-para-condominios.html">Ver cómo funciona →</a></p>
+        </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="revisar">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">Cuentas que se pueden revisar</span>
+      <h2>Que nadie tenga que confiar a ciegas</h2>
+      <p class="lede-sec">Todo lo que se registra deja rastro, para que el comité lo pueda revisar sin depender de la palabra de nadie.</p>
+    </div>
+    <ul class="ben-list lista-centrada">
+      <li><span><b>Los pagos no se borran:</b> uno mal capturado se cancela con su motivo y el folio se queda a la vista.</span></li>
+      <li><span><b>Bitácora de movimientos:</b> anota quién registró, corrigió o canceló cada cosa, y tampoco se puede borrar.</span></li>
+      <li><span><b>Cada quien con su usuario:</b> quien deja el cargo se da de baja y su nombre queda en la bitácora con todo lo que hizo. Solo el comité agrega usuarios o pone contraseñas nuevas.</span></li>
+      <li><span><b>Entrega-recepción:</b> el acta sale del sistema para que la firmen quien entrega, quien recibe y el comité.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="formas">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">Dos formas de usarlo</span>
+      <h2>En la oficina o en línea</h2>
+    </div>
+    <div class="grid-2">
+        <article class="svc-card">
+          <h3>En la computadora de la administración</h3>
+          <p>Se instala en la computadora de la oficina. La información se queda ahí mismo, con un respaldo diario.</p>
+        </article>
+        <article class="svc-card">
+          <h3>En línea</h3>
+          <p>La administración entra desde cualquier computadora o celular, los vecinos apartan la cancha o la casa club desde su celular y se puede sumar el control de acceso en la caseta.</p>
+        </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="demo">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">Pruébalo</span>
+      <h2>Ábrelo con un condominio de ejemplo</h2>
+      <p class="lede-sec">El demo trae 120 casas con vecinos e importes inventados. Registra un pago, revisa la cobranza o mándate un aviso de prueba a tu WhatsApp; lo que hagas se queda en tu navegador.</p>
+    </div>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn primary" href="https://vonoaweb.github.io/cuota-clara/" target="_blank" rel="noopener">Abrir el demo →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="preguntas">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">Preguntas frecuentes</span>
+      <h2>Sobre Cuota Clara</h2>
+    </div>
+    <div class="faq-list">
+        <details>
+          <summary>¿Cuánto cuesta?</summary>
+          <p>Depende del número de casas y de si lo van a usar en la computadora de la administración o en línea. Escríbenos por WhatsApp cuántas casas son y te mandamos la cotización por escrito.</p>
+        </details>
+        <details>
+          <summary>¿Se puede borrar un pago?</summary>
+          <p>No. Un pago mal capturado se cancela con su motivo y el folio se queda a la vista. La bitácora anota quién registró, corrigió o canceló cada cosa, y tampoco se puede borrar.</p>
+        </details>
+        <details>
+          <summary>¿La cuota puede ser distinta en cada casa?</summary>
+          <p>Sí. Se puede calcular con el porcentaje de indiviso de cada casa o cobrar la misma cuota a todas.</p>
+        </details>
+        <details>
+          <summary>¿Los vecinos necesitan descargar una app?</summary>
+          <p>No. En la versión en línea, los vecinos apartan la cancha o la casa club desde el navegador de su celular.</p>
+        </details>
+        <details>
+          <summary>¿Hace facturas?</summary>
+          <p>No timbra facturas (CFDI): entrega recibos con folio. Si tu condominio necesita facturar las cuotas, platícanos cómo lo hacen hoy.</p>
+        </details>
+        <details>
+          <summary>¿Puedo probarlo antes?</summary>
+          <p>Sí. El demo trae un condominio inventado de 120 casas. Lo que hagas ahí se queda en tu navegador y no afecta a nadie.</p>
+        </details>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="relacionados">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">También te puede interesar</span>
+      <h2>Más sistemas para tu operación</h2>
+    </div>
+    <div class="related">
+      <a href="control-de-acceso-para-condominios.html">Control de acceso con QR para condominios →</a>
+      <a href="software-a-la-medida.html">Software a la medida, sin rentas →</a>
+      <a href="automatizacion-de-procesos.html">Automatización de procesos →</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-band-inner">
+    <div>
+      <span class="overline">¿Cuántas casas tiene tu condominio?</span>
+      <h2>Te enseñamos Cuota Clara funcionando</h2>
+      <p>Con datos de ejemplo, por WhatsApp y sin compromiso.</p>
+    </div>
+    <a class="btn primary big" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20Cuota%20Clara%20para%20administrar%20un%20condominio.%20%C2%BFMe%20pueden%20ense%C3%B1ar%20c%C3%B3mo%20funciona%3F" target="_blank" rel="noopener">Pide una demostración →</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <svg viewBox="0 0 210 210" width="36" height="36" aria-hidden="true"><defs><linearGradient id="lg-foot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE9B9"/><stop offset="1" stop-color="#1CA0F4"/></linearGradient></defs><path fill="url(#lg-foot)" fill-rule="evenodd" d="M 0 18 L 39 91 L 49 72 L 9 0 L 0 18 Z M 161 72 L 171 91 L 210 18 L 201 0 L 161 72 Z M 63 77 L 72 84 C 89 68 121 68 140 84 L 147 77 C 135 65 121 61 105 61 C 89 61 75 65 63 77 Z M 105 173 L 65 100 L 56 119 L 105 210 L 154 119 L 145 100 L 105 173 Z"/></svg>
+        <div>
+          <div class="wm">VONOA<em>WEB</em></div>
+          <p>Diseño web con estrategia para hacer crecer tu marca en México.</p>
+        </div>
+      </div>
+      <div class="f-cols">
+        <div>
+          <span class="overline">Servicios</span>
+          <a href="servicios.html">Diseño web</a>
+          <a href="paginas-web-con-ia-guadalajara.html">Páginas web con IA</a>
+          <a href="maqueta-gratis.html">Maqueta gratis</a>
+          <a href="tienda-en-linea.html">Tiendas en línea</a>
+          <a href="chatbot-whatsapp-ia.html">Chatbots con IA</a>
+          <a href="automatizacion-de-procesos.html">Automatización</a>
+          <a href="seo-local-guadalajara.html">Marketing + SEO</a>
+          <a href="seo-para-ia.html">SEO para IA</a>
+          <a href="software-a-la-medida.html">Software a la medida</a>
+        </div>
+        <div>
+          <span class="overline">Empresa</span>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="portafolio.html">Portafolio</a>
+          <a href="https://blog.vonoaweb.com/">Blog</a>
+          <a href="https://blog.vonoaweb.com/tags/">Temas del blog</a>
+          <a href="contacto.html">Contacto</a>
+        <a href="/en/" hreflang="en">English site</a>
+          </div>
+        <div>
+          <span class="overline">Legal</span>
+          <a href="aviso-privacidad.html">Aviso de privacidad</a>
+          <a href="terminos-condiciones.html">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© 2026 VonoaWeb · Zapopan, Jalisco · MX</span>
+      <span><!--email_off-->hola@vonoaweb.com<!--/email_off--></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ======= CHATBOT IA: vive en /vona-chat.js (una sola version para todo el sitio) ======= -->
+<script src="/vona-chat.js?v=2" defer></script>
+
+<script src="site.js?v=4" defer></script>
+
+  <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
+  <script>
+  (function(){
+    var loaded=false;
+    function loadTracking(){
+      if(loaded)return;loaded=true;
+      // GTM
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-WGD4B5F5');
+      // GA4
+      var gs=document.createElement('script');gs.async=true;
+      gs.src='https://www.googletagmanager.com/gtag/js?id=G-3KN5E8EFG2';
+      document.head.appendChild(gs);
+      window.dataLayer=window.dataLayer||[];
+      // gtag debe ser global: declarado con "function" dentro de este IIFE
+      // queda en scope local y ninguna conversion de Ads llega a dispararse.
+      window.gtag=window.gtag||function(){dataLayer.push(arguments);};
+      gtag('js',new Date());gtag('config','G-3KN5E8EFG2');gtag('config','AW-10804436682');
+      // Meta Pixel
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init','823900389572284');fbq('track','PageView');
+      // Clarity
+      (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window,document,"clarity","script","saa39f5odh");
+    }
+    var events=['scroll','click','touchstart','mousemove','keydown'];
+    events.forEach(function(e){document.addEventListener(e,loadTracking,{once:true,passive:true});});
+    setTimeout(loadTracking,3000);
+  })();
+  </script>
+</body>
+</html>
