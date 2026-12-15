@@ -312,7 +312,7 @@
       const svcVal = val('[name=service]');
       const payload = {
         access_key: WEB3_KEY,
-        // El servicio en el asunto distingue en la bandeja, p. ej. las maquetas gratis
+        // El servicio en el asunto distingue en la bandeja, p. ej. el video-diagnóstico gratis
         subject: 'Nueva solicitud desde VonoaWeb' + (svcVal ? ' · ' + svcVal : ''),
         from_name: 'VonoaWeb Contacto',
         replyto: val('[name=email]'),
@@ -421,8 +421,8 @@
           form.innerHTML = `
             <div class="check">✓</div>
             <h3 style="font-family:var(--font-display);font-size:24px;margin-bottom:10px;">¡Gracias, ${name}!</h3>
-            <p style="color:var(--fg-muted);font-size:14px;">${payload.servicio === 'Maqueta gratis'
-              ? 'Recibimos tus datos. Revisaremos tu negocio y te contactaremos por WhatsApp en menos de 24 horas hábiles.'
+            <p style="color:var(--fg-muted);font-size:14px;">${/diagn[oó]stico/i.test(payload.servicio || '')
+              ? 'Recibimos tus datos. Auditaremos tu Google Maps, visibilidad en ChatGPT y WhatsApp y te enviaremos tu video-diagnóstico de 5 min en menos de 24 horas hábiles.'
               : 'Recibimos tu mensaje. Fernando o Karina te escriben en menos de 24 horas hábiles.'}</p>
           `;
         } else {

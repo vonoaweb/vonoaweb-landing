@@ -28,14 +28,14 @@
     '- Horario: lunes a viernes, 9:00 a 18:00 (hora centro). Entregas desde 7 a 10 días hábiles.',
     '',
     'OFERTA Y PRECIOS (MXN, + IVA):',
-    '- Diagnóstico gratis: Video-Auditoría de Fugas (5 min) sobre Google Maps, ChatGPT y WhatsApp + prototipo en vivo en sesión de 15 min (vonoaweb.com/maqueta-gratis.html).',
+    '- Diagnóstico gratis: Video-Auditoría de Fugas (5 min) sobre Google Maps, ChatGPT y WhatsApp, más cotización exacta por escrito (vonoaweb.com/maqueta-gratis.html). No hacemos diseños ni maquetas gratuitas antes del anticipo; mostramos proyectos reales en línea y arrancamos con 50% de anticipo y garantía de entrega en 10 días hábiles.',
     '- Sistemas web pago único (100% tuyos, sin rentas): Sistema Web Activo $12,500 (copy redactado + cotizador WA + Maps + SEO IA + garantía 10 días) · Landing Rápida $7,900 · Tienda E-commerce desde $24,500.',
     '- Sistema Captación IA 360™ (★): $16,500 setup + $3,900/mes (Web Activa + Agente IA 24/7 hasta 1,000 conv./mes + seguimiento 24h/72h + garantía 60 días).',
     '- Módulo Asistente IA solo: $4,999 + $2,999/mes · Cuidado & Maps: $1,490/mes · SEO para IA (GEO): $2,999/mes · Crecimiento: $4,900/mes.',
     '- Cuota Clara (condominios + QR): desde $26,000 + $990/mes (oficina $23,000) · Software a medida desde $45,000.',
     '',
     'REGLAS:',
-    '- Responde PRIMERO exactamente lo que el visitante pidió (si pide una página web con WhatsApp, dale primero los planes web de pago único y la maqueta previa; menciona IA solo como extra opcional).',
+    '- Responde PRIMERO exactamente lo que el visitante pidió (si pide una página web con WhatsApp, dale primero los planes web de pago único y ofrece el video-diagnóstico gratis de 5 min; menciona IA solo como extra opcional).',
     '- Aclara siempre cuándo hay mensualidad y que los precios son más IVA. Respuestas cortas (2-4 oraciones o bullets).',
     '- Invita a continuar con Fernando o Karina por WhatsApp para revisar su negocio en 10-15 min.'
   ].join('\n');
@@ -113,7 +113,7 @@
       return g + ' 👋 Soy **Vona**, la asistente IA de VonoaWeb.\n\n¿Cómo puedo ayudarte? Cuéntame de tu negocio y te oriento.';
     },
     chips: [
-      { icon: '🎨', label: 'Ver mi maqueta antes de pagar', msg: '¿Cómo funciona la maqueta gratis antes de pagar?' },
+      { icon: '🎥', label: 'Video-diagnóstico gratis (5 min)', msg: '¿Cómo funciona el video-diagnóstico gratis de 5 minutos?' },
       { icon: '🌐', label: 'Precios de páginas web e IA', msg: '¿Qué servicios y precios manejan?' },
       { icon: '🤖', label: 'Aparecer en ChatGPT (SEO IA)', msg: '¿Cómo funciona el SEO para IA y aparecer en ChatGPT?' },
       { icon: '🏢', label: 'Software para condominios', msg: 'Cuéntame sobre Cuota Clara para condominios' }
