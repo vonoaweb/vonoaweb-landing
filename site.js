@@ -171,66 +171,108 @@
   const burger = document.getElementById('burger');
   const mobileMenu = document.getElementById('mobile-menu');
   if (burger && mobileMenu) {
-    burger.addEventListener('click', () => {
-      const open = mobileMenu.classList.toggle('open');
+    function setMenu(open) {
+      mobileMenu.classList.toggle('open', open);
       burger.classList.toggle('active', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.classList.toggle('menu-open', open);
       document.body.style.overflow = open ? 'hidden' : '';
-    });
-    mobileMenu.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        burger.classList.remove('active');
-        document.body.style.overflow = '';
-      });
+    }
+    burger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
     });
   }
 
-  // ── Scroll Reveal ──
+  // ── Scroll Reveal (rapido, seguro en mobile y en saltos por #ancla) ──
   const reveals = document.querySelectorAll('.reveal');
   if (reveals.length) {
-    const revealObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('visible');
-          revealObs.unobserve(e.target);
-        }
+    function revealVisibleNow() {
+      const vh = window.innerHeight || 800;
+      reveals.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 120) el.classList.add('visible');
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    reveals.forEach(el => revealObs.observe(el));
+    }
+    if ('IntersectionObserver' in window) {
+      const revealObs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            revealObs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+      reveals.forEach(el => revealObs.observe(el));
+    } else {
+      reveals.forEach(el => el.classList.add('visible'));
+    }
+    revealVisibleNow();
+    window.addEventListener('hashchange', () => setTimeout(revealVisibleNow, 50));
+    setTimeout(revealVisibleNow, 650);
   }
 
-  // ── Counter Animation ──
+  // ── Counter Animation (rapida, respeta <small> y prefers-reduced-motion) ──
   const statNums = document.querySelectorAll('.stat .num');
-  if (statNums.length) {
+  if (statNums.length && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
     const counterObs = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (!e.isIntersecting) return;
         const el = e.target;
-        const text = el.textContent.trim();
-        // Extract number from text like "+80", "98", "<18d" — skip if number is embedded mid-text
-        const match = text.match(/[\+<]?(\d+)/);
-        if (!match || match.index > 1) return;
-        const target = parseInt(match[1], 10);
-        const sign = match[0].match(/^[\+<]/) ? match[0][0] : '';
-        const prefix = text.slice(0, match.index) + sign;
-        const suffix = text.slice(match.index + match[0].length);
-        let current = 0;
-        const duration = 1200;
+        const smallEl = el.querySelector('small');
+        const smallHTML = smallEl ? smallEl.outerHTML : '';
+        const text = (smallEl ? el.textContent.replace(smallEl.textContent, '') : el.textContent).trim();
+        const match = text.match(/^([\+<]?)(\d+)(.*)$/);
+        if (!match) { counterObs.unobserve(el); return; }
+        const prefix = match[1] || '';
+        const target = parseInt(match[2], 10);
+        const suffix = (match[3] || '') + smallHTML;
+        const duration = 480;
         const start = performance.now();
         function tick(now) {
-          const elapsed = now - start;
-          const progress = Math.min(elapsed / duration, 1);
+          const progress = Math.min((now - start) / duration, 1);
           const ease = 1 - Math.pow(1 - progress, 3);
-          current = Math.round(target * ease);
-          el.innerHTML = prefix + current + suffix;
+          el.innerHTML = prefix + Math.round(target * ease) + suffix;
           if (progress < 1) requestAnimationFrame(tick);
         }
         requestAnimationFrame(tick);
         counterObs.unobserve(el);
       });
-    }, { threshold: 0.5 });
+    }, { threshold: 0.1 });
     statNums.forEach(el => counterObs.observe(el));
   }
+
+  // ── Pre-seleccion de plan al hacer clic en botones de precios hacia #contacto ──
+  function preselectPlan(planName, serviceVal, budgetVal) {
+    const formEl = document.getElementById('contact-form');
+    if (!formEl) return;
+    const svc = formEl.querySelector('[name=service]');
+    const bud = formEl.querySelector('[name=budget]');
+    const msg = formEl.querySelector('[name=msg]');
+    if (svc && serviceVal) {
+      for (const opt of svc.options) {
+        if (opt.text.toLowerCase().includes(serviceVal.toLowerCase())) { svc.value = opt.value; break; }
+      }
+    }
+    if (bud && budgetVal) {
+      for (const opt of bud.options) {
+        if (opt.text.toLowerCase().includes(budgetVal.toLowerCase())) { bud.value = opt.value; break; }
+      }
+    }
+    if (msg && planName && !msg.value.trim()) {
+      msg.value = 'Me interesa el plan ' + planName + '. Quisiera revisar mi negocio con ustedes.';
+    }
+  }
+  document.addEventListener('click', e => {
+    const btn = e.target.closest && e.target.closest('a[data-plan]');
+    if (!btn) return;
+    preselectPlan(btn.dataset.plan, btn.dataset.service || '', btn.dataset.budget || '');
+  });
+  try {
+    const qs = new URLSearchParams(location.search);
+    if (qs.get('plan')) preselectPlan(qs.get('plan'), qs.get('service') || '', qs.get('budget') || '');
+  } catch (e) {}
 
   // ── Captcha checkbox ──
   let captchaOk = false;
@@ -265,24 +307,26 @@
       btn.disabled = true;
       btn.textContent = 'Enviando…';
 
+      const val = (sel) => (form.querySelector(sel)?.value || '').trim();
+      const escHtml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const svcVal = val('[name=service]');
       const payload = {
         access_key: WEB3_KEY,
         // El servicio en el asunto distingue en la bandeja, p. ej. las maquetas gratis
-        subject: 'Nueva solicitud desde VonoaWeb' + (form.querySelector('[name=service]').value ? ' · ' + form.querySelector('[name=service]').value : ''),
+        subject: 'Nueva solicitud desde VonoaWeb' + (svcVal ? ' · ' + svcVal : ''),
         from_name: 'VonoaWeb Contacto',
-        replyto: form.querySelector('[name=email]').value,
-        name:    form.querySelector('[name=name]').value,
-        email:   form.querySelector('[name=email]').value,
-        negocio: form.querySelector('[name=biz]').value,
-        servicio:form.querySelector('[name=service]').value,
-        presupuesto: form.querySelector('[name=budget]')?.value || '',
-        mensaje: form.querySelector('[name=msg]').value,
+        replyto: val('[name=email]'),
+        name:    val('[name=name]'),
+        email:   val('[name=email]'),
+        negocio: val('[name=biz]'),
+        servicio: svcVal,
+        presupuesto: val('[name=budget]'),
+        mensaje: val('[name=msg]'),
         // Opcionales: solo los tiene el formulario de maqueta-gratis.html
-        whatsapp: form.querySelector('[name=phone]')?.value || '',
-        sitio_actual: form.querySelector('[name=site]')?.value || '',
-        // Como llego el cliente (ChatGPT, la IA de Meta, Google...): para medir
-        // cuantos prospectos mandan las IA, que el analitico no siempre distingue
-        como_nos_encontro: form.querySelector('[name=fuente]')?.value || ''
+        whatsapp: val('[name=phone]'),
+        sitio_actual: val('[name=site]'),
+        // Como llego el cliente (ChatGPT, la IA de Meta, Google...)
+        como_nos_encontro: val('[name=fuente]')
       };
       if (!payload.whatsapp) delete payload.whatsapp;
       if (!payload.sitio_actual) delete payload.sitio_actual;
@@ -368,18 +412,18 @@
             fbq('track', 'Lead', { content_name: payload.servicio || 'contacto_general' });
           }
           if (typeof gtag === 'function') {
-            gtag('event', 'generate_lead', { servicio: payload.servicio || '' });
-            // Google Ads conversion "Contacto WhatsApp" (primary) — a form submit is a contact lead too
+            gtag('event', 'generate_lead', { servicio: payload.servicio || '', presupuesto: payload.presupuesto || '' });
+            // TODO Google Ads: cuando crees la etiqueta exclusiva "Formulario enviado", reemplaza el send_to de abajo.
             gtag('event', 'conversion', { send_to: 'AW-10804436682/0icSCKGEqtUcEMq9-p8o' });
           }
-          const name = payload.name || 'amigo';
+          const name = escHtml(payload.name || 'amigo');
           form.classList.add('sent');
           form.innerHTML = `
             <div class="check">✓</div>
             <h3 style="font-family:var(--font-display);font-size:24px;margin-bottom:10px;">¡Gracias, ${name}!</h3>
             <p style="color:var(--fg-muted);font-size:14px;">${payload.servicio === 'Maqueta gratis'
-              ? 'Recibimos tus datos. Te mandamos tu maqueta por WhatsApp en 2 días hábiles.'
-              : 'Recibimos tu mensaje. Te escribimos en menos de 24 horas.'}</p>
+              ? 'Recibimos tus datos. Revisaremos tu negocio y te contactaremos por WhatsApp en menos de 24 horas hábiles.'
+              : 'Recibimos tu mensaje. Fernando o Karina te escriben en menos de 24 horas hábiles.'}</p>
           `;
         } else {
           planB();
@@ -405,40 +449,47 @@
     );
     if (!a) return;
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: 'whatsapp_click', source: 'site_link' });
-    if (typeof gtag === 'function') {
-      gtag('event', 'whatsapp_click', { source: 'site_link' });
-      // Google Ads conversion "Contacto WhatsApp" (primary) — fires when a visitor taps any WhatsApp link
-      gtag('event', 'conversion', { send_to: 'AW-10804436682/0icSCKGEqtUcEMq9-p8o' });
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    const source = a.id === 'wa-fab' ? 'wa_fab' : 'site_link';
+    window.dataLayer.push({ event: 'whatsapp_click', source });
+    if (typeof fbq === 'function') {
+      fbq('track', 'Contact', { content_name: source });
+    }
+    window.gtag('event', 'whatsapp_click', { source });
+    // Evita contaminar Smart Bidding con toques accidentales en el boton flotante;
+    // solo dispara conversion Ads en botones comerciales explicitos del contenido.
+    if (source !== 'wa_fab') {
+      window.gtag('event', 'conversion', { send_to: 'AW-10804436682/0icSCKGEqtUcEMq9-p8o' });
     }
   }, true);
 })();
 
 /* ── Sticky WhatsApp button (all pages) ──
-   Always-visible green WhatsApp CTA so any visitor has a one-tap path to message
-   a human. Bottom-left to avoid the Vona chatbot launcher (bottom-right). Its
-   wa.me click is picked up by the whatsapp_click tracker above, so it counts
-   toward the WhatsApp conversion automatically. */
+   En el Hero (portada) aparece despues de bajar 220px para no tapar la prueba social;
+   en paginas internas aparece de inmediato y se oculta al abrir el menu o el chat. */
 (() => {
   if (document.getElementById('wa-fab')) return;
   var WA = '5215644645574';
   var MSG = (document.body && document.body.dataset && document.body.dataset.waMsg) ||
     'Hola, vengo de vonoaweb.com 👋 Me interesa una página web. ¿Me pasas información?';
+  var hasHero = !!document.querySelector('.hero');
   var css = document.createElement('style');
   css.textContent =
-    '#wa-fab{position:fixed;left:20px;bottom:20px;z-index:9998;display:flex;align-items:center;gap:9px;' +
-    'background:#25D366;color:#fff;text-decoration:none;padding:12px 18px 12px 13px;border-radius:50px;' +
-    'font-family:inherit;font-weight:700;font-size:15px;line-height:1;box-shadow:0 6px 20px rgba(37,211,102,.45);' +
-    'transition:transform .2s ease,box-shadow .2s ease;animation:waPulse 2.6s infinite}' +
+    '#wa-fab{position:fixed;left:20px;bottom:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9998;display:flex;align-items:center;gap:9px;' +
+    'background:#25D366;color:#fff;text-decoration:none;padding:11px 17px 11px 12px;border-radius:50px;' +
+    'font-family:inherit;font-weight:700;font-size:14px;line-height:1;box-shadow:0 6px 20px rgba(37,211,102,.42);' +
+    'transition:opacity .22s ease,transform .22s ease,box-shadow .2s ease;animation:waPulse 2.6s infinite}' +
+    '#wa-fab.fab-hidden{opacity:0;pointer-events:none;transform:translateY(14px)}' +
     '#wa-fab:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,211,102,.6)}' +
-    '#wa-fab svg{width:26px;height:26px;flex:0 0 auto}' +
-    '@keyframes waPulse{0%{box-shadow:0 6px 20px rgba(37,211,102,.45),0 0 0 0 rgba(37,211,102,.5)}' +
-    '70%{box-shadow:0 6px 20px rgba(37,211,102,.45),0 0 0 14px rgba(37,211,102,0)}' +
-    '100%{box-shadow:0 6px 20px rgba(37,211,102,.45),0 0 0 0 rgba(37,211,102,0)}}' +
-    '@media(max-width:600px){#wa-fab span{display:none}#wa-fab{padding:14px;border-radius:50%}}';
+    '#wa-fab svg{width:24px;height:24px;flex:0 0 auto}' +
+    '@keyframes waPulse{0%{box-shadow:0 6px 20px rgba(37,211,102,.42),0 0 0 0 rgba(37,211,102,.45)}' +
+    '70%{box-shadow:0 6px 20px rgba(37,211,102,.42),0 0 0 12px rgba(37,211,102,0)}' +
+    '100%{box-shadow:0 6px 20px rgba(37,211,102,.42),0 0 0 0 rgba(37,211,102,0)}}' +
+    '@media(max-width:600px){#wa-fab span{display:none}#wa-fab{left:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:13px;border-radius:50%}}';
   document.head.appendChild(css);
   var a = document.createElement('a');
   a.id = 'wa-fab';
+  if (hasHero && window.scrollY < 220) a.className = 'fab-hidden';
   a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(MSG);
   a.target = '_blank';
   a.rel = 'noopener noreferrer';
@@ -446,4 +497,9 @@
   a.innerHTML = '<svg viewBox="0 0 32 32" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.5 2 7.8L.4 31.6l8.1-2.1a15.4 15.4 0 0 0 7.5 1.9c8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.7 12.7 0 0 1-2-6.8C3.2 8.8 8.9 3.2 16 3.2c3.4 0 6.6 1.3 9 3.7a12.6 12.6 0 0 1 3.7 9c0 7.1-5.7 12.8-12.7 12.8zm7-9.5c-.4-.2-2.3-1.1-2.6-1.3-.3-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.4 3.6 1.5 3.8c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/></svg>' +
     '<span>Escríbenos</span>';
   document.body.appendChild(a);
+  if (hasHero) {
+    window.addEventListener('scroll', function () {
+      a.classList.toggle('fab-hidden', window.scrollY < 220);
+    }, { passive: true });
+  }
 })();

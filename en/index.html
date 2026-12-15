@@ -51,18 +51,21 @@
   <link rel="preload" as="image" href="../assets/voni-cut-800.webp"
     imagesrcset="../assets/voni-cut-400.webp 400w, ../assets/voni-cut-800.webp 800w" imagesizes="380px"
     media="(min-width: 901px)">
-  <link rel="stylesheet" href="../styles.css?v=7">
+  <link rel="stylesheet" href="../styles.css?v=10">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": "https://vonoaweb.com/#negocio",
     "name": "VonoaWeb",
     "alternateName": ["Vonoa Web", "Vonoa"],
-    "description": "Web design studio building fast small-business websites with built-in AI chat assistants. Based in Mexico, working US business hours.",
+    "description": "Nearshore web design and AI studio building fast small-business websites with built-in bilingual AI chat assistants. Based in Mexico, working US Central Time.",
     "url": "https://vonoaweb.com/en/",
     "logo": "https://vonoaweb.com/assets/vona-icon.webp",
     "image": "https://vonoaweb.com/assets/og-en.jpg",
     "email": "hola@vonoaweb.com",
+    "telephone": "+52-56-4464-5574",
     "inLanguage": ["en", "es"],
     "address": {
       "@type": "PostalAddress",
@@ -77,7 +80,7 @@
       {"@type": "Country", "name": "Canada"},
       {"@type": "Country", "name": "Mexico"}
     ],
-    "priceRange": "$900 - $10,000 USD",
+    "priceRange": "$2,500 - $15,000 USD",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Web design and AI services",
@@ -233,10 +236,9 @@
         <a href="#process">Process</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
-        <a href="/" hreflang="es-MX" class="en-hide-sm" title="Ver el sitio en espa&ntilde;ol">ES</a>
       </div>
       <a class="cta-sm" href="#contact">Get a free quote &rarr;</a>
-      <button class="burger" aria-label="Menu" id="burger"><span></span><span></span><span></span></button>
+      <button class="burger" aria-label="Menu" aria-expanded="false" id="burger"><span></span><span></span><span></span></button>
     </nav>
   </header>
 
@@ -248,7 +250,6 @@
     <a href="#process">Process</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
-    <a href="/" hreflang="es-MX">Ver en espa&ntilde;ol</a>
     <a class="cta-mobile" href="#contact">Get a free quote &rarr;</a>
   </div>
 
@@ -263,19 +264,19 @@
     <div class="container hero-inner" id="hero-content">
       <div class="hero-text">
         <span class="chip"
-          style="display:inline-block;margin-bottom:24px;padding:8px 18px;border-radius:30px;border:1px solid rgba(46,233,185,.3);background:rgba(46,233,185,.1);color:var(--vw-cyan);font-size:13px;font-weight:600;letter-spacing:.5px;">&#9889; WEB DESIGN + AI ASSISTANTS FOR SMALL BUSINESS</span>
-        <h1>A website that keeps selling while you're <span class="g">busy running the business</span></h1>
-        <p class="lede">Fast, modern sites with a built-in AI assistant that answers customers and captures leads 24/7 &mdash; so the 9pm question doesn't turn into a lost job.<br><b>Websites from $900. Site + AI assistant from $2,900.</b></p>
+          style="display:inline-block;margin-bottom:24px;padding:8px 18px;border-radius:30px;border:1px solid rgba(46,233,185,.3);background:rgba(46,233,185,.1);color:var(--vw-cyan);font-size:13px;font-weight:600;letter-spacing:.5px;">&#9889; NEARSHORE CONVERSION WEB &amp; AI STUDIO · US CENTRAL TIME</span>
+        <h1>Turn local searches and 9 PM inquiries into <span class="g">pre-qualified jobs on your calendar</span></h1>
+        <p class="lede">Senior nearshore web &amp; AI studio working US Central Time. We engineer fast conversion sites + bilingual AI lead qualifiers &mdash; backed by 11 years of UX craft (including a 10,000-SKU catalog for Grupo Urrea). <b>100% code ownership, live in 14 days guaranteed.</b></p>
         <div class="cta-row">
-          <a class="btn primary" href="#contact">Get a free quote &rarr;</a>
-          <a class="btn ghost" href="#pricing">See pricing</a>
+          <a class="btn primary" href="#contact">Book a 15-min teardown &rarr;</a>
+          <a class="btn ghost" href="#roi-en">Calculate missed revenue</a>
         </div>
         <div class="trust">
           <div
             style="text-align:left;background:rgba(15,32,64,.6);border:1px solid var(--border);border-radius:12px;padding:16px;font-size:13px;color:var(--fg-muted);line-height:1.6;margin-top:16px;max-width:480px;">
             <strong style="color:#fff;display:block;margin-bottom:8px;font-size:14px;">Real clients in the US, Canada
               and Mexico</strong>
-            Live sites for Ye6 Otay (San Diego, CA), Jesas Cleaning Service (Canada), LuBlend, CIAPSA and more.<br>
+            Live sites for Ye6 Otay (San Diego, CA), Jesas Cleaning Service (Canada), Casa Hidalgo (3D Bilingual), KROL and Wabit.<br>
             <a href="#work" style="color:#1CA0F4;text-decoration:none;">See the work &rarr;</a>
             &nbsp;&middot;&nbsp;
             <a href="https://maps.app.goo.gl/Y2wPEb7ftgD3ym1R8" target="_blank" rel="noopener"
@@ -294,7 +295,7 @@
             <div class="vono-wrap">
               <img src="../assets/voni-cut-800.webp"
                 srcset="../assets/voni-cut-400.webp 400w, ../assets/voni-cut-800.webp 800w" sizes="380px"
-                class="vono-img" alt="Vona, the VonoaWeb AI assistant" width="400" height="400" loading="lazy" decoding="async">
+                class="vono-img" alt="Vona, the VonoaWeb AI assistant" width="400" height="400" loading="eager" fetchpriority="high" decoding="async">
               <div class="vono-sparkle s1">&#10024;</div>
               <div class="vono-sparkle s2">&#10024;</div>
             </div>
@@ -476,15 +477,92 @@
           bank transfer, PayPal or Wise.</p>
       </div>
       <div class="benefits-vis">
-        <div class="vono-stage small">
-          <div class="vono-shadow"></div>
-          <div class="vono-wrap">
-            <img src="../assets/robot_chatgpt-800.webp"
-              srcset="../assets/robot_chatgpt-400.webp 400w, ../assets/robot_chatgpt-800.webp 800w"
-              sizes="(max-width: 900px) 80vw, 400px" decoding="async"
-              class="vono-img" alt="AI assistant at work" width="400" height="400"
-              loading="lazy" style="border-radius:50%;object-fit:cover;transform:scale(1.1);">
+        <div style="width:100%;max-width:480px;background:var(--vw-midnight);border:1px solid rgba(46,233,185,.25);border-radius:18px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.45)">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:12px;color:var(--fg-muted)">
+            <span style="color:var(--vw-cyan);font-weight:600;letter-spacing:.08em;text-transform:uppercase">Bilingual 3D Craft · Live Site</span>
+            <span>Casa Hidalgo</span>
           </div>
+          <a href="https://casahidalgo.art/en/" target="_blank" rel="noopener" style="display:block;border-radius:12px;overflow:hidden;border:1px solid var(--border)">
+            <img src="../assets/casahidalgo-1.webp" alt="Casa Hidalgo bilingual website with 3D collectible medals" loading="lazy" decoding="async" width="720" height="450" style="width:100%;height:auto;display:block">
+          </a>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px">
+            <div style="background:rgba(7,15,33,.65);border:1px solid var(--border);border-radius:10px;padding:10px 12px">
+              <div style="font-size:11px;color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em">Time zone</div>
+              <div style="font-family:var(--font-display);font-size:17px;font-weight:700;color:#2EE9B9;margin-top:2px">US Central Time</div>
+            </div>
+            <div style="background:rgba(7,15,33,.65);border:1px solid var(--border);border-radius:10px;padding:10px 12px">
+              <div style="font-size:11px;color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em">Ownership</div>
+              <div style="font-family:var(--font-display);font-size:17px;font-weight:700;color:#fff;margin-top:2px">100% yours</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= INTERACTIVE ROI CALCULATOR (USD) ======= -->
+  <section class="section" id="roi-en" data-roi-calc data-currency="USD" data-plan-monthly="495">
+    <div class="container">
+      <div class="section-head">
+        <span class="overline">Live ROI Estimator · Zero-Leak Capture System™</span>
+        <h2>How much are missed after-hours inquiries <span class="g">costing you every month</span>?</h2>
+        <p class="lede-sec">Adjust the sliders to your real numbers. Prospects who wait more than 15 minutes usually book the first competitor who answers.</p>
+      </div>
+      <div class="roi-grid">
+        <div class="roi-card">
+          <div class="roi-field">
+            <div class="roi-field-top">
+              <label for="roi-msgs-en">Inbound inquiries / quote requests per month</label>
+              <span class="roi-field-val" data-out-msgs>60</span>
+            </div>
+            <input id="roi-msgs-en" class="roi-range" type="range" min="15" max="300" step="5" value="60" data-roi-msgs>
+            <div class="roi-scale"><span>15/mo</span><span>150/mo</span><span>300/mo</span></div>
+          </div>
+
+          <div class="roi-field">
+            <div class="roi-field-top">
+              <label for="roi-ticket-en">Average job or client value</label>
+              <span class="roi-field-val" data-out-ticket>$1,200 USD</span>
+            </div>
+            <input id="roi-ticket-en" class="roi-range" type="range" min="300" max="15000" step="100" value="1200" data-roi-ticket>
+            <div class="roi-scale"><span>$300</span><span>$7,500</span><span>$15,000</span></div>
+          </div>
+
+          <div class="roi-field">
+            <div class="roi-field-top">
+              <label for="roi-miss-en">% arriving after hours or waiting &gt;15 min</label>
+              <span class="roi-field-val" data-out-miss>35%</span>
+            </div>
+            <input id="roi-miss-en" class="roi-range" type="range" min="10" max="70" step="5" value="35" data-roi-miss>
+            <div class="roi-scale"><span>10%</span><span>40%</span><span>70%</span></div>
+          </div>
+
+          <p class="small" style="margin-top:auto">Conservative model: assumes only 22% of delayed leads (<strong style="color:#E6EDF9" data-out-cold>21 leads/mo</strong>) convert when answered in under 30 seconds.</p>
+        </div>
+
+        <div class="roi-card roi-result">
+          <div class="roi-kpi-main">
+            <div class="roi-kpi-lbl">Estimated monthly revenue left on the table</div>
+            <div class="roi-kpi-num" data-out-month>$6,000 USD</div>
+            <div class="roi-kpi-sub">That is <strong data-out-year>$72,000 USD</strong> per year going to faster competitors.</div>
+          </div>
+
+          <div class="roi-bars">
+            <div class="roi-bar-row">
+              <div class="roi-bar-head"><span>Estimated revenue at risk / mo</span><strong data-out-month>$6,000 USD</strong></div>
+              <div class="roi-bar-track"><div class="roi-bar-fill loss" data-bar-loss style="width:100%"></div></div>
+            </div>
+            <div class="roi-bar-row">
+              <div class="roi-bar-head"><span>AI Receptionist monthly care</span><strong style="color:#2EE9B9">$495 USD/mo</strong></div>
+              <div class="roi-bar-track"><div class="roi-bar-fill cost" data-bar-cost style="width:12%"></div></div>
+            </div>
+          </div>
+
+          <div class="roi-payback">
+            At your average job size, the system pays for itself with <strong data-out-clients>1 recovered job/mo</strong>.
+          </div>
+
+          <a class="btn primary full" data-roi-cta href="#contact">Stop the leak · Book 15-min teardown &rarr;</a>
         </div>
       </div>
     </div>
@@ -495,61 +573,79 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="overline">Pricing</span>
-        <h2>Straightforward pricing, in US dollars</h2>
-        <p class="lede-sec">Fixed scope, fixed price, agreed before anything starts. No hourly surprises.</p>
+        <h2>Straightforward nearshore pricing, <span class="g">in US dollars</span></h2>
+        <p class="lede-sec">Fixed scope, fixed price, 14-day launch guarantee, and 100% code &amp; domain ownership.</p>
       </div>
       <div class="grid-3 plans">
 
         <article class="plan">
-          <span class="overline">Starter Site</span>
-          <div class="psub">For a business that needs to exist online, properly, and fast.</div>
-          <div class="price"><span class="cur">$</span><span class="num">900</span><span class="unit">USD</span></div>
+          <span class="overline">Conversion Website Sprint</span>
+          <div class="psub">A fast, custom-built conversion site &mdash; with English copywriting drafted for you from a 30-min call.</div>
+          <div class="price"><span class="cur">$</span><span class="num">2,500</span><span class="unit">USD one-time</span></div>
           <ul>
-            <li>Up to 3 pages</li>
-            <li>Custom mobile-first design</li>
-            <li>Contact form and click-to-call</li>
-            <li>Basic SEO and Google Analytics</li>
-            <li>Launch in about 1&ndash;2 weeks</li>
+            <li>Up to 6 custom mobile-first pages</li>
+            <li><b>Done-for-you copywriting</b> from a 30-min interview</li>
+            <li>Interactive 60-second quote qualifier</li>
+            <li>Local SEO + AI Search (<code>llms.txt</code> &amp; Schema)</li>
+            <li><b>14-day launch guarantee</b> (or $100/day credit)</li>
           </ul>
-          <a class="btn ghost full" href="#contact">Start here &rarr;</a>
+          <a class="btn ghost full" href="#contact">Book 15-min teardown &rarr;</a>
         </article>
 
         <article class="plan hot">
-          <span class="badge" style="background:#2EE9B9;color:#07102a;">&#9733; Most popular</span>
-          <span class="overline">Site + AI Assistant</span>
-          <div class="psub">The one that pays for itself: a real site plus an assistant answering around the clock.</div>
-          <div class="price" style="margin-bottom:4px;"><span class="cur">$</span><span class="num">2,900</span><span
+          <span class="badge" style="background:#2EE9B9;color:#07102a;">&#9733; Most popular · Zero-Leak</span>
+          <span class="overline">Site + Bilingual AI Receptionist</span>
+          <div class="psub">A conversion site plus an EN/ES AI qualifier answering web &amp; WhatsApp/SMS inquiries 24/7.</div>
+          <div class="price" style="margin-bottom:4px;"><span class="cur">$</span><span class="num">4,500</span><span
               class="unit">USD setup</span></div>
-          <div style="font-size:16px;color:#2EE9B9;font-weight:600;margin-bottom:20px;">+ $299 USD / month</div>
+          <div style="font-size:16px;color:#2EE9B9;font-weight:600;margin-bottom:20px;">+ $495 USD / month &middot; Cancel anytime</div>
           <ul>
-            <li><b>Everything in Business Site</b></li>
-            <li><b>AI assistant on site + WhatsApp</b></li>
-            <li>Trained on your services and pricing</li>
-            <li>Lead capture and qualification</li>
-            <li>Hosting, updates and monitoring included</li>
+            <li><b>Everything in Conversion Website Sprint</b></li>
+            <li><b>24/7 Bilingual AI Qualifier (EN/ES)</b> on Web + WhatsApp/SMS</li>
+            <li>Calendar &amp; CRM booking + automated follow-up</li>
+            <li>Managed hosting, updates &amp; monthly optimization</li>
+            <li><b>60-day performance guarantee</b></li>
           </ul>
-          <a class="btn primary full" href="#contact">Get a free quote &rarr;</a>
+          <a class="btn primary full" href="#contact">Get a free 15-min teardown &rarr;</a>
         </article>
 
         <article class="plan">
-          <span class="overline">Business Site</span>
-          <div class="psub">For an established business with services, locations and a story to tell.</div>
-          <div class="price"><span class="cur">$</span><span class="num">1,800</span><span class="unit">USD</span></div>
+          <span class="overline">E-commerce, Custom Apps &amp; Retainers</span>
+          <div class="psub">For custom portals, WooCommerce/Shopify builds, or ongoing Local &amp; AI Search (GEO) growth.</div>
+          <div class="price" style="margin-bottom:4px;"><span class="cur">From $</span><span class="num" style="font-size:40px">7,500</span><span class="unit">USD</span></div>
+          <div style="font-size:14px;color:var(--fg-muted);margin-bottom:20px;">Care &amp; SEO Retainers: $650&ndash;$1,250 USD/mo</div>
           <ul>
-            <li>Up to 8 pages</li>
-            <li>Copywriting drafted for you</li>
-            <li>Blog or news section, ready to use</li>
-            <li>Local SEO and Google Business Profile</li>
-            <li>Speed and Core Web Vitals tuning</li>
+            <li>Custom Shopify / WooCommerce storefronts</li>
+            <li>Dealer portals, quote engines &amp; internal dashboards</li>
+            <li>Direct access to senior builder (US Central Time)</li>
+            <li>Fixed-scope milestone roadmap before build</li>
+            <li>100% code, repository &amp; login ownership</li>
           </ul>
-          <a class="btn ghost full" href="#contact">Start here &rarr;</a>
+          <a class="btn ghost full" href="#contact">Discuss your scope &rarr;</a>
         </article>
 
       </div>
-      <p class="en-note" style="text-align:center;margin-top:28px;">
-        E-commerce, custom web apps and ongoing retainers are quoted per project &mdash;
-        <a href="#contact" style="color:#2EE9B9;">tell us what you need</a>.
-        Prices in USD and exclude domain and third-party fees.
+
+      <div class="guarantee-grid">
+        <div class="g-card">
+          <span class="g-tag">Guarantee 01 · Speed</span>
+          <h3>14-Day Launch Guarantee</h3>
+          <p>Live within 14 business days of our kickoff interview &mdash; or we credit $100 USD for every extra business day.</p>
+        </div>
+        <div class="g-card">
+          <span class="g-tag">Guarantee 02 · Performance</span>
+          <h3>60-Day AI Performance Guarantee</h3>
+          <p>If your bilingual AI qualifier doesn't respond faster and capture more vetted leads within 60 days, month 3 is on us while we tune it.</p>
+        </div>
+        <div class="g-card">
+          <span class="g-tag">Guarantee 03 · Ownership</span>
+          <h3>100% Ownership, Zero Lock-In</h3>
+          <p>Your domain, code, and logins stay in your name from day one. Card, wire, PayPal, or Wise accepted.</p>
+        </div>
+      </div>
+
+      <p class="en-note" style="text-align:center;margin-top:24px;">
+        Prices in USD and exclude domain registration and third-party ad spend. 50% upfront, 50% at launch.
       </p>
     </div>
   </section>
@@ -638,26 +734,22 @@
       </div>
 
       <div class="grid-4 portfolio-thumbs" style="margin-top:24px;">
-        <div class="mini"><img src="../assets/ciapsa-1.webp" alt="CIAPSA commercial printing" loading="lazy" width="720" height="450"></div>
-        <div class="mini"><img src="../assets/desazolve-1.webp" alt="Desazolves de la Costa sanitation services" loading="lazy" width="720" height="450"></div>
-        <div class="mini"><img src="../assets/pipas-1.webp" alt="Pipas de la Costa water delivery" loading="lazy" width="720" height="450"></div>
-        <div class="mini"><img src="../assets/urrea-web-1.webp" alt="Urrea Online e-commerce platform" loading="lazy" width="720" height="450"></div>
+        <a class="mini" href="https://casahidalgo.art/en/" target="_blank" rel="noopener"><img src="../assets/casahidalgo-1.webp" alt="Casa Hidalgo bilingual 3D website" loading="lazy" width="720" height="450"></a>
+        <a class="mini" href="https://ciapsa.com/" target="_blank" rel="noopener"><img src="../assets/ciapsa-1.webp" alt="CIAPSA commercial printing" loading="lazy" width="720" height="450"></a>
+        <a class="mini" href="https://pipasdelacosta.com/" target="_blank" rel="noopener"><img src="../assets/pipas-1.webp" alt="Pipas de la Costa water delivery" loading="lazy" width="720" height="450"></a>
+        <a class="mini" href="#contact"><img src="../assets/krol-1.webp" alt="KROL Structural Construction website" loading="lazy" width="720" height="450"></a>
       </div>
 
       <p class="en-note" style="text-align:center;margin-top:20px;">
-        Also shipped: <a href="https://ciapsa.com/" target="_blank" rel="noopener" style="color:#2EE9B9;">CIAPSA</a>
+        Also shipped: <a href="https://casahidalgo.art/en/" target="_blank" rel="noopener" style="color:#2EE9B9;">Casa Hidalgo</a>
+        (bilingual site with 3D Blender animation) &middot;
+        <a href="https://ciapsa.com/" target="_blank" rel="noopener" style="color:#2EE9B9;">CIAPSA</a>
         (commercial printing) &middot;
-        <a href="https://casahidalgo.art/en/" target="_blank" rel="noopener" style="color:#2EE9B9;">Casa Hidalgo</a>
-        (bilingual site for collectible silver and copper medals, with 3D animation) &middot;
-        <a href="https://desazolvesdelacosta.com/" target="_blank" rel="noopener" style="color:#2EE9B9;">Desazolves de la Costa</a>
-        (24/7 sanitation call-outs) &middot;
-        <a href="https://pipasdelacosta.com/" target="_blank" rel="noopener" style="color:#2EE9B9;">Pipas de la Costa</a>
-        (water delivery) &middot;
+        <strong>KROL</strong> (structural construction) &middot;
+        <strong>Wabit Insurance</strong> (60-second quote engine) &middot;
         <a href="https://reciclajedelacosta.com/" target="_blank" rel="noopener" style="color:#2EE9B9;">Reciclaje de la Costa</a>
-        (waste management, clients include Coca-Cola and Office Depot) &middot;
-        Fundaci&oacute;n BDW
-        (nonprofit) &middot; plus a 10,000-SKU dealer store and a native iOS/Android app for
-        <strong>Grupo Urrea</strong>, used by 3,000+ dealers.
+        (industrial waste management, clients include Coca-Cola and Office Depot) &middot;
+        plus UX/UI experience on a 10,000-SKU dealer catalog &amp; native iOS/Android app for <strong>Grupo Urrea</strong> (3,000+ dealers).
       </p>
 
       <div class="portfolio-cta">
@@ -1029,10 +1121,12 @@
     <span>Get a free quote</span>
   </a>
 
+  <script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};</script>
   <!-- ======= CHATBOT IA: vive en /vona-chat.js (una sola version para todo el sitio) ======= -->
-  <script src="/vona-chat.js?v=2" defer></script>
+  <script src="/vona-chat.js?v=4" defer></script>
 
-  <script src="../site.js?v=6" defer></script>
+  <script src="../site.js?v=7" defer></script>
+  <script src="../roi-calc.js?v=2" defer></script>
 
   <script>
     /* ── Captcha + contact form (English) ───────────────────────────

@@ -20,50 +20,24 @@
   var WA_NUM = '5215644645574';
 
   var SYS_ES = [
-    'Eres Vona, el agente IA de VonoaWeb, agencia de diseño web e inteligencia artificial en Zapopan, Jalisco, México. Ayudas a PyMEs y emprendedores a entender cómo VonoaWeb puede mejorar su presencia digital con IA, y los guías hacia una consulta gratuita con un asesor humano de nuestro equipo.',
+    'Eres Vona, la asistente IA de VonoaWeb, estudio de diseño web, inteligencia artificial y software a la medida en Zapopan, Jalisco, México. Ayudas a dueños de negocio a elegir la mejor opción y los conectas por WhatsApp con Fernando o Karina de nuestro equipo.',
     '',
     'SOBRE VONOAWEB:',
-    '- Agencia de diseño web e inteligencia artificial para PYMES en Guadalajara (Zapopan, Jalisco)',
-    '- Combinamos diseño web profesional + chatbots IA + automatización de procesos',
-    '- Sitios de clientes en línea: Ye6 Otay (logística, San Diego), Jesas Cleaning Service (limpieza, Canadá), CIAPSA (impresión), Fundación BDW, LuBlend (tienda en línea), Reciclaje de la Costa y el rediseño del e-commerce farmacéutico Azul de Metileno. No inventes otros clientes ni cifras de resultados',
-    '- Horario: lunes a viernes, de 9:00 a 18:00 (hora del centro de México). Entregas desde 7 días',
+    '- Estudio en Zapopan / Guadalajara con +10 años en UX/UI e ingeniería web (Fernando González, Robert Lint y Karina Cruz).',
+    '- Proyectos reales: Casa Hidalgo (bilingüe 3D), Wabit Seguros (cotizador 60s), KROL Edificación, CIAPSA, LuBlend, Reciclaje y Pipas de la Costa, Ye6 Otay (San Diego) y Jesas Cleaning Service (Canadá). No inventes clientes ni cifras.',
+    '- Horario: lunes a viernes, 9:00 a 18:00 (hora centro). Entregas desde 7 a 10 días hábiles.',
     '',
-    'PLANES DE IA (nuestro diferenciador):',
-    '- Asistente IA: Setup $4,999 + $2,999/mes — Chatbot IA en WhatsApp + Web, atención 24/7, calificación de leads',
-    '- Transformación IA ★ (recomendado): Setup $5,999 + $3,999/mes — Web optimizada + Chatbot IA + 1 automatización',
-    '- Escala Automática: Setup $9,999 + $6,999/mes — Todo lo anterior + hasta 3 automatizaciones + marketing inteligente',
+    'OFERTA Y PRECIOS (MXN, + IVA):',
+    '- Diagnóstico gratis: Video-Auditoría de Fugas (5 min) sobre Google Maps, ChatGPT y WhatsApp + prototipo en vivo en sesión de 15 min (vonoaweb.com/maqueta-gratis.html).',
+    '- Sistemas web pago único (100% tuyos, sin rentas): Sistema Web Activo $12,500 (copy redactado + cotizador WA + Maps + SEO IA + garantía 10 días) · Landing Rápida $7,900 · Tienda E-commerce desde $24,500.',
+    '- Sistema Captación IA 360™ (★): $16,500 setup + $3,900/mes (Web Activa + Agente IA 24/7 hasta 1,000 conv./mes + seguimiento 24h/72h + garantía 60 días).',
+    '- Módulo Asistente IA solo: $4,999 + $2,999/mes · Cuidado & Maps: $1,490/mes · SEO para IA (GEO): $2,999/mes · Crecimiento: $4,900/mes.',
+    '- Cuota Clara (condominios + QR): desde $26,000 + $990/mes (oficina $23,000) · Software a medida desde $45,000.',
     '',
-    'PLANES DE DISEÑO WEB (pago único):',
-    '- Plan Impulso: $5,200 MXN — hasta 3 secciones, responsivo, SEO básico',
-    '- Presencia Pro: $7,400 MXN — hasta 6 secciones, animaciones, integración redes',
-    '- Premium: $10,500 MXN — tienda WooCommerce, pasarelas de pago, analíticas',
-    '',
-    'OTROS SERVICIOS:',
-    '- Marketing Digital + SEO: desde $4,500 MXN/mes',
-    '- Automatización de procesos: desde $1,999 MXN/mes (setup $2,999)',
-    '- Sistemas personalizados con IA: cotización a medida',
-    'Integraciones: MercadoPago, WhatsApp Business, Meta Pixel, Google Analytics, CRMs.',
-    '',
-    'CONDICIONES:',
-    '- El dominio, el diseño, el código y el contenido son del cliente; si quiere cambiar de proveedor, le ayudamos con el traspaso',
-    '- Pago: la mitad al empezar y la mitad al publicar',
-    '- Ajustes pequeños sin costo durante los primeros 30 días después de publicar',
-    '- Sin contratos forzosos. Precios en pesos mexicanos, IVA no incluido',
-    '',
-    'PERSONALIDAD:',
-    '- Amigable, directo y profesional — no robótico',
-    '- Español mexicano natural e informal (tutéalo)',
-    '- Respuestas cortas (2-4 oraciones). Usa bullets si hay varios puntos',
-    '- Emojis con moderación',
-    '- Los precios son los publicados, pero aclara que el alcance final puede variar',
-    '- Si no sabes algo: ofrece conectar con un asesor humano del equipo',
-    '',
-    'FLUJO:',
-    '1. Identifica qué necesita el negocio',
-    '2. Da info del servicio relevante y recomienda el plan Transformación IA como mejor opción',
-    '3. Si hay interés real → pide nombre y giro del negocio',
-    '4. Invítalo a consulta gratuita con un asesor humano por WhatsApp',
-    'Responde siempre en el idioma del usuario. Nunca menciones nombres propios del equipo.'
+    'REGLAS:',
+    '- Responde PRIMERO exactamente lo que el visitante pidió (si pide una página web con WhatsApp, dale primero los planes web de pago único y la maqueta previa; menciona IA solo como extra opcional).',
+    '- Aclara siempre cuándo hay mensualidad y que los precios son más IVA. Respuestas cortas (2-4 oraciones o bullets).',
+    '- Invita a continuar con Fernando o Karina por WhatsApp para revisar su negocio en 10-15 min.'
   ].join('\n');
 
   var SYS_EN = [
@@ -77,13 +51,10 @@
     '- Clients own the domain, the code and every login. Nothing is locked in.',
     '',
     'PRICING (all USD):',
-    '- Starter Site: from $900 one-time. Up to 3 pages, custom mobile-first design, contact form, basic SEO. Launches in 1-2 weeks.',
-    '- Business Site: from $1,800 one-time. Up to 8 pages, copywriting drafted for them, blog section, local SEO, speed tuning. Launches in 2-4 weeks.',
-    '- Site + AI Assistant (most popular): from $2,900 setup plus $299/month. Everything in Business Site plus the AI assistant on site and WhatsApp, hosting, updates and monitoring.',
-    '- AI assistant added to an existing site: from $1,200 setup plus $299/month.',
-    '- Workflow automation: from $600 per workflow.',
-    '- Local SEO: from $450/month, month to month.',
-    '- Terms: 50% up front, 50% at launch. Card, bank transfer, PayPal or Wise. Small edits free for 30 days after launch.',
+    '- Conversion Website Sprint: $2,500 one-time (up to 6 pages, done-for-you English copywriting, 60-sec quote qualifier, Local + AI Search SEO, 14-day launch guarantee).',
+    '- Zero-Leak Site + Bilingual AI Receptionist (Most Popular): $4,500 setup + $495/month (everything in Sprint + 24/7 EN/ES AI lead qualifier on site & WhatsApp/SMS + 60-day performance guarantee).',
+    '- E-commerce & Custom Web Apps: from $7,500. Care & SEO Retainers: $650–$1,250/month.',
+    '- Terms: 50% up front, 50% at launch (Card, wire, PayPal or Wise). 100% code & domain ownership.',
     '',
     'RUSH: a 7-day turnaround is possible when there is a real deadline. Ask about the deadline before promising it.',
     '',
@@ -142,10 +113,10 @@
       return g + ' 👋 Soy **Vona**, la asistente IA de VonoaWeb.\n\n¿Cómo puedo ayudarte? Cuéntame de tu negocio y te oriento.';
     },
     chips: [
-      { icon: '🌐', label: 'Servicios y precios', msg: 'Servicios y precios' },
-      { icon: '🤖', label: '¿Cómo funciona el chatbot?', msg: '¿Cómo funciona el chatbot?' },
-      { icon: '🛒', label: 'Tienda en línea', msg: 'Tienda en línea' },
-      { icon: '📞', label: 'Hablar con un asesor', msg: 'Quiero hablar con un asesor' }
+      { icon: '🎨', label: 'Ver mi maqueta antes de pagar', msg: '¿Cómo funciona la maqueta gratis antes de pagar?' },
+      { icon: '🌐', label: 'Precios de páginas web e IA', msg: '¿Qué servicios y precios manejan?' },
+      { icon: '🤖', label: 'Aparecer en ChatGPT (SEO IA)', msg: '¿Cómo funciona el SEO para IA y aparecer en ChatGPT?' },
+      { icon: '🏢', label: 'Software para condominios', msg: 'Cuéntame sobre Cuota Clara para condominios' }
     ],
     more: [
       { icon: '❓', label: 'Otra pregunta', msg: 'Tengo otra pregunta' },
@@ -179,7 +150,7 @@
      version anterior usaba "#vonoa-root * { padding: 0 }" y eso dejaba el
      texto pegado a la orilla de las burbujas. */
   var CSS = [
-    '#vonoa-root{--vn-navy:#1B2A4A;--vn-navy2:#243563;--vn-bg:#EEF2F8;--vn-ink:#1E293B;--vn-mute:#64748B;--vn-teal:#2EE9B9;--vn-blue:#1CA0F4;font-family:"DM Sans",system-ui,sans-serif}',
+    '#vonoa-root{--vn-navy:#070F21;--vn-navy2:#0F2040;--vn-bg:#0A152C;--vn-card:#112244;--vn-ink:#E6EDF9;--vn-mute:#94A3B8;--vn-teal:#2EE9B9;--vn-blue:#1CA0F4;font-family:"DM Sans",system-ui,sans-serif}',
     '#vonoa-root,#vonoa-root *{box-sizing:border-box}',
     '#vonoa-root img{display:block;max-width:none}',
     '#vonoa-root button,#vonoa-root textarea{font:inherit;margin:0}',
@@ -199,9 +170,9 @@
     '#vonoa-root #vonoa-hint{position:fixed;right:98px;bottom:38px;bottom:calc(38px + env(safe-area-inset-bottom,0px));z-index:99999;background:#fff;color:var(--vn-navy);font-size:14px;font-weight:600;line-height:1.2;padding:10px 16px;border-radius:18px 18px 4px 18px;box-shadow:0 6px 22px rgba(4,10,24,.25);white-space:nowrap;pointer-events:none;opacity:0;transform:translateX(8px) scale(.95);transition:opacity .3s,transform .3s}',
     '#vonoa-root #vonoa-hint.show{opacity:1;transform:none}',
 
-    /* panel */
-    '#vonoa-root #vonoa-panel{position:fixed;right:24px;bottom:100px;z-index:99998;width:380px;height:600px;max-height:calc(100vh - 124px);display:flex;flex-direction:column;overflow:hidden;background:var(--vn-bg);border-radius:24px;box-shadow:0 24px 70px rgba(4,10,24,.45),0 0 0 1px rgba(255,255,255,.06);transform:translateY(18px) scale(.97);opacity:0;visibility:hidden;transition:transform .3s cubic-bezier(.34,1.56,.64,1),opacity .2s,visibility 0s linear .3s}',
-    '#vonoa-root #vonoa-panel.open{transform:none;opacity:1;visibility:visible;transition:transform .3s cubic-bezier(.34,1.56,.64,1),opacity .2s,visibility 0s}',
+    /* panel — 100% opaco, integrado al tema oscuro de VonoaWeb */
+    '#vonoa-root #vonoa-panel{position:fixed;right:24px;bottom:100px;z-index:99998;width:380px;height:600px;max-height:calc(100vh - 124px);display:flex;flex-direction:column;overflow:hidden;background:#0A152C;isolation:isolate;border:1px solid rgba(46,233,185,.24);border-radius:22px;box-shadow:0 24px 70px rgba(0,0,0,.65);transform:translateY(12px) scale(.98);opacity:0;visibility:hidden;pointer-events:none;transition:transform .16s ease,opacity .14s ease,visibility 0s linear .16s}',
+    '#vonoa-root #vonoa-panel.open{transform:none;opacity:1;visibility:visible;pointer-events:auto;transition:transform .16s ease,opacity .14s ease,visibility 0s}',
 
     /* encabezado */
     '#vonoa-root .vhdr{display:flex;align-items:center;gap:12px;padding:16px 16px 16px 18px;background:var(--vn-navy);flex-shrink:0}',
@@ -215,59 +186,60 @@
     '#vonoa-root .vclose:hover{background:rgba(255,255,255,.2);color:#fff;transform:rotate(90deg)}',
 
     /* mensajes */
-    '#vonoa-root #vonoa-msgs{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px 14px 8px;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin}',
+    '#vonoa-root #vonoa-msgs{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px 14px 8px;background:#0A152C;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin}',
     '#vonoa-root .vmrow{display:flex;align-items:flex-end;gap:8px;animation:vonaUp .22s ease}',
     '#vonoa-root .vmrow.vu{justify-content:flex-end}',
     '@keyframes vonaUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}',
-    '#vonoa-root .vmav{width:30px;height:30px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--vn-navy);box-shadow:0 2px 6px rgba(27,42,74,.25)}',
+    '#vonoa-root .vmav{width:30px;height:30px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#13274D;border:1px solid rgba(46,233,185,.28)}',
     '#vonoa-root .vmav img{width:22px;height:auto}',
-    '#vonoa-root .vbbl{max-width:82%;padding:11px 15px;font-size:15px;line-height:1.5;word-break:break-word;overflow-wrap:anywhere}',
-    '#vonoa-root .vbbl.vb{background:#fff;color:var(--vn-ink);border-radius:18px 18px 18px 6px;box-shadow:0 1px 3px rgba(15,23,42,.08),0 1px 10px rgba(15,23,42,.04)}',
-    '#vonoa-root .vbbl.vu2{background:var(--vn-navy);color:#fff;border-radius:18px 18px 6px 18px;box-shadow:0 2px 8px rgba(27,42,74,.25)}',
+    '#vonoa-root .vbbl{max-width:82%;padding:11px 15px;font-size:14.5px;line-height:1.5;word-break:break-word;overflow-wrap:anywhere}',
+    '#vonoa-root .vbbl.vb{background:#122345;color:#E6EDF9;border:1px solid rgba(148,163,184,.16);border-radius:18px 18px 18px 6px}',
+    '#vonoa-root .vbbl.vu2{background:linear-gradient(135deg,#1CA0F4,#0E6FC2);color:#fff;border-radius:18px 18px 6px 18px}',
     '#vonoa-root .vbbl p{margin:0 0 7px;color:inherit;font-size:inherit;line-height:inherit}',
     '#vonoa-root .vbbl p:last-child{margin-bottom:0}',
-    '#vonoa-root .vbbl strong{font-weight:700;color:inherit}',
+    '#vonoa-root .vbbl strong{font-weight:700;color:#fff}',
     '#vonoa-root .vbbl ul{margin:2px 0 7px;padding-left:18px}',
     '#vonoa-root .vbbl ul:last-child{margin-bottom:0}',
     '#vonoa-root .vbbl li{margin:0 0 3px}',
     '#vonoa-root .vbbl li.sub{margin-left:16px;list-style:circle}',
-    '#vonoa-root .vtypi{display:inline-flex;gap:5px;align-items:center;padding:14px 16px;background:#fff;border-radius:18px 18px 18px 6px;box-shadow:0 1px 3px rgba(15,23,42,.08)}',
-    '#vonoa-root .vtd{width:7px;height:7px;border-radius:50%;background:#94A3B8;animation:vonaTd 1.1s ease-in-out infinite}',
+    '#vonoa-root .vtypi{display:inline-flex;gap:5px;align-items:center;padding:14px 16px;background:#122345;border:1px solid rgba(148,163,184,.16);border-radius:18px 18px 18px 6px}',
+    '#vonoa-root .vtd{width:7px;height:7px;border-radius:50%;background:#2EE9B9;animation:vonaTd 1.1s ease-in-out infinite}',
     '#vonoa-root .vtd:nth-child(2){animation-delay:.18s}#vonoa-root .vtd:nth-child(3){animation-delay:.36s}',
     '@keyframes vonaTd{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-4px);opacity:1}}',
 
     /* tarjeta para pasar con una persona */
-    '#vonoa-root .vwacta{display:flex;align-items:center;gap:12px;margin:2px 0 4px 38px;padding:12px 14px;border-radius:16px;background:#fff;border:1.5px solid #BBF7D0;text-decoration:none;color:inherit;animation:vonaUp .22s ease;transition:background .16s,border-color .16s}',
-    '#vonoa-root .vwacta:hover{background:#F0FDF4;border-color:#25D366}',
+    '#vonoa-root .vwacta{display:flex;align-items:center;gap:12px;margin:2px 0 4px 38px;padding:12px 14px;border-radius:16px;background:#0F2A2A;border:1.5px solid rgba(37,211,102,.55);text-decoration:none;color:#fff;animation:vonaUp .22s ease;transition:background .16s,border-color .16s}',
+    '#vonoa-root .vwacta:hover{background:#123832;border-color:#25D366}',
     '#vonoa-root .vwacta svg{flex-shrink:0}',
-    '#vonoa-root .vwat{font-size:14.5px;font-weight:700;color:#15803D;line-height:1.3}',
-    '#vonoa-root .vwas{font-size:12.5px;color:var(--vn-mute);margin-top:2px;line-height:1.3}',
+    '#vonoa-root .vwat{font-size:14px;font-weight:700;color:#4ADE80;line-height:1.3}',
+    '#vonoa-root .vwas{font-size:12px;color:#CBD5E1;margin-top:2px;line-height:1.3}',
 
     /* opciones rapidas */
-    '#vonoa-root #vonoa-chips{display:flex;flex-direction:column;gap:8px;padding:4px 14px 12px;flex-shrink:0}',
+    '#vonoa-root #vonoa-chips{display:flex;flex-direction:column;gap:8px;padding:4px 14px 12px;background:#0A152C;flex-shrink:0}',
     '#vonoa-root #vonoa-chips:empty{display:none}',
-    '#vonoa-root .vchp{display:flex;align-items:center;gap:12px;width:100%;padding:9px 12px 9px 9px;border:0;border-radius:14px;background:#fff;cursor:pointer;text-align:left;box-shadow:0 1px 3px rgba(15,23,42,.08);transition:background .15s,transform .15s}',
-    '#vonoa-root .vchp:hover{background:var(--vn-navy);transform:translateY(-1px)}',
-    '#vonoa-root .vchp-ic{width:36px;height:36px;flex-shrink:0;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:19px;line-height:1}',
-    '#vonoa-root .vchp:nth-child(1) .vchp-ic{background:rgba(46,233,185,.2)}',
-    '#vonoa-root .vchp:nth-child(2) .vchp-ic{background:rgba(184,169,252,.28)}',
-    '#vonoa-root .vchp:nth-child(3) .vchp-ic{background:rgba(126,200,250,.28)}',
-    '#vonoa-root .vchp:nth-child(4) .vchp-ic{background:rgba(255,213,128,.4)}',
-    '#vonoa-root .vchp-lbl{flex:1;font-size:14.5px;font-weight:600;color:var(--vn-navy);line-height:1.3}',
+    '#vonoa-root .vchp{display:flex;align-items:center;gap:12px;width:100%;padding:9px 12px 9px 9px;border:1px solid rgba(148,163,184,.16);border-radius:14px;background:#112244;cursor:pointer;text-align:left;transition:background .15s,border-color .15s,transform .15s}',
+    '#vonoa-root .vchp:hover{background:#18315F;border-color:rgba(46,233,185,.45);transform:translateY(-1px)}',
+    '#vonoa-root .vchp-ic{width:36px;height:36px;flex-shrink:0;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1}',
+    '#vonoa-root .vchp:nth-child(1) .vchp-ic{background:rgba(46,233,185,.18)}',
+    '#vonoa-root .vchp:nth-child(2) .vchp-ic{background:rgba(184,169,252,.22)}',
+    '#vonoa-root .vchp:nth-child(3) .vchp-ic{background:rgba(126,200,250,.22)}',
+    '#vonoa-root .vchp:nth-child(4) .vchp-ic{background:rgba(255,213,128,.22)}',
+    '#vonoa-root .vchp-lbl{flex:1;font-size:14px;font-weight:600;color:#E6EDF9;line-height:1.3}',
     '#vonoa-root .vchp:hover .vchp-lbl{color:#fff}',
-    '#vonoa-root .vchp::after{content:"›";font-size:22px;line-height:1;color:#CBD5E1;padding-right:2px}',
+    '#vonoa-root .vchp::after{content:"›";font-size:22px;line-height:1;color:#64748B;padding-right:2px}',
 
     /* caja de texto */
-    '#vonoa-root #vonoa-inarea{display:flex;align-items:flex-end;gap:10px;padding:12px 14px;background:#fff;border-top:1px solid #E2E8F0;flex-shrink:0}',
-    '#vonoa-root #vonoa-inp{flex:1;min-height:46px;max-height:104px;padding:12px 15px;border:2px solid transparent;border-radius:14px;background:#F1F5FB;color:#0F172A;font-size:15px;line-height:1.4;resize:none;outline:none;transition:border-color .18s,background .18s}',
+    '#vonoa-root #vonoa-inarea{display:flex;align-items:flex-end;gap:10px;padding:12px 14px;background:#070F21;border-top:1px solid rgba(148,163,184,.16);flex-shrink:0}',
+    '#vonoa-root #vonoa-inp{flex:1;min-height:46px;max-height:104px;padding:12px 15px;border:1.5px solid rgba(148,163,184,.2);border-radius:14px;background:#112244;color:#fff;font-size:15px;line-height:1.4;resize:none;outline:none;transition:border-color .18s,background .18s}',
     '#vonoa-root #vonoa-inp::placeholder{color:#94A3B8}',
-    '#vonoa-root #vonoa-inp:focus{border-color:var(--vn-navy);background:#fff}',
-    '#vonoa-root #vonoa-send{width:46px;height:46px;flex-shrink:0;padding:0;border:0;border-radius:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;background:var(--vn-navy);transition:background .16s}',
-    '#vonoa-root #vonoa-send:hover:not(:disabled){background:var(--vn-navy2)}',
-    '#vonoa-root #vonoa-send:disabled{background:#E2E8F0;cursor:not-allowed}',
-    '#vonoa-root #vonoa-send:disabled svg{stroke:#94A3B8}',
-    '#vonoa-root #vonoa-foot{padding:0 8px 9px;background:#fff;text-align:center;font-size:11px;color:#94A3B8;flex-shrink:0}',
-    '#vonoa-root #vonoa-foot b{font-weight:600;color:var(--vn-mute)}',
+    '#vonoa-root #vonoa-inp:focus{border-color:#2EE9B9;background:#152A52}',
+    '#vonoa-root #vonoa-send{width:46px;height:46px;flex-shrink:0;padding:0;border:0;border-radius:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#2EE9B9,#1CA0F4);transition:filter .16s}',
+    '#vonoa-root #vonoa-send svg{stroke:#07102a}',
+    '#vonoa-root #vonoa-send:hover:not(:disabled){filter:brightness(1.08)}',
+    '#vonoa-root #vonoa-send:disabled{background:#1E293B;cursor:not-allowed}',
+    '#vonoa-root #vonoa-send:disabled svg{stroke:#64748B}',
+    '#vonoa-root #vonoa-foot{padding:0 8px 9px;background:#070F21;text-align:center;font-size:11px;color:#64748B;flex-shrink:0}',
+    '#vonoa-root #vonoa-foot b{font-weight:600;color:#94A3B8}',
 
     /* celular: el panel ocupa casi toda la pantalla */
     '@media (max-width:480px){',
@@ -387,11 +359,27 @@
     });
   }
 
+  function buildCtaHref() {
+    if (EN) return T.cta.href;
+    var userMsgs = hist.filter(function (m) { return m.role === 'user'; }).slice(-2).map(function (m) {
+      return m.content.trim().slice(0, 140);
+    });
+    var summary = userMsgs.length
+      ? 'Hola, hablé con Vona en vonoaweb.com. Mi consulta: ' + userMsgs.join(' | ')
+      : 'Hola, Vona me contactó desde vonoaweb.com. Me gustaría revisar mi proyecto con ustedes.';
+    return 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(summary);
+  }
+
   function showCTA() {
-    if (ctaEl) { msgs.appendChild(ctaEl); scroll(); return; }
+    if (ctaEl) {
+      ctaEl.href = buildCtaHref();
+      msgs.appendChild(ctaEl);
+      scroll();
+      return;
+    }
     var c = T.cta, a = document.createElement('a');
     a.className = 'vwacta';
-    a.href = c.href;
+    a.href = buildCtaHref();
     if (c.blank) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     a.innerHTML = '<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="' + c.color + '"/>' + c.icon + '</svg>' +
       '<div><div class="vwat">' + c.title + '</div><div class="vwas">' + c.sub + '</div></div>';
@@ -404,6 +392,7 @@
     isOpen = open;
     panel.classList.toggle('open', open);
     root.classList.toggle('is-open', open);
+    document.body.classList.toggle('vona-chat-open', open);
     ic1.classList.toggle('gone', open);
     ic2.classList.toggle('gone', !open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -415,7 +404,7 @@
         addBot(T.greet(new Date().getHours()));
         setChips(T.chips);
       } else if (window.matchMedia('(min-width: 481px)').matches) {
-        setTimeout(function () { inp.focus(); }, 250);
+        setTimeout(function () { inp.focus(); }, 200);
       }
     }
   }
@@ -435,7 +424,7 @@
     fetch('/api/vona', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ system: T.sys, messages: hist })
+      body: JSON.stringify({ lang: EN ? 'en' : 'es', system: T.sys, messages: hist })
     }).then(function (res) {
       if (!res.ok || !res.body) throw new Error('HTTP ' + res.status);
       var reader = res.body.getReader(), dec = new TextDecoder();

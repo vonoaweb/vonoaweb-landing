@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -46,7 +46,7 @@
   @font-face{font-family:'DM Sans Fallback';font-weight:400 500;src:local('Arial'),local('ArialMT'),local('Helvetica');size-adjust:104%;ascent-override:95%;descent-override:30%;line-gap-override:0%}
   @font-face{font-family:'DM Sans Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:102%;ascent-override:97%;descent-override:30%;line-gap-override:0%}
 </style>
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=10">
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
        justa (870px de contenido y el burger entra a los 900). */
@@ -257,12 +257,12 @@
 
 <header class="site-nav">
   <nav class="nav container">
-    <a class="brand" href="index.html">
+    <a class="brand" href="/">
       <svg viewBox="0 0 210 210" width="26" height="26" aria-hidden="true"><defs><linearGradient id="lg-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE9B9"/><stop offset="1" stop-color="#1CA0F4"/></linearGradient></defs><path fill="url(#lg-brand)" fill-rule="evenodd" d="M 0 18 L 39 91 L 49 72 L 9 0 L 0 18 Z M 161 72 L 171 91 L 210 18 L 201 0 L 161 72 Z M 63 77 L 72 84 C 89 68 121 68 140 84 L 147 77 C 135 65 121 61 105 61 C 89 61 75 65 63 77 Z M 105 173 L 65 100 L 56 119 L 105 210 L 154 119 L 145 100 L 105 173 Z"/></svg>
       <span class="wm">VONOA<em>WEB</em></span>
     </a>
     <div class="links">
-      <a href="index.html">Inicio</a>
+      <a href="/">Inicio</a>
       <a href="nosotros.html">Nosotros</a>
       <a href="servicios.html" class="active">Servicios</a>
       <a href="portafolio.html">Portafolio</a>
@@ -276,7 +276,7 @@
   </nav>
 </header>
 <div class="mobile-menu" id="mobile-menu">
-  <a href="index.html">Inicio</a>
+  <a href="/">Inicio</a>
   <a href="nosotros.html">Nosotros</a>
   <a href="servicios.html">Servicios</a>
   <a href="portafolio.html">Portafolio</a>
@@ -316,9 +316,9 @@
         <li><b>Integración</b> — WhatsApp, tu página web y Facebook Messenger.</li>
       </ul>
       <div class="svc-detail-price">
-        <span class="overline">Inversión</span>
+        <span class="overline">Inversión transparente (+ IVA)</span>
         <div class="price"><span class="cur">$</span><span class="num">2,999</span><span class="unit">MXN/mes</span></div>
-        <span class="muted">Instalación: $4,999 (una sola vez) · 200 conversaciones al mes</span>
+        <span class="muted">Instalación módulo IA: $4,999 · Hasta 1,000 conversaciones/mes (uso justo) · Sistema completo Web + IA: $16,500 + $3,900/mes</span>
       </div>
       <a class="btn primary" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20un%20chatbot%20con%20IA%20para%20el%20WhatsApp%20de%20mi%20negocio.%20%C2%BFMe%20pasas%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Cotizar mi chatbot →</a>
       <p class="demo-note">¿Quieres verlo funcionando? Este sitio tiene su propio asistente con IA: <a href="#preguntas" onclick="if(window.vonoaToggle){vonoaToggle();return false}">ábrelo</a> y hazle las preguntas que te harían tus clientes.</p>
@@ -398,26 +398,88 @@
   </div>
 </section>
 
+<!-- ======= CALCULADORA ROI WHATSAPP ======= -->
+<section class="section" id="roi-whatsapp" data-roi-calc data-currency="MXN" data-plan-monthly="3900" data-wa="5215644645574">
+  <div class="container">
+    <div class="section-head">
+      <span class="overline">Calculadora en vivo · Retorno real</span>
+      <h2>¿Cuánto te cuesta <span class="g">tardar en contestar WhatsApp</span>?</h2>
+      <p class="lede-sec">Ajusta tus cifras reales y descubre cuántos clientes recuperados hacen que el Agente IA se pague solo.</p>
+    </div>
+    <div class="roi-grid">
+      <div class="roi-card">
+        <div class="roi-field">
+          <div class="roi-field-top">
+            <label for="roi-msgs-cb">Consultas que recibes al mes</label>
+            <span class="roi-field-val" data-out-msgs>120</span>
+          </div>
+          <input id="roi-msgs-cb" class="roi-range" type="range" min="20" max="600" step="10" value="120" data-roi-msgs>
+          <div class="roi-scale"><span>20/mes</span><span>300/mes</span><span>600/mes</span></div>
+        </div>
+        <div class="roi-field">
+          <div class="roi-field-top">
+            <label for="roi-ticket-cb">Valor promedio de 1 cliente nuevo</label>
+            <span class="roi-field-val" data-out-ticket>$4,500 MXN</span>
+          </div>
+          <input id="roi-ticket-cb" class="roi-range" type="range" min="1000" max="40000" step="500" value="4500" data-roi-ticket>
+          <div class="roi-scale"><span>$1,000</span><span>$20,000</span><span>$40,000</span></div>
+        </div>
+        <div class="roi-field">
+          <div class="roi-field-top">
+            <label for="roi-miss-cb">% de mensajes fuera de horario o con demora &gt;15 min</label>
+            <span class="roi-field-val" data-out-miss>35%</span>
+          </div>
+          <input id="roi-miss-cb" class="roi-range" type="range" min="10" max="70" step="5" value="35" data-roi-miss>
+          <div class="roi-scale"><span>10%</span><span>40%</span><span>70%</span></div>
+        </div>
+        <p class="small" style="margin-top:auto">Modelo conservador (22% de cierre sobre <strong style="color:#E6EDF9" data-out-cold>42 consultas/mes</strong> enfriadas).</p>
+      </div>
+      <div class="roi-card roi-result">
+        <div class="roi-kpi-main">
+          <div class="roi-kpi-lbl">Fuga estimada al mes</div>
+          <div class="roi-kpi-num" data-out-month>$41,580 MXN</div>
+          <div class="roi-kpi-sub">Equivalente a <strong data-out-year>$498,960 MXN</strong> al año.</div>
+        </div>
+        <div class="roi-bars">
+          <div class="roi-bar-row">
+            <div class="roi-bar-head"><span>Ventas en riesgo / mes</span><strong data-out-month>$41,580 MXN</strong></div>
+            <div class="roi-bar-track"><div class="roi-bar-fill loss" data-bar-loss style="width:100%"></div></div>
+          </div>
+          <div class="roi-bar-row">
+            <div class="roi-bar-head"><span>Mensualidad Captación IA 360™</span><strong style="color:#2EE9B9">$3,900 MXN/mes</strong></div>
+            <div class="roi-bar-track"><div class="roi-bar-fill cost" data-bar-cost style="width:12%"></div></div>
+          </div>
+        </div>
+        <div class="roi-payback">El agente se paga solo con <strong data-out-clients>1 cliente recuperado al mes</strong>.</div>
+        <a class="btn primary full" data-roi-cta href="https://wa.me/5215644645574" target="_blank" rel="noopener">Activar mi agente · Diagnóstico 15 min →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section alt" id="planes">
   <div class="container">
     <div class="section-head">
       <span class="overline">Planes</span>
-      <h2>Cuánto cuesta un chatbot de WhatsApp con IA</h2>
-      <p class="lede-sec">Elige cuánto quieres automatizar. Precios en MXN, IVA no incluido, sin contratos forzosos.</p>
+      <h2>Cuánto cuesta un agente de WhatsApp con IA</h2>
+      <p class="lede-sec">Precios transparentes en MXN (+ IVA), hasta 1,000 conversaciones/mes y sin contratos forzosos.</p>
     </div>
     <div class="grid-3">
         <article class="svc-card">
-          <h3>Asistente IA</h3>
-          <p>Para negocios que ya tienen página web y solo quieren el chatbot 24/7 en WhatsApp y en su sitio, con calificación de prospectos.</p>
+          <h3>Módulo Asistente IA</h3>
+          <p>Para negocios que ya tienen web y quieren activar un agente 24/7 en WhatsApp y su sitio con calificación de prospectos.</p>
           <div class="svc-price"><strong>$4,999</strong> instalación + $2,999/mes</div>
         </article>
         <article class="svc-card svc-featured">
-          <h3>Transformación IA</h3>
-          <p>Página web optimizada, chatbot con IA en WhatsApp y web, calificación de prospectos y una automatización de procesos.</p>
-          <div class="svc-price"><strong>$5,999</strong> instalación + $3,999/mes</div>
+          <h3>Sistema Captación IA 360™ ★</h3>
+          <p>Sistema Web Activo 100% tuyo + Agente Comercial IA 24/7 + seguimiento automático 24h/72h + garantía 60 días sin riesgo.</p>
+          <div class="svc-price"><strong>$16,500</strong> instalación + $3,900/mes</div>
         </article>
         <article class="svc-card">
-          <h3>Escala Automática</h3>
+          <h3>Agente + Crecimiento (Ads &amp; GEO)</h3>
+          <p>Sistema Captación IA 360™ más gestión mensual de campañas de alta intención, SEO local y posicionamiento en ChatGPT.</p>
+          <div class="svc-price"><strong>$16,500</strong> instalación + $6,900/mes</div>
+        </article>
           <p>Todo lo de Transformación IA más hasta 3 automatizaciones, contenido automático, análisis de datos y marketing con SEO y anuncios.</p>
           <div class="svc-price"><strong>$9,999</strong> instalación + $6,999/mes</div>
         </article>
@@ -521,7 +583,6 @@
           <a href="nosotros.html">Nosotros</a>
           <a href="portafolio.html">Portafolio</a>
           <a href="https://blog.vonoaweb.com/">Blog</a>
-          <a href="https://blog.vonoaweb.com/tags/">Temas del blog</a>
           <a href="contacto.html">Contacto</a>
         <a href="/en/" hreflang="en">English site</a>
           </div>
@@ -540,11 +601,10 @@
 </footer>
 
 <!-- ======= CHATBOT IA: vive en /vona-chat.js (una sola version para todo el sitio) ======= -->
-<script src="/vona-chat.js?v=2" defer></script>
+<script src="/vona-chat.js?v=4" defer></script>
 
-</div>
-
-<script src="site.js?v=6" defer></script>
+<script src="site.js?v=7" defer></script>
+<script src="roi-calc.js?v=2" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>

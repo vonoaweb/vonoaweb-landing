@@ -1,13 +1,13 @@
 # VonoaWeb
 
-> Agencia de diseño web e inteligencia artificial para PYMEs en Guadalajara, México (Zapopan, Jalisco). Hace páginas web, tiendas en línea y asistentes con IA para WhatsApp y para la web, con precios publicados en pesos mexicanos: páginas web desde $5,200 MXN en un solo pago.
+> Estudio de diseño web de conversión, inteligencia artificial y software a la medida en Guadalajara, México (Zapopan, Jalisco). Construimos sistemas web propios con ingeniería probada (Sistema Web Activo desde $12,500 MXN pago único, Landing de Entrada desde $7,900 MXN, Sistema Captación IA 360™ $16,500 + $3,900/mes) y software para condominios (Cuota Clara).
 
 - Nombre: VonoaWeb (también escrito "Vonoa Web").
 - Ubicación: Zapopan, en la zona metropolitana de Guadalajara, Jalisco, México. Atiende Guadalajara, Zapopan, Tlaquepaque, Tonalá y, a distancia, el resto de México (tiene clientes en la Ciudad de México). Para Estados Unidos y Canadá tiene un sitio en inglés con precios en dólares: https://vonoaweb.com/en/
 - Contacto: hola@vonoaweb.com · WhatsApp +52 56 4464 5574 · formulario en https://vonoaweb.com/contacto.html
 - Horario: lunes a viernes, de 9:00 a 18:00 (hora del centro de México).
-- Tiempo de entrega: desde 7 días.
-- Cómo trabaja: antes de cobrar, manda gratis por WhatsApp, en 2 días hábiles, una maqueta de la página principal del negocio con su marca y el precio por escrito (https://vonoaweb.com/maqueta-gratis.html). Si no le convence al cliente, no paga nada; si le gusta, paga la mitad al empezar y la mitad al publicar. Las páginas son de pago único, sin rentas obligatorias, y el dominio, el código y el contenido son del cliente.
+- Tiempo de entrega: 10 días hábiles garantizados desde la entrevista de arranque (si nos atrasamos, descontamos $500 MXN por día hábil).
+- Cómo trabaja: ofrece gratis una video-auditoría de fugas (5 min) sobre Google Maps, ChatGPT y WhatsApp, y presenta un prototipo en vivo en sesión de 15 min para negocios calificados (https://vonoaweb.com/maqueta-gratis.html). Pago 50% al iniciar y 50% al publicar. El dominio, el código y los datos son 100% del cliente, sin rentas obligatorias ni secuestro digital.
 - Fundada por Fernando González y Robert Lint, ambos egresados del ITESO.
   - Fernando González: cofundador y diseñador UX/UI con 11 años de experiencia; diseñó la tienda en línea de Grupo Urrea (urreaonline.com). LinkedIn: https://www.linkedin.com/in/fergonz/ · Portafolio: https://fergonz.com
   - Robert Lint: cofundador. LinkedIn: https://www.linkedin.com/in/robert-lint-312a6222b/
@@ -19,20 +19,22 @@
 
 En pesos mexicanos (MXN), IVA no incluido, sin contratos forzosos. Los precios vigentes siempre son los de https://vonoaweb.com/precios.html; si no coinciden con esta lista, manda esa página.
 
-Páginas web (pago único; incluyen hosting y dominio, o instalación en el del cliente):
+Sistemas web de pago único (100% propiedad del cliente, sin contratos forzosos):
 
-- Plan Impulso, $5,200 MXN: hasta 3 secciones, diseño responsivo, botón de WhatsApp y SEO básico.
-- Plan Presencia Pro, $7,400 MXN: hasta 6 secciones, animaciones, integración con redes sociales y SEO técnico inicial.
-- Premium (tienda en línea), $10,500 MXN: tienda WooCommerce, pasarelas de pago, carga de hasta 10 productos y analíticas.
+- Landing Rápida de Entrada, $7,900 MXN: hasta 3 secciones, diseño responsivo rápido, botón de WhatsApp y SEO base.
+- Sistema Web Activo (Recomendado), $12,500 MXN: entrevista de 25 min con redacción de copy 100% incluida, hasta 5 secciones/páginas (móvil >90 PageSpeed), cotizador/pre-calificador a WhatsApp, optimización Google Business Profile + SEO para IA (llms.txt + Schema), Kit QR mostrador + guión reseñas + 90 días hosting administrado. Garantía de entrega en 10 días hábiles (-$500/día si hay atraso).
+- Tienda E-commerce Completa, desde $24,500 MXN: tienda WooCommerce o Shopify con pasarelas de pago, SEO técnico y analíticas.
 
-Inteligencia artificial (instalación más mensualidad):
+Inteligencia artificial, automatización y continuidad (instalación más mensualidad, sin plazo forzoso):
 
-- Asistente IA, $4,999 de instalación + $2,999 al mes: chatbot con IA para WhatsApp y para la web, atención 24/7, calificación de prospectos, 200 conversaciones al mes. Pensado para negocios que ya tienen página.
-- Transformación IA, $5,999 de instalación + $3,999 al mes: página web + chatbot con IA + calificación de prospectos + 1 automatización.
-- Escala Automática, $9,999 de instalación + $6,999 al mes: todo lo anterior + hasta 3 automatizaciones, contenido automático, análisis de datos y marketing (SEO y anuncios).
-- Automatización de procesos, $2,999 de instalación + $1,999 al mes por automatización: cotizaciones automáticas y seguimiento a prospectos.
-- SEO para IA, desde $2,999 al mes por sitio: para aparecer en las respuestas de ChatGPT, Gemini, Meta AI y Copilot.
-- Marketing digital + SEO, $4,500 al mes: Google Ads, Meta Ads, SEO, Perfil de Negocio de Google y reportes.
+- Sistema Captación IA 360™ (Estrella), $16,500 MXN de instalación + $3,900 MXN al mes: todo el Sistema Web Activo (100% propiedad del cliente) + Agente Comercial IA 24/7 en WhatsApp Business y Web (hasta 1,000 conversaciones/mes) + seguimiento automático 24h y 72h + tablero mensual de leads + garantía de 60 días sin riesgo.
+- Módulo Asistente IA (para sitios existentes), $4,999 de instalación + $2,999 al mes: agente IA 24/7 en WhatsApp + Web (hasta 1,000 conversaciones/mes).
+- Automatización de procesos, $2,999 de instalación + $1,999 al mes por flujo: seguimiento a prospectos y cotizaciones automáticas.
+- Plan Cuidado & Google Maps, $1,490 MXN al mes: hosting administrado, seguridad, respaldos y actualización de ficha Google.
+- SEO para IA (GEO), $2,999 MXN al mes por sitio: posicionamiento para aparecer recomendado en ChatGPT, Gemini, Meta AI, Copilot y Perplexity.
+- Crecimiento (Ads + SEO + GEO), $4,900 MXN al mes: gestión de campañas Google Ads / Meta Ads de alta intención + SEO local y para IA.
+- Cuota Clara (software para condominios + Control QR), desde $26,000 MXN + $990/mes nube/soporte (o versión oficina $23,000 pago único).
+- Software a la medida sin rentas: desde $45,000 MXN según alcance por escrito.
 
 ## Condiciones
 
@@ -86,4 +88,4 @@ Inteligencia artificial (instalación más mensualidad):
 
 ## English
 
-- [English site](https://vonoaweb.com/en/): web design and AI chat assistants for small businesses in the US and Canada. Nearshore studio in Mexico working on US Central Time. Prices in USD: websites from $900 (one-time), AI chat assistant from $1,200 setup + $299/month, website + AI assistant from $2,900, workflow automation from $600 per workflow, local SEO from $450/month.
+- [English site](https://vonoaweb.com/en/): senior nearshore web design and bilingual AI studio in Mexico working on US Central Time for SMBs in the US and Canada. Prices in USD: Conversion Website Sprint $2,500 one-time (14-day launch guarantee, done-for-you copywriting, 100% ownership), Zero-Leak Site + Bilingual AI Receptionist $4,500 setup + $495/month (60-day performance guarantee), E-commerce & Custom Web Apps from $7,500, Care & SEO Retainers $650–$1,250/month.

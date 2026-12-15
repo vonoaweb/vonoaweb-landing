@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es">
 
 <head>
@@ -56,7 +56,8 @@
   <link rel="preload" as="image" href="assets/voni-cut-800.webp"
     imagesrcset="assets/voni-cut-400.webp 400w, assets/voni-cut-800.webp 800w" imagesizes="380px"
     media="(min-width: 901px)">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=10">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav
        va justa (870px de contenido y el burger entra a los 900). */
@@ -279,7 +280,7 @@
         <span class="wm">VONOA<em>WEB</em></span>
       </a>
       <div class="links">
-        <a href="index.html" class="active">Inicio</a>
+        <a href="/" class="active">Inicio</a>
         <a href="nosotros.html">Nosotros</a>
         <a href="servicios.html">Servicios</a>
         <a href="portafolio.html">Portafolio</a>
@@ -289,13 +290,13 @@
         <a class="nav-en" href="/en/" hreflang="en" title="English site">EN</a>
       </div>
       <a class="cta-sm" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20una%20p%C3%A1gina%20web.%20%C2%BFMe%20pasas%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Cotiza gratis →</a>
-      <button class="burger" aria-label="Menú" id="burger"><span></span><span></span><span></span></button>
+      <button class="burger" aria-label="Menú" aria-expanded="false" id="burger"><span></span><span></span><span></span></button>
     </nav>
   </header>
 
   <!-- ======= MOBILE MENU ======= -->
   <div class="mobile-menu" id="mobile-menu">
-    <a href="index.html">Inicio</a>
+    <a href="/">Inicio</a>
     <a href="nosotros.html">Nosotros</a>
     <a href="servicios.html">Servicios</a>
     <a href="portafolio.html">Portafolio</a>
@@ -317,27 +318,25 @@
     <div class="container hero-inner" id="hero-content">
       <div class="hero-text">
         <span class="chip"
-          style="display: inline-block; margin-bottom: 24px; padding: 8px 18px; border-radius: 30px; border: 1px solid rgba(46, 233, 185, 0.3); background: rgba(46, 233, 185, 0.1); color: var(--vw-cyan); font-size: 13px; font-weight: 600; letter-spacing: 0.5px;"><span class="chip-full">DISEÑO WEB EN GUADALAJARA Y ZAPOPAN</span><span class="chip-short">Diseño web · Guadalajara</span></span>
-        <h1>Diseño web en Guadalajara: <span class="g">ves tu página antes de pagar</span></h1>
-        <p class="lede">Páginas para negocios que venden por WhatsApp: que te encuentren en Google y te escriban a cualquier hora. Te mandamos tu maqueta gratis en 2 días hábiles y, si te gusta, la página es tuya en un solo pago, sin rentas.<br><b>Desde $5,200 MXN. Con asistente de IA desde $5,999.</b></p>
+          style="display: inline-block; margin-bottom: 24px; padding: 8px 18px; border-radius: 30px; border: 1px solid rgba(46, 233, 185, 0.3); background: rgba(46, 233, 185, 0.1); color: var(--vw-cyan); font-size: 13px; font-weight: 600; letter-spacing: 0.5px;"><span class="chip-full">SISTEMAS WEB + IA DE CONVERSIÓN · GUADALAJARA Y MÉXICO</span><span class="chip-short">Sistemas Web + IA · GDL</span></span>
+        <h1>Convierte búsquedas en Google e IA en <span class="g">clientes calificados en tu WhatsApp</span></h1>
+        <p class="lede">Construimos sistemas web con ingeniería probada en marcas como <b>Casa Hidalgo, Wabit Seguros y Grupo Urrea</b>: visibles en Google y ChatGPT, con cotizador o asistente 24/7 que filtra curiosos. Listo en <b>10 días hábiles garantizados</b>, con código y dominio 100% tuyos.</p>
         <div class="cta-row">
-          <a class="btn primary" href="maqueta-gratis.html">Pide tu maqueta gratis →</a>
-          <a class="btn ghost" href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20%F0%9F%91%8B%20Me%20interesa%20una%20p%C3%A1gina%20web.%20%C2%BFMe%20pasas%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Cotiza por WhatsApp</a>
+          <a class="btn primary" href="#contacto">Agenda tu diagnóstico (15 min) →</a>
+          <a class="btn ghost" href="maqueta-gratis.html">Recibe video-auditoría gratis (5 min)</a>
         </div>
         <ol class="hero-pasos">
-          <li><b>1.</b> Nos cuentas de tu negocio</li>
-          <li><b>2.</b> Te mandamos tu maqueta por WhatsApp</li>
-          <li><b>3.</b> Si te gusta, la publicamos</li>
+          <li><b>1.</b> Diagnóstico de 15 min</li>
+          <li><b>2.</b> Construimos y apruebas en 10 días</li>
+          <li><b>3.</b> Recibes prospectos calificados 24/7</li>
         </ol>
-        <p style="margin-top:10px;font-size:14px;color:var(--fg-muted)">Sin compromiso: si no te convence, no pagas nada. <a href="precios.html" style="color:#1CA0F4;text-decoration:none">Ver precios →</a></p>
+        <p style="margin-top:10px;font-size:14px;color:var(--fg-muted)">Garantía de entrega en 10 días y propiedad total del código. <a href="#roi-whatsapp" style="color:#2EE9B9;text-decoration:none;font-weight:600">Calcula cuánto pierdes hoy →</a></p>
         <div class="trust">
           <div class="case-study-badge"
             style="text-align: left; background: rgba(15, 32, 64, 0.6); border: 1px solid var(--border); border-radius: 12px; padding: 16px; font-size: 13px; color: var(--fg-muted); line-height: 1.6; margin-top: 16px; max-width: 480px;">
-            <strong style="color: #fff; display: block; margin-bottom: 8px; font-size: 14px;">Clientes reales en México,
-              Estados Unidos y Canadá</strong>
-            Sitios en línea para Ye6 Otay (San Diego), Jesas Cleaning Service (Canadá), LuBlend, CIAPSA, <a href="https://casahidalgo.art/" target="_blank" rel="noopener" style="color:#1CA0F4;text-decoration:none;">Casa Hidalgo</a> y Reciclaje
-            de la Costa, entre otros.<br>
-            <a href="portafolio.html" style="color:#1CA0F4;text-decoration:none;">Ver los proyectos →</a>
+            <strong style="color: #fff; display: block; margin-bottom: 6px; font-size: 14px;">Ingeniería probada en México, EE.UU. y Canadá</strong>
+            Proyectos en línea para <a href="https://casahidalgo.art/" target="_blank" rel="noopener" style="color:#1CA0F4;text-decoration:none;">Casa Hidalgo</a>, Wabit Seguros, KROL, CIAPSA, Ye6 Otay (San Diego) y Jesas (Canadá).<br>
+            <a href="portafolio.html" style="color:#1CA0F4;text-decoration:none;">Ver casos de estudio →</a>
             &nbsp;·&nbsp;
             <a href="https://maps.app.goo.gl/Y2wPEb7ftgD3ym1R8" target="_blank" rel="noopener"
               style="color:#1CA0F4;text-decoration:none;">5.0 ★ en Google</a>
@@ -355,7 +354,7 @@
             <div class="vono-wrap">
               <img src="assets/voni-cut-800.webp"
                 srcset="assets/voni-cut-400.webp 400w, assets/voni-cut-800.webp 800w" sizes="380px"
-                class="vono-img" alt="Voni — mascota VonoaWeb" width="400" height="400" loading="lazy" decoding="async">
+                class="vono-img" alt="Voni — asistente IA de VonoaWeb" width="400" height="400" loading="eager" fetchpriority="high" decoding="async">
             </div>
           </div>
         </div>
@@ -379,6 +378,22 @@
       </div>
     </div>
   </section>
+
+  <!-- ======= BARRA DE AUTORIDAD (Pre-Suasion) ======= -->
+  <div class="authority-bar" aria-label="Marcas y proyectos respaldados por VonoaWeb">
+    <div class="container auth-inner">
+      <div class="auth-label">Experiencia UX/UI e ingeniería probada en operación real</div>
+      <div class="auth-logos">
+        <a class="auth-pill" href="portafolio.html#case-casahidalgo">Casa Hidalgo <small>3D · Bilingüe</small></a>
+        <a class="auth-pill" href="portafolio.html#case-wabit">Wabit Seguros <small>Cotizador 60s</small></a>
+        <a class="auth-pill" href="portafolio.html#case-cuotaclara">Cuota Clara <small>Condominios QR</small></a>
+        <a class="auth-pill" href="portafolio.html#case-krol">KROL <small>Constructora</small></a>
+        <a class="auth-pill" href="portafolio.html">Grupo Urrea <small>UX/UI 10K+ SKUs</small></a>
+        <a class="auth-pill" href="portafolio.html">Ye6 Otay <small>San Diego, CA</small></a>
+        <a class="auth-pill" href="portafolio.html">Jesas <small>Canadá</small></a>
+      </div>
+    </div>
+  </div>
 
   <!-- ======= PORQUE ELEGIRNOS ======= -->
   <section class="section" id="porque">
@@ -440,11 +455,10 @@
           <ul class="svc-features">
             <li>Atención 24/7 en WhatsApp + Web</li>
             <li>Calificación automática de leads</li>
-            <li>200 conversaciones/mes incluidas</li>
-            <li>Integración en tu negocio</li>
+            <li>Hasta 1,000 conversaciones/mes (uso justo)</li>
+            <li>Seguimiento automático 24h / 72h</li>
           </ul>
-          <div class="svc-price">Desde <strong>$2,999</strong> MXN/mes<br><small style="color:var(--fg-muted)">Setup:
-              $4,999 (una sola vez)</small></div>
+          <div class="svc-price">Desde <strong>$3,900</strong> MXN/mes<br><small style="color:var(--fg-muted)">En sistema completo o add-on IA desde $2,999/mes</small></div>
           <a href="chatbot-whatsapp-ia.html" style="color:#1CA0F4;font-size:14px;font-weight:600">Conoce el chatbot inteligente con IA para WhatsApp →</a>
         </article>
 
@@ -491,7 +505,7 @@
             <li>Preparado para Chatbots</li>
             <li>E-commerce con WooCommerce</li>
           </ul>
-          <div class="svc-price">Web completa + Chatbot IA incluido<br>Desde <strong>$5,999</strong> MXN
+          <div class="svc-price">Sistema Web Activo pago único<br><strong>$12,500</strong> MXN (+ IVA)<br><small style="color:var(--fg-muted)">Con Agente IA 24/7: $16,500 setup + $3,900/mes</small>
           </div>
         </article>
 
@@ -565,65 +579,59 @@
         </ul>
       </div>
       <div class="benefits-vis">
-        <div class="vono-stage small">
-          <div class="vono-shadow"></div>
-          <div class="vono-wrap">
-            <img src="assets/robot_chatgpt-800.webp"
-              srcset="assets/robot_chatgpt-400.webp 400w, assets/robot_chatgpt-800.webp 800w"
-              sizes="(max-width: 900px) 80vw, 400px" loading="lazy" decoding="async"
-              class="vono-img" alt="Robot trabajando" width="400" height="400"
-              style="border-radius: 50%; object-fit: cover; transform: scale(1.1);">
+        <div style="width:100%;max-width:480px;background:var(--vw-midnight);border:1px solid rgba(46,233,185,.25);border-radius:18px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.45)">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:12px;color:var(--fg-muted)">
+            <span style="color:var(--vw-cyan);font-weight:600;letter-spacing:.08em;text-transform:uppercase">Proyecto real · Conversión a WhatsApp</span>
+            <span>Wabit Seguros</span>
+          </div>
+          <a href="portafolio.html#case-wabit" style="display:block;border-radius:12px;overflow:hidden;border:1px solid var(--border)">
+            <img src="assets/wabit-1.webp" alt="Wabit Seguros — cotizador interactivo de 60 segundos conectado a WhatsApp" loading="lazy" decoding="async" width="720" height="450" style="width:100%;height:auto;display:block">
+          </a>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px">
+            <div style="background:rgba(7,15,33,.65);border:1px solid var(--border);border-radius:10px;padding:10px 12px">
+              <div style="font-size:11px;color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em">Cotización en vivo</div>
+              <div style="font-family:var(--font-display);font-size:18px;font-weight:700;color:#2EE9B9;margin-top:2px">60 seg → WA</div>
+            </div>
+            <div style="background:rgba(7,15,33,.65);border:1px solid var(--border);border-radius:10px;padding:10px 12px">
+              <div style="font-size:11px;color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em">Propiedad del sitio</div>
+              <div style="font-family:var(--font-display);font-size:18px;font-weight:700;color:#fff;margin-top:2px">100% del cliente</div>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ======= VISION / MISION / VALORES ======= -->
+  <!-- ======= EQUIPO DETRÁS DE TU PROYECTO ======= -->
   <section class="section alt" id="vmv">
     <div class="container">
       <div class="section-head reveal">
-        <span class="overline">Quiénes somos</span>
-        <h2>Nuestra razón de ser</h2>
+        <span class="overline">Trato directo · Sin intermediarios</span>
+        <h2>El equipo real detrás de tu proyecto</h2>
+        <p class="lede-sec">Trabajas directamente con quienes diseñan, programan y dan seguimiento comercial desde Zapopan, Jalisco.</p>
       </div>
       <div class="grid-3 vmv">
-        <article class="vmv-card">
-          <div class="vmv-ic">
-            <svg viewBox="0 0 48 48" width="36" height="36" fill="none">
-              <circle cx="24" cy="24" r="16" stroke="#2EE9B9" stroke-width="2" />
-              <circle cx="24" cy="24" r="8" stroke="#1CA0F4" stroke-width="2" />
-              <circle cx="24" cy="24" r="2" fill="#2EE9B9" />
-              <path d="M24 8v-4M24 44v-4M8 24h-4M44 24h-4" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" />
-            </svg>
-          </div>
-          <h3>Misión</h3>
-          <p>Impulsar el crecimiento de las PYMES integrando tecnología de vanguardia e inteligencia artificial para
-            optimizar sus ventas y operaciones.</p>
+        <article class="vmv-card" style="text-align:left">
+          <div style="width:56px;height:56px;border-radius:50%;background:var(--vw-gradient);color:#07102a;font-family:var(--font-display);font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;margin-bottom:16px">FG</div>
+          <h3 style="font-size:20px;margin-bottom:4px">Fernando González</h3>
+          <div style="font-size:12px;color:var(--vw-cyan);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px">Cofundador · UX/UI e Ingeniería Web</div>
+          <p>11 años diseñando plataformas digitales y e-commerce (egresado del ITESO, experiencia en catálogos de +10,000 SKUs para Grupo Urrea).</p>
         </article>
-        <article class="vmv-card">
-          <div class="vmv-ic">
-            <svg viewBox="0 0 48 48" width="36" height="36" fill="none">
-              <path d="M24 16c6 0 16 8 16 8s-10 8-16 8-16-8-16-8 10-8 16-8z" stroke="#2EE9B9" stroke-width="2"
-                stroke-linecap="round" />
-              <circle cx="24" cy="24" r="4" stroke="#1CA0F4" stroke-width="2" />
-              <circle cx="36" cy="12" r="2" fill="#2EE9B9" opacity=".5" />
-            </svg>
-          </div>
-          <h3>Visión</h3>
-          <p>Que cualquier negocio de Guadalajara pueda ver su página antes de pagarla, quedarse con ella sin rentas
-            y recibir clientes por Google y WhatsApp.</p>
+        <article class="vmv-card" style="text-align:left">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#1CA0F4,#02215D);color:#fff;font-family:var(--font-display);font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;border:1px solid rgba(46,233,185,.35)">RL</div>
+          <h3 style="font-size:20px;margin-bottom:4px">Robert Lint</h3>
+          <div style="font-size:12px;color:var(--vw-cyan);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px">Cofundador · Estrategia y Operaciones</div>
+          <p>Egresado del ITESO. Coordina arquitectura de proyectos, seguimiento técnico y operación bilingüe para clientes en México, EE.UU. y Canadá.</p>
         </article>
-        <article class="vmv-card">
-          <div class="vmv-ic">
-            <svg viewBox="0 0 48 48" width="36" height="36" fill="none">
-              <path d="M10 20l14 18 14-18-8-12H18l-8 12z" stroke="#2EE9B9" stroke-width="2" stroke-linejoin="round" />
-              <path d="M10 20h28M18 8l6 12 6-12M24 20v18" stroke="#1CA0F4" stroke-width="1.5" stroke-linejoin="round" />
-            </svg>
-          </div>
-          <h3>Valores</h3>
-          <p>Innovación constante, transparencia absoluta, resultados medibles y un compromiso total con el crecimiento
-            de cada cliente.</p>
+        <article class="vmv-card" style="text-align:left">
+          <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#2EE9B9,#0F2040);color:#07102a;font-family:var(--font-display);font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;margin-bottom:16px">KC</div>
+          <h3 style="font-size:20px;margin-bottom:4px">Karina Cruz</h3>
+          <div style="font-size:12px;color:var(--vw-cyan);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px">Dirección Comercial y Cuentas Clave</div>
+          <p>+7 años de experiencia en gestión comercial bancaria (Citibanamex). Acompaña tu diagnóstico, propuesta clara y arranque sin fricción.</p>
         </article>
+      </div>
+      <div style="text-align:center;margin-top:28px">
+        <a class="btn ghost" href="nosotros.html">Conoce más sobre el estudio →</a>
       </div>
     </div>
   </section>
@@ -650,125 +658,172 @@
     </div>
   </section>
 
-  <!-- ======= PRECIOS ======= -->
+  <!-- ======= CALCULADORA ROI: VENTAS PERDIDAS EN WHATSAPP ======= -->
+  <section class="section" id="roi-whatsapp" data-roi-calc data-currency="MXN" data-plan-monthly="3900" data-wa="5215644645574">
+    <div class="container">
+      <div class="section-head">
+        <span class="overline">Calculadora en vivo · Arquitectura Cero Fugas™</span>
+        <h2>¿Cuánto dinero estás dejando ir <span class="g">cada mes en WhatsApp</span>?</h2>
+        <p class="lede-sec">Mueve los controles con los números reales de tu negocio. Cada mensaje que tarda más de 15 minutos o llega de noche suele comprarle al primero que sí contesta.</p>
+      </div>
+      <div class="roi-grid">
+        <div class="roi-card">
+          <div class="roi-field">
+            <div class="roi-field-top">
+              <label for="roi-msgs-mx">Consultas o mensajes que recibes al mes</label>
+              <span class="roi-field-val" data-out-msgs>120</span>
+            </div>
+            <input id="roi-msgs-mx" class="roi-range" type="range" min="20" max="600" step="10" value="120" data-roi-msgs>
+            <div class="roi-scale"><span>20/mes</span><span>300/mes</span><span>600/mes</span></div>
+          </div>
+
+          <div class="roi-field">
+            <div class="roi-field-top">
+              <label for="roi-ticket-mx">Valor promedio de 1 cliente nuevo</label>
+              <span class="roi-field-val" data-out-ticket>$4,500 MXN</span>
+            </div>
+            <input id="roi-ticket-mx" class="roi-range" type="range" min="1000" max="40000" step="500" value="4500" data-roi-ticket>
+            <div class="roi-scale"><span>$1,000</span><span>$20,000</span><span>$40,000</span></div>
+          </div>
+
+          <div class="roi-field">
+            <div class="roi-field-top">
+              <label for="roi-miss-mx">% de mensajes fuera de horario o con demora &gt;15 min</label>
+              <span class="roi-field-val" data-out-miss>35%</span>
+            </div>
+            <input id="roi-miss-mx" class="roi-range" type="range" min="10" max="70" step="5" value="35" data-roi-miss>
+            <div class="roi-scale"><span>10%</span><span>40%</span><span>70%</span></div>
+          </div>
+
+          <p class="small" style="margin-top:auto">Cálculo conservador: estima que solo un 22% de las consultas enfriadas (<strong style="color:#E6EDF9" data-out-cold>42 consultas/mes</strong>) se cierra al responder en &lt;30 segundos con pre-calificación.</p>
+        </div>
+
+        <div class="roi-card roi-result">
+          <div class="roi-kpi-main">
+            <div class="roi-kpi-lbl">Fuga estimada en ventas enfriadas</div>
+            <div class="roi-kpi-num" data-out-month>$41,580 MXN</div>
+            <div class="roi-kpi-sub">Equivalente a <strong data-out-year>$498,960 MXN</strong> al año que hoy se van con tu competencia.</div>
+          </div>
+
+          <div class="roi-bars">
+            <div class="roi-bar-row">
+              <div class="roi-bar-head"><span>Ventas estimadas en riesgo / mes</span><strong data-out-month>$41,580 MXN</strong></div>
+              <div class="roi-bar-track"><div class="roi-bar-fill loss" data-bar-loss style="width:100%"></div></div>
+            </div>
+            <div class="roi-bar-row">
+              <div class="roi-bar-head"><span>Mensualidad Captación IA 360™</span><strong style="color:#2EE9B9">$3,900 MXN/mes</strong></div>
+              <div class="roi-bar-track"><div class="roi-bar-fill cost" data-bar-cost style="width:12%"></div></div>
+            </div>
+          </div>
+
+          <div class="roi-payback">
+            Con tu ticket promedio, el sistema se paga solo con <strong data-out-clients>1 cliente recuperado al mes</strong>.
+          </div>
+
+          <a class="btn primary full" data-roi-cta href="https://wa.me/5215644645574" target="_blank" rel="noopener">Recuperar estas ventas · Diagnóstico 15 min →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PRECIOS (3 NIVELES CLAROS + GARANTÍAS) ======= -->
   <section class="section alt" id="precios">
     <div class="container">
       <div class="section-head reveal">
-        <span class="overline">Precios</span>
-        <h2>Elige el plan ideal para tu negocio</h2>
-        <p class="lede-sec">Sin costos ocultos, sin letras pequeñas.</p>
-      </div>
-      <div class="section-head reveal">
-        <span class="overline">Inteligencia Artificial</span>
-        <h2 style="margin-bottom: 20px;">Planes de Automatización e IA</h2>
-        <p class="lede-sec">Domina tu mercado y reduce carga operativa con la mejor tecnología.</p>
-      </div>
-      <div class="grid-3 plans" style="margin-bottom: 80px;">
-
-        <article class="plan">
-          <span class="overline">Asistente IA</span>
-          <div class="psub">Para negocios que ya tienen web y solo quieren el Chatbot 24/7.</div>
-          <div class="price" style="margin-bottom: 4px;"><span class="cur">$</span><span class="num">4,999</span><span
-              class="unit">MXN (Setup)</span></div>
-          <div style="font-size: 16px; color: #2EE9B9; font-weight: 600; margin-bottom: 20px;">+ $2,999 MXN / mes</div>
-          <ul>
-            <li><b>Chatbot IA (WhatsApp + Web)</b></li>
-            <li>Atención al cliente 24/7</li>
-            <li>Calificación de leads automática</li>
-            <li>Integración con tu negocio</li>
-            <li>Soporte técnico premium</li>
-          </ul>
-          <a class="btn ghost full" href="#contacto">Quiero este plan →</a>
-        </article>
-
-        <article class="plan hot">
-          <span class="badge" style="background:#2EE9B9; color:#07102a;">★ Nuestro Diferenciador</span>
-          <span class="overline">Transformación IA</span>
-          <div class="psub">Potencia tus ventas con un vendedor virtual 24/7 en tu web y WhatsApp.</div>
-          <div class="price" style="margin-bottom: 4px;"><span class="cur">$</span><span class="num">5,999</span><span
-              class="unit">MXN (Setup)</span></div>
-          <div style="font-size: 16px; color: #2EE9B9; font-weight: 600; margin-bottom: 20px;">+ $3,999 MXN / mes</div>
-          <ul>
-            <li><b>Página web optimizada</b></li>
-            <li><b>Chatbot IA (WhatsApp + Web)</b></li>
-            <li>Calificación de leads automática</li>
-            <li><b>1 automatización de procesos</b></li>
-            <li>Soporte técnico premium</li>
-          </ul>
-          <a class="btn primary full" href="#contacto">Quiero este plan →</a>
-        </article>
-
-        <article class="plan">
-          <span class="overline">Escala Automática</span>
-          <div class="psub">Para empresas que quieren dominar su nicho y automatizar todo.</div>
-          <div class="price" style="margin-bottom: 4px;"><span class="cur">$</span><span class="num">9,999</span><span
-              class="unit">MXN (Setup)</span></div>
-          <div style="font-size: 16px; color: #2EE9B9; font-weight: 600; margin-bottom: 20px;">+ $6,999 MXN / mes</div>
-          <ul>
-            <li>Todo lo del plan Transformación IA</li>
-            <li><b>Hasta 3 automatizaciones</b></li>
-            <li>Generación de contenido automática</li>
-            <li>Análisis de datos avanzado</li>
-            <li>Marketing Inteligente (SEO/Ads)</li>
-          </ul>
-          <a class="btn ghost full" href="#contacto">Quiero este plan →</a>
-        </article>
-
+        <span class="overline">Inversión transparente · Sin contratos forzosos</span>
+        <h2>Invierte en un sistema que <span class="g">se paga solo</span> con tus primeros clientes</h2>
+        <p class="lede-sec">3 niveles claros en pesos mexicanos (+ IVA). Redactamos tus textos, publicamos en 10 días garantizados y el código y dominio son 100% tuyos.</p>
       </div>
 
-      <div class="section-head reveal">
-        <span class="overline">Diseño Tradicional</span>
-        <h2>Planes solo de Diseño Web</h2>
-      </div>
       <div class="grid-3 plans">
+        <!-- Nivel 1 -->
         <article class="plan">
-          <span class="overline">Plan Impulso</span>
-          <div class="psub">Ideal para emprendedores y negocios que necesitan estar en línea.</div>
-          <div class="price"><span class="cur">$</span><span class="num">5,200</span><span class="unit">MXN</span></div>
+          <span class="overline">Sistema Web Activo</span>
+          <div class="psub">Tu activo digital propio, rápido y listo para convertir visitas de Google e IA en mensajes de WhatsApp.</div>
+          <div class="price"><span class="cur">$</span><span class="num">12,500</span><span class="unit">MXN (pago único)</span></div>
           <ul>
-            <li>Hasta 3 secciones</li>
-            <li>Diseño responsivo</li>
-            <li>Botón de WhatsApp manual</li>
-            <li>SEO básico</li>
+            <li><b>Copy persuasivo incluido:</b> entrevista de 25 min y redactamos el 100% de tus textos</li>
+            <li><b>Diseño UX/UI de conversión</b> (hasta 5 secciones/páginas, móvil &gt;90 PageSpeed)</li>
+            <li><b>Cotizador o pre-calificador a WhatsApp</b> (filtra curiosos)</li>
+            <li><b>Google Business Profile + SEO para IA</b> (<code>llms.txt</code> y Schema)</li>
+            <li><b>Bonos incluidos:</b> Kit QR mostrador + Guión reseñas 5★ + 90 días hosting administrado</li>
           </ul>
-          <a class="btn ghost full" href="#contacto">Elegir plan →</a>
+          <a class="btn ghost full" href="#contacto" data-plan="Sistema Web Activo ($12,500 MXN)" data-service="Diseño de páginas web" data-budget="$10,000">Aplicar a este sistema →</a>
         </article>
-        <article class="plan">
-          <span class="overline">Plan Presencia Pro</span>
-          <div class="psub">Haz que tu marca destaque con mayor nivel de secciones y diseño.</div>
-          <div class="price"><span class="cur">$</span><span class="num">7,400</span><span class="unit">MXN</span></div>
+
+        <!-- Nivel 2: Core Offer -->
+        <article class="plan hot">
+          <span class="badge" style="background:#2EE9B9; color:#07102a;">★ Más elegido · Cero Fugas</span>
+          <span class="overline">Sistema Captación IA 360™</span>
+          <div class="psub">Web propia + Agente Comercial IA 24/7 que atiende en &lt;30s, califica y recupera prospectos en WhatsApp.</div>
+          <div class="price" style="margin-bottom: 4px;"><span class="cur">$</span><span class="num">16,500</span><span class="unit">MXN (Setup único)</span></div>
+          <div style="font-size: 16px; color: #2EE9B9; font-weight: 600; margin-bottom: 20px;">+ $3,900 MXN / mes · Sin plazo forzoso</div>
           <ul>
-            <li>Hasta 6 secciones</li>
-            <li>Animaciones suaves</li>
-            <li>Integración con redes</li>
-            <li>SEO técnico inicial</li>
+            <li><b>Todo lo del Sistema Web Activo</b> (tu sitio es 100% tuyo)</li>
+            <li><b>Agente Comercial IA 24/7</b> en WhatsApp Business + Web (<b>hasta 1,000 conv./mes</b>)</li>
+            <li><b>Seguimiento automático 24h y 72h</b> a prospectos que dejaron en visto</li>
+            <li><b>Tablero mensual de leads</b> + optimización quincenal del agente</li>
+            <li><b>Hosting premium, seguridad y respaldos</b> incluidos</li>
           </ul>
-          <a class="btn ghost full" href="#contacto">Elegir plan →</a>
+          <a class="btn primary full" href="#contacto" data-plan="Sistema Captación IA 360 ($16,500 + $3,900/mes)" data-service="Chatbots" data-budget="$10,000">Quiero Captación IA 360™ →</a>
         </article>
+
+        <!-- Nivel 3 -->
         <article class="plan">
-          <span class="overline">Premium</span>
-          <div class="psub">Empieza a vender en línea hoy. Tienda e-commerce.</div>
-          <div class="price"><span class="cur">$</span><span class="num">10,500</span><span class="unit">MXN</span>
-          </div>
+          <span class="overline">E-commerce &amp; Software Propio</span>
+          <div class="psub">Para tiendas robustas, sistemas internos sin rentas o administración de condominios (Cuota Clara).</div>
+          <div class="price" style="margin-bottom: 4px;"><span class="cur">Desde $</span><span class="num" style="font-size:40px">24,500</span><span class="unit">MXN</span></div>
+          <div style="font-size: 13px; color: var(--fg-muted); margin-bottom: 20px;">E-commerce $24,500 · Cuota Clara $26,000 · Software $45,000+</div>
           <ul>
-            <li>Tienda en línea (WooCommerce)</li>
-            <li>Pasarelas de pago</li>
-            <li>Carga de hasta 10 productos</li>
-            <li>Analíticas integradas</li>
+            <li><b>Tiendas WooCommerce / Shopify</b> optimizadas para venta y pagos</li>
+            <li><b>Cuota Clara + Control QR:</b> sistema propio para cotos y administradoras</li>
+            <li><b>Software a la medida</b> (cotizadores, portales, dashboards, ERPs)</li>
+            <li><b>Prototipo funcional validado</b> antes de programar</li>
+            <li><b>Propiedad total del código</b> + 60 días de garantía de defectos</li>
           </ul>
-          <a class="btn ghost full" href="#contacto">Elegir plan →</a>
+          <a class="btn ghost full" href="#contacto" data-plan="E-commerce / Software a la medida" data-service="Software a la medida" data-budget="$20,000">Solicitar cotización →</a>
         </article>
       </div>
 
-      <div class="plans-includes">
-        <div class="overline">Todos los paquetes incluyen</div>
-        <div class="includes-grid">
-          <span>✓ Diseño profesional con enfoque UX/UI</span>
-          <span>✓ Hosting y dominio (o instalación en el tuyo)</span>
-          <span>✓ Soporte durante el desarrollo</span>
-          <span>✓ Manual básico para actualizar tu sitio</span>
+      <!-- Garantías Hormozi -->
+      <div class="guarantee-grid">
+        <div class="g-card">
+          <span class="g-tag">Garantía 01 · Velocidad</span>
+          <h3>Publicada en 10 días hábiles o te descontamos $500/día</h3>
+          <p>Desde nuestra entrevista de 25 minutos, asumimos la redacción y construcción. Si nos retrasamos, te descontamos $500 MXN por cada día hábil extra.</p>
+        </div>
+        <div class="g-card">
+          <span class="g-tag">Garantía 02 · Rendimiento IA</span>
+          <h3>60 días sin riesgo en Captación IA 360™</h3>
+          <p>Si en 60 días tu agente no contesta en &lt;30 segundos 24/7 y no cumple el objetivo de prospectos calificados (con tráfico activo), optimizamos el siguiente mes sin cobrarte mensualidad.</p>
+        </div>
+        <div class="g-card">
+          <span class="g-tag">Garantía 03 · Cero Secuestro</span>
+          <h3>Código, dominio y datos 100% a tu nombre</h3>
+          <p>Nunca rentas tu propia página. Si algún día cancelas un plan mensual de continuidad o IA, conservas tu sitio completo, tus accesos y te ayudamos con el traspaso.</p>
         </div>
       </div>
+
+      <!-- Continuidad / MRR opcional + Puerta rápida -->
+      <div class="mrr-strip">
+        <div class="mrr-item">
+          <b>Plan Cuidado &amp; Google Maps</b>
+          <span>Hosting rápido, respaldos diarios, seguridad y actualización de ficha Google.</span>
+          <strong>$1,490 MXN / mes</strong>
+        </div>
+        <div class="mrr-item">
+          <b>SEO para IA (ChatGPT / Gemini)</b>
+          <span>Optimización GEO para que los asistentes de IA recomienden tu negocio.</span>
+          <strong>$2,999 MXN / mes</strong>
+        </div>
+        <div class="mrr-item">
+          <b>Crecimiento (Ads + SEO + GEO)</b>
+          <span>Campañas de alta intención en Google/Meta Ads + contenido mensual optimizado.</span>
+          <strong>$4,900 MXN / mes</strong>
+        </div>
+      </div>
+
+      <p class="small" style="text-align:center;margin-top:20px">¿Solo necesitas una <b>landing rápida de entrada</b> (hasta 3 secciones)? Disponible desde <b>$7,900 MXN</b> pago único (+ IVA). <a href="precios.html" style="color:#2EE9B9;font-weight:600">Abrir cotizador modular →</a></p>
     </div>
   </section>
 
@@ -815,10 +870,10 @@
       </div>
 
       <div class="grid-4 portfolio-thumbs">
-        <div class="mini"><img src="assets/lublend-1.webp" alt="LuBlend, tienda en línea" loading="lazy" width="720" height="450"></div>
-        <div class="mini"><img src="assets/ye6otay-1.webp" alt="Ye6otay" loading="lazy" width="720" height="450"></div>
-        <div class="mini"><img src="assets/ux-wireframes.webp" alt="UX Wireframes" loading="lazy" width="200" height="200"></div>
-        <div class="mini"><img src="assets/azul-metileno-dosis.webp" alt="Azul de Metileno Dosis" loading="lazy" width="640" height="400"></div>
+        <a class="mini" href="portafolio.html#case-casahidalgo" title="Casa Hidalgo — Sitio bilingüe + 3D"><img src="assets/casahidalgo-1.webp" alt="Casa Hidalgo — Medallas de colección" loading="lazy" width="720" height="450"></a>
+        <a class="mini" href="portafolio.html#case-krol" title="KROL — Constructora Guadalajara"><img src="assets/krol-1.webp" alt="KROL Edificación Estructural" loading="lazy" width="720" height="450"></a>
+        <a class="mini" href="software-para-administrar-condominios.html" title="Cuota Clara — Software para condominios"><img src="assets/condominios/condominios-panel.webp" alt="Cuota Clara — Panel para condominios" loading="lazy" width="720" height="450"></a>
+        <a class="mini" href="portafolio.html" title="Ye6 Otay — Logística San Diego"><img src="assets/ye6otay-1.webp" alt="Ye6 Otay logística fronteriza" loading="lazy" width="720" height="450"></a>
       </div>
 
       <div class="portfolio-cta">
@@ -864,7 +919,6 @@
 
       <div class="blog-cta reveal">
         <a class="btn primary" href="https://blog.vonoaweb.com/">Ver todos los artículos →</a>
-        <a class="btn ghost" href="https://blog.vonoaweb.com/tags/">Explorar por tema →</a>
       </div>
     </div>
   </section>
@@ -881,21 +935,19 @@
       <div class="faq-list reveal">
         <details>
           <summary>¿Cuánto cuesta una página web en Guadalajara con VonoaWeb?</summary>
-          <p>Desde $5,200 MXN en un solo pago con el Plan Impulso: hasta 3 secciones, diseño responsivo, botón de
-            WhatsApp y SEO básico. El Plan Presencia Pro, de hasta 6 secciones, cuesta $7,400 MXN, y una tienda en
-            línea, $10,500 MXN. Precios en pesos, IVA no incluido. <a href="precios.html">Ver todos los planes</a>.</p>
+          <p>Nuestro <b>Sistema Web Activo</b> cuesta <b>$12,500 MXN</b> en un solo pago (incluye redacción de textos tras entrevista de 25 min, diseño móvil &gt;90 PageSpeed, cotizador a WhatsApp, ficha Google Maps y SEO para IA). Si buscas una landing rápida de entrada de hasta 3 secciones, inicia en $7,900 MXN; y el sistema completo con Agente IA 24/7 cuesta $16,500 MXN de instalación + $3,900/mes. Precios más IVA, sin contratos forzosos. <a href="precios.html">Ver todos los planes</a>.</p>
         </details>
         <details>
-          <summary>¿Puedo ver mi página antes de pagar?</summary>
-          <p>Sí. Te mandamos gratis por WhatsApp, en 2 días hábiles, una maqueta de la página principal de tu negocio con tu marca, cómo se ve en computadora y en celular, y el precio por escrito. Si no te convence, no pagas nada. Si te gusta, pagas la mitad para empezar y la otra mitad al publicar. <a href="maqueta-gratis.html">Pide tu maqueta gratis</a>.</p>
+          <summary>¿Puedo ver una propuesta o diagnóstico antes de pagar?</summary>
+          <p>Sí. Te enviamos gratis una video-auditoría de 5 minutos sobre tu Google Maps, web y WhatsApp, y para negocios calificados presentamos un prototipo en vivo de tu nueva portada en una llamada de 15 minutos antes de iniciar. <a href="maqueta-gratis.html">Solicita tu diagnóstico gratis</a>.</p>
         </details>
         <details>
           <summary>¿En cuánto tiempo está lista mi página?</summary>
-          <p>Desde 7 días. El tiempo exacto depende del plan y de qué tan pronto nos compartes tus textos y fotos.</p>
+          <p>Publicada en <b>10 días hábiles garantizados</b> a partir de nuestra entrevista de 25 minutos (si nos atrasamos, te descontamos $500 MXN por cada día hábil extra).</p>
         </details>
         <details>
           <summary>¿El precio incluye hosting y dominio?</summary>
-          <p>Sí. Todos los paquetes incluyen hosting y dominio, o la instalación en el tuyo si ya tienes uno.</p>
+          <p>Sí. Incluye 90 días de hosting administrado y configuración de dominio a tu nombre; después puedes continuar con el Plan Cuidado ($1,490/mes) o administrarlo tú sin costo adicional.</p>
         </details>
         <details>
           <summary>¿Atienden solo en Guadalajara?</summary>
@@ -903,10 +955,8 @@
             a distancia con clientes del resto de México, de Estados Unidos y de Canadá.</p>
         </details>
         <details>
-          <summary>¿Qué hace el chatbot con IA y cuánto cuesta?</summary>
-          <p>Contesta a tus clientes en WhatsApp y en tu sitio las 24 horas, califica a los prospectos y te los pasa
-            listos para cotizar. El plan Asistente IA cuesta $4,999 MXN de instalación más $2,999 MXN al mes e incluye
-            200 conversaciones al mes.</p>
+          <summary>¿Qué hace el agente con IA y cuánto cuesta?</summary>
+          <p>Contesta a tus clientes en WhatsApp Business y en tu sitio en menos de 30 segundos las 24 horas, filtra curiosos, califica presupuesto/urgencia y reactiva prospectos en visto a las 24h y 72h. El <b>Sistema Captación IA 360™</b> (Web + Agente IA hasta 1,000 conv./mes) cuesta $16,500 MXN setup + $3,900/mes; si ya tienes sitio web, el módulo Asistente IA inicia en $4,999 setup + $2,999/mes.</p>
         </details>
         <details>
           <summary>¿Tengo que firmar un contrato forzoso?</summary>
@@ -927,9 +977,7 @@
         </details>
         <details>
           <summary>¿También hacen tiendas en línea?</summary>
-          <p>Sí. El plan Premium, de $10,500 MXN, es una tienda WooCommerce con pasarelas de pago, carga de hasta 10
-            productos y analíticas. Un ejemplo es <a href="https://lublend.com/" target="_blank" rel="noopener">LuBlend</a>,
-            la tienda de mezclas gourmet para bebidas que hicimos.</p>
+          <p>Sí. Tiendas en línea WooCommerce o Shopify completas desde <b>$24,500 MXN</b> con pasarelas de pago, analíticas y diseño de conversión. Un ejemplo real es <a href="https://lublend.com/" target="_blank" rel="noopener">LuBlend</a>.</p>
         </details>
         <details>
           <summary>¿También hacen sistemas a la medida?</summary>
@@ -1077,8 +1125,8 @@
         <p>Nuestro equipo está listo para crear una solución en <b>diseño web para PYMES</b> que se adapte a tus
           necesidades, objetivos y presupuesto.</p>
         <ul class="c-info">
-          <li><b>WhatsApp</b><span>Cotiza directo por WhatsApp →</span></li>
-          <li><b>Correo</b><span><!--email_off-->hola@vonoaweb.com<!--/email_off--></span></li>
+          <li><b>WhatsApp</b><a href="https://wa.me/5215644645574?text=Hola%2C%20vengo%20de%20vonoaweb.com%20y%20me%20interesa%20cotizar%20un%20proyecto." target="_blank" rel="noopener" style="color:#2EE9B9;font-weight:600">Cotiza directo por WhatsApp →</a></li>
+          <li><b>Correo</b><a href="mailto:hola@vonoaweb.com" style="color:#E6EDF9"><!--email_off-->hola@vonoaweb.com<!--/email_off--></a></li>
           <li><b>Base</b><span>Zapopan, Jalisco · México</span></li>
           <li><b>Horario</b><span>Lun–Vie · 9:00–18:00</span></li>
         </ul>
@@ -1086,14 +1134,17 @@
       <form class="form" id="contact-form">
         <label><span>Nombre</span><input name="name" required placeholder="Tu nombre"></label>
         <label><span>Negocio</span><input name="biz" placeholder="Nombre de tu negocio"></label>
-        <label class="full"><span>Correo</span><input name="email" type="email" required placeholder="tu@email.com"></label>
+        <label><span>Correo</span><input name="email" type="email" required placeholder="tu@email.com"></label>
+        <label><span>WhatsApp</span><input name="phone" type="tel" inputmode="tel" placeholder="33 1234 5678"></label>
         <label><span>Servicio de interés</span>
           <select name="service">
             <option value="">Selecciona...</option>
             <option>Diseño de páginas web</option>
             <option>Chatbots con IA</option>
+            <option>SEO para IA (ChatGPT / Gemini)</option>
             <option>Automatización de procesos</option>
             <option>Marketing Digital + SEO</option>
+            <option>Software para condominios (Cuota Clara)</option>
             <option>Software a la medida (sin rentas)</option>
             <option>Sistemas personalizados con IA</option>
             <option>Otro</option>
@@ -1102,10 +1153,21 @@
         <label><span>Presupuesto estimado</span>
           <select name="budget">
             <option value="">Selecciona...</option>
-            <option>Menos de $5,000 MXN</option>
-            <option>$5,000 – $10,000 MXN</option>
+            <option>$5,200 – $10,000 MXN</option>
             <option>$10,000 – $20,000 MXN</option>
-            <option>Más de $20,000 MXN</option>
+            <option>$20,000 – $50,000 MXN</option>
+            <option>Más de $50,000 MXN</option>
+          </select>
+        </label>
+        <label class="full"><span>¿Cómo nos encontraste?</span>
+          <select name="fuente">
+            <option value="">Selecciona... (opcional)</option>
+            <option>Google</option>
+            <option>ChatGPT, Gemini u otra IA</option>
+            <option>Google Maps</option>
+            <option>Instagram, Facebook o TikTok</option>
+            <option>Me lo recomendó alguien</option>
+            <option>Otro</option>
           </select>
         </label>
         <label class="full"><span>Cuéntanos tu idea</span><textarea name="msg" rows="4" placeholder="¿Qué necesitas? ¿Tienes sitio web actualmente?"></textarea></label>
@@ -1172,7 +1234,6 @@
             <a href="nosotros.html">Nosotros</a>
             <a href="portafolio.html">Portafolio</a>
             <a href="https://blog.vonoaweb.com/">Blog</a>
-            <a href="https://blog.vonoaweb.com/tags/">Temas del blog</a>
             <a href="contacto.html">Contacto</a>
             <a href="/en/" hreflang="en">English site</a>
           </div>
@@ -1213,13 +1274,13 @@
     </div>
   </footer>
 
+  <!-- Cola sincrona de gtag/dataLayer para no perder conversiones en los primeros 3s -->
+  <script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};</script>
+
   <!-- ======= CHATBOT IA: vive en /vona-chat.js (una sola version para todo el sitio) ======= -->
-<script src="/vona-chat.js?v=2" defer></script>
-
-  </div>
-
-
-  <script src="site.js?v=6" defer></script>
+  <script src="/vona-chat.js?v=4" defer></script>
+  <script src="site.js?v=7" defer></script>
+  <script src="roi-calc.js?v=2" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>
