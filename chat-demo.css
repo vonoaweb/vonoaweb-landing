@@ -1,0 +1,120 @@
+/* Demo del chatbot por WhatsApp en servicios.html (VonoaWeb, dic-2026).
+   Solo colores de la marca: azul marino, cian y blanco (y tonos de esos mismos). */
+.cd{--cd-fondo:#0A1532;--cd-barra:#0F2040;--cd-entra:#172B52;--cd-sale:#134A54;--cd-chip:#132650;
+  position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:440px;margin:0 auto}
+
+/* Selector de giro */
+.cd-giros{display:flex;flex-direction:column;align-items:center;gap:8px}
+.cd-giros-label{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-muted,#94A3B8)}
+.cd-giros-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.cd-giro{height:34px;padding:0 15px;border-radius:999px;border:1px solid rgba(148,163,184,.32);background:transparent;color:#C9D4E5;font:500 13px/1 var(--font-body);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.cd-giro:hover{border-color:rgba(46,233,185,.6);color:#fff}
+.cd-giro[aria-pressed="true"]{background:var(--vw-cyan,#2EE9B9);border-color:var(--vw-cyan,#2EE9B9);color:#06282A}
+.cd-giro:focus-visible,.cd-real:focus-visible{outline:2px solid var(--vw-cyan,#2EE9B9);outline-offset:3px}
+
+/* Celular */
+.cd-stage{position:relative;padding-bottom:26px}
+.cd-phone{position:relative;width:300px;height:600px;padding:10px;border-radius:48px;background:#02060E;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 0 0 1px rgba(46,233,185,.12),0 40px 80px -24px rgba(0,0,0,.75)}
+.cd-screen{position:relative;display:flex;flex-direction:column;height:100%;border-radius:38px;overflow:hidden;background:var(--cd-fondo);font-family:var(--font-body);color:#EEF3FB}
+.cd-island{position:absolute;top:10px;left:50%;width:86px;height:25px;margin-left:-43px;border-radius:999px;background:#02060E;z-index:2}
+.cd-status{display:flex;align-items:center;justify-content:space-between;height:44px;padding:8px 22px 0 30px;background:var(--cd-barra);font-size:13px;font-weight:600}
+.cd-sys{display:flex;align-items:center;gap:5px}
+.cd-sys svg{display:block}
+.cd-head{display:flex;align-items:center;gap:8px;padding:4px 14px 10px 6px;background:var(--cd-barra)}
+.cd-head > svg{flex:none;color:#C9D4E5}
+.cd-avatar{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#18356A;color:var(--vw-cyan,#2EE9B9)}
+.cd-avatar svg{display:block}
+.cd-who{flex:1;min-width:0;display:flex;flex-direction:column}
+.cd-name{font-size:15px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cd-sub{font-size:12px;line-height:1.3;color:#94A3B8;transition:color .2s}
+.cd-sub.is-typing{color:var(--vw-cyan,#2EE9B9)}
+.cd-calls{flex:none;display:flex;gap:18px;color:#C9D4E5}
+
+/* Conversación */
+.cd-chat{flex:1;display:flex;flex-direction:column;gap:6px;padding:10px 10px 14px;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;overscroll-behavior:contain}
+.cd-chat::-webkit-scrollbar{display:none}
+.cd-date{align-self:center;margin:2px 0 8px;padding:4px 10px;border-radius:8px;background:var(--cd-chip);font-size:11px;font-weight:500;color:#B6C2D8}
+.cd-msg{position:relative;flex:none;max-width:84%;padding:6px 9px 7px;border-radius:10px;font-size:13.5px;line-height:1.36;overflow-wrap:anywhere}
+.cd-in{align-self:flex-start;background:var(--cd-entra);border-top-left-radius:3px}
+.cd-out{align-self:flex-end;background:var(--cd-sale);border-top-right-radius:3px}
+.cd-sp{display:inline-block;width:54px;height:1px}
+.cd-out .cd-sp{width:72px}
+.cd-meta{position:absolute;right:8px;bottom:5px;display:inline-flex;align-items:center;gap:3px;font-size:10.5px;line-height:1;color:rgba(230,237,249,.62);white-space:nowrap}
+.cd-rich .cd-meta{position:static;display:flex;justify-content:flex-end;margin-top:5px}
+.cd-ticks{display:block;color:rgba(230,237,249,.55);transition:color .3s}
+.cd-ticks.is-read{color:var(--vw-cyan,#2EE9B9)}
+.cd-grp{flex:none;align-self:flex-start;display:grid;gap:3px;max-width:84%}
+.cd-grp .cd-msg{max-width:none}
+.cd-btn{position:relative;overflow:hidden;padding:8px 10px;border-radius:8px;background:var(--cd-entra);color:var(--vw-cyan,#2EE9B9);font-size:13px;font-weight:600;text-align:center}
+.cd-btn.is-press::after{content:"";position:absolute;inset:0;background:rgba(46,233,185,.24);animation:cdTap .55s ease-out forwards}
+.cd-grp.is-used .cd-btn:not(.is-press){opacity:.5}
+.cd-typing{flex:none;align-self:flex-start;display:flex;gap:4px;padding:11px 12px;border-radius:10px;border-top-left-radius:3px;background:var(--cd-entra)}
+.cd-typing i{width:6px;height:6px;border-radius:50%;background:#94A3B8;animation:cdDot 1.1s ease-in-out infinite}
+.cd-typing i:nth-child(2){animation-delay:.15s}
+.cd-typing i:nth-child(3){animation-delay:.3s}
+.cd-doc{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 8px;margin:-1px -3px 0 -4px;border-radius:7px;background:#10224A}
+.cd-doc-ic{flex:none;display:grid;place-items:center;width:34px;height:40px;border-radius:5px;background:#1B3A70;color:var(--vw-cyan,#2EE9B9)}
+.cd-doc b{display:block;font-size:13px;font-weight:600}
+.cd-doc small{display:block;margin-top:2px;font-size:11px;color:#94A3B8}
+.cd-map{position:relative;display:block;width:196px;height:92px;margin:-1px -4px 6px -5px;border-radius:7px;overflow:hidden;background-color:#0D2C45;
+  background-image:linear-gradient(90deg,transparent 47%,rgba(148,163,184,.24) 47%,rgba(148,163,184,.24) 52%,transparent 52%),
+    linear-gradient(0deg,transparent 57%,rgba(148,163,184,.24) 57%,rgba(148,163,184,.24) 63%,transparent 63%),
+    linear-gradient(28deg,transparent 31%,rgba(148,163,184,.15) 31%,rgba(148,163,184,.15) 35%,transparent 35%),
+    repeating-linear-gradient(90deg,transparent 0 24px,rgba(148,163,184,.08) 24px 26px),
+    repeating-linear-gradient(0deg,transparent 0 21px,rgba(148,163,184,.08) 21px 23px)}
+.cd-map svg{position:absolute;left:50%;top:50%;transform:translate(-50%,-85%);color:var(--vw-cyan,#2EE9B9);filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+.cd-loc{display:block;font-size:13px;font-weight:600}
+
+/* Barra para escribir */
+.cd-input{display:flex;align-items:center;gap:6px;padding:8px 8px 16px;background:var(--cd-fondo)}
+.cd-field{flex:1;min-width:0;display:flex;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:999px;background:var(--cd-chip);color:#7F8BA3;font-size:13.5px}
+.cd-field svg{flex:none;display:block}
+.cd-typed{flex:1;min-width:0;overflow:hidden;white-space:nowrap;color:#EEF3FB}
+.cd-typed:empty::before{content:"Mensaje";color:#7F8BA3}
+.cd-typed.is-typing::after{content:"";display:inline-block;width:1.5px;height:15px;margin-left:1px;vertical-align:-3px;background:var(--vw-cyan,#2EE9B9);animation:cdCaret 1s steps(1) infinite}
+.cd-send{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--vw-cyan,#2EE9B9);color:#06282A;transition:transform .12s}
+.cd-send svg{display:block}
+.cd-send .cd-i-send,.cd-send.is-send .cd-i-mic{display:none}
+.cd-send.is-send .cd-i-send{display:block}
+.cd-send.is-press{transform:scale(.86)}
+
+/* Aviso que le llega al dueño */
+.cd-aviso{position:absolute;left:50%;bottom:0;z-index:3;display:flex;align-items:center;gap:10px;width:max-content;max-width:290px;padding:10px 16px 10px 10px;border-radius:14px;background:#fff;color:#0B1A3A;
+  box-shadow:0 18px 40px -12px rgba(0,0,0,.6);opacity:0;transform:translate(-50%,12px);transition:opacity .35s,transform .5s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.cd-aviso.is-on{opacity:1;transform:translate(-50%,0)}
+.cd-aviso-ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#0F2040;color:var(--vw-cyan,#2EE9B9)}
+.cd-aviso-ic svg{display:block}
+.cd-aviso-t{display:block;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#4B5B78}
+.cd-aviso-x{display:block;margin-top:2px;font-size:13.5px;font-weight:600;line-height:1.3}
+
+/* Pie */
+.cd-cap{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:400px;text-align:center}
+.cd-cap-txt{font-size:12.5px;color:var(--fg-muted,#94A3B8)}
+.cd-real{padding:4px 2px;color:var(--vw-cyan,#2EE9B9);font-size:13.5px;font-weight:600;text-decoration:none}
+.cd-real:hover{text-decoration:underline;text-underline-offset:3px}
+.cd-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.cd-entra{animation:cdIn .3s cubic-bezier(.22,1,.36,1) both}
+@keyframes cdIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes cdDot{0%,60%,100%{opacity:.4;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes cdTap{from{opacity:1}to{opacity:0}}
+@keyframes cdCaret{50%{opacity:0}}
+
+/* En celular: primero el título y la descripción, luego la demo, luego la lista y el precio */
+@media (max-width:900px){
+  .svc-detail.svc-detail--chat{gap:16px}
+  .svc-detail--chat .svc-detail-text{display:contents}
+  .svc-detail--chat .svc-detail-text > *{order:3}
+  .svc-detail--chat .svc-detail-text > .overline,
+  .svc-detail--chat .svc-detail-text > h2,
+  .svc-detail--chat .svc-detail-text > p:first-of-type{order:1}
+  .svc-detail.svc-detail--chat .svc-detail-vis--media{order:2;margin:12px 0 8px}
+}
+@media (max-width:380px){
+  .cd-phone{width:280px;height:570px}
+}
+@media (prefers-reduced-motion:reduce){
+  .cd-entra,.cd-typing i,.cd-typed.is-typing::after,.cd-btn.is-press::after{animation:none}
+  .cd-aviso{transition:none}
+}
