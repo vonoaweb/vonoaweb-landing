@@ -284,6 +284,29 @@
       <label><span>WhatsApp</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="33 1234 5678"></label>
       <label><span>Correo</span><input name="email" type="email" required autocomplete="email" placeholder="tu@email.com"></label>
       <label class="full"><span>Tu página, Instagram o Facebook actual</span><input name="site" placeholder="Opcional: enlace o @usuario"></label>
+      <label class="full"><span>¿Cómo nos encontraste?</span>
+        <select name="fuente" style="width:100%;max-width:100%">
+          <option value="">Selecciona... (opcional)</option>
+          <optgroup label="Me lo recomendó una IA">
+            <option>ChatGPT</option>
+            <option>Claude</option>
+            <option>Gemini (Google)</option>
+            <option>Muse o Meta AI (WhatsApp, Instagram, Facebook)</option>
+            <option>Copilot (Microsoft)</option>
+            <option>Perplexity</option>
+            <option>Grok</option>
+            <option>DeepSeek</option>
+            <option>Otra IA</option>
+          </optgroup>
+          <optgroup label="Otro">
+            <option>Lo busqué en Google</option>
+            <option>Google Maps</option>
+            <option>Instagram, Facebook o TikTok</option>
+            <option>Me lo recomendó alguien</option>
+            <option>Otro</option>
+          </optgroup>
+        </select>
+      </label>
       <label class="full"><span>¿A qué se dedica tu negocio y qué quieres lograr?</span><textarea name="msg" rows="4" required placeholder="Ej.: taller mecánico en Zapopan, queremos que nos encuentren en Google y nos escriban por WhatsApp"></textarea></label>
       <!-- honeypot anti-spam -->
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -446,7 +469,7 @@
 
 </div>
 
-<script src="site.js?v=5" defer></script>
+<script src="site.js?v=6" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>

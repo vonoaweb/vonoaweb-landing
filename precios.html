@@ -187,6 +187,7 @@
     .faq-list details[open] summary::after{content:"\2013"}
     .faq-list p{margin-top:12px;font-size:14.5px;line-height:1.65;color:var(--fg-muted)}
   </style>
+<style>.garantia-box{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;padding:36px;border:1px solid rgba(46,233,185,.35);border-radius:20px;background:rgba(46,233,185,.06)}.garantia-box ul{list-style:none;padding:0;margin:12px 0 0}.garantia-box li{padding:10px 0;border-bottom:1px solid rgba(148,163,184,.08);font-size:15px;color:#D4DDEF;display:flex;gap:10px;line-height:1.5}.garantia-box li::before{content:"✓";color:var(--vw-cyan);font-weight:700}.garantia-box li b{color:#fff;font-weight:600;display:contents}.garantia-box p{color:var(--fg-muted);line-height:1.7;margin:0 0 16px}@media(max-width:800px){.garantia-box{grid-template-columns:1fr;gap:28px;padding:24px}}</style>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -263,7 +264,7 @@
       </div>
 
       <div class="plan hot">
-        <div class="plan-badge" style="background:#2EE9B9; color:#07102a;">★ Nuestro Diferenciador</div>
+        <div class="badge" style="background:#2EE9B9; color:#07102a;">★ Nuestro Diferenciador</div>
         <span class="overline plan-name">Transformación IA</span>
         <p class="plan-for">Potencia tus ventas con un vendedor virtual 24/7 en tu web y WhatsApp.</p>
         <div class="price" style="margin-bottom: 4px;"><span class="cur">$</span><span class="big" style="font-size:38px;">5,999</span><span class="unit">MXN (Setup)</span></div>
@@ -298,36 +299,38 @@
     <div class="section-head reveal">
       <span class="overline">Diseño Tradicional</span>
       <h2>Planes solo de Diseño Web</h2>
-      <p class="lede-sec">Sitios informativos o tiendas en línea de pago único.</p>
+      <p class="lede-sec">Un solo pago, sin rentas. Primero ves tu maqueta gratis; si te gusta, pagas la mitad al empezar y la mitad al publicar.</p>
     </div>
     <div class="grid-3 plans reveal">
       <div class="plan">
         <span class="overline plan-name">Plan Impulso</span>
-        <p class="plan-for">Ideal para emprendedores y negocios que necesitan estar en línea.</p>
+        <p class="plan-for">Para que te encuentren en Google y te escriban por WhatsApp.</p>
         <div class="price"><span class="cur">$</span><span class="big" style="font-size:38px;">5,200</span><span class="unit">MXN</span></div>
         <ul class="plan-list">
+          <li><b>Botón directo a tu WhatsApp</b></li>
+          <li>Lista para aparecer en Google (SEO básico)</li>
+          <li>Se ve bien en celular y computadora</li>
           <li>Hasta 3 secciones</li>
-          <li>Diseño responsivo</li>
-          <li>Botón de WhatsApp manual</li>
-          <li>SEO básico</li>
         </ul>
         <a class="btn ghost full" href="#calculadora" onclick="seleccionarPlan('impulso')">Elegir plan →</a>
       </div>
-      <div class="plan">
+      <div class="plan hot">
+        <div class="badge">Recomendado</div>
         <span class="overline plan-name">Plan Presencia Pro</span>
-        <p class="plan-for">Haz que tu marca destaque con mayor nivel de secciones y diseño.</p>
+        <p class="plan-for">Para que, entre varias opciones, te elijan a ti.</p>
         <div class="price"><span class="cur">$</span><span class="big" style="font-size:38px;">7,400</span><span class="unit">MXN</span></div>
         <ul class="plan-list">
-          <li>Hasta 6 secciones</li>
-          <li>Animaciones suaves</li>
-          <li>Integración con redes</li>
+          <li><b>Todo lo del Plan Impulso</b></li>
+          <li><b>Revisamos y completamos tu ficha de Google Maps</b></li>
+          <li>Tus redes y reseñas dentro de la página</li>
           <li>SEO técnico inicial</li>
+          <li>Hasta 6 secciones, con animaciones</li>
         </ul>
-        <a class="btn ghost full" href="#calculadora" onclick="seleccionarPlan('presencia')">Elegir plan →</a>
+        <a class="btn primary full" href="#calculadora" onclick="seleccionarPlan('presencia')">Elegir plan →</a>
       </div>
       <div class="plan">
         <span class="overline plan-name">Premium</span>
-        <p class="plan-for">Empieza a vender en línea hoy. Tienda e-commerce.</p>
+        <p class="plan-for">Para vender en línea y cobrar con tarjeta, también de noche.</p>
         <div class="price"><span class="cur">$</span><span class="big" style="font-size:38px;">10,500</span><span class="unit">MXN</span></div>
         <ul class="plan-list">
           <li>Tienda en línea (WooCommerce)</li>
@@ -336,6 +339,28 @@
           <li>Analíticas integradas</li>
         </ul>
         <a class="btn ghost full" href="#calculadora" onclick="seleccionarPlan('premium')">Elegir plan →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= GARANTIA Y BONOS (borrador) ======= -->
+<section class="section" style="padding-top:0;padding-bottom:0">
+  <div class="container">
+    <div class="garantia-box reveal">
+      <div>
+        <span class="overline">Primero ves, luego pagas</span>
+        <h2 style="font-size:clamp(24px,3vw,32px);margin:8px 0 12px">Si tu maqueta no te convence, no pagas nada</h2>
+        <p>Te mandamos la maqueta de tu página por WhatsApp en 2 días hábiles, con tu marca y con el precio por escrito. Solo si te gusta pagas la mitad para empezar. Y después de publicar, los ajustes pequeños son gratis los primeros 30 días.</p>
+        <a class="btn primary" href="maqueta-gratis.html" style="margin-top:8px">Pide tu maqueta gratis →</a>
+      </div>
+      <div>
+        <span class="overline">Incluido con cualquier plan de diseño web</span>
+        <ul>
+          <li><b>Un QR para tu mostrador</b> que lleva a tu página y te dice cuántas personas lo escanean</li>
+          <li><b>Mensaje listo para pedir reseñas</b> en Google a tus clientes</li>
+          <li><b>El dominio, el código y el contenido son tuyos</b>, sin rentas obligatorias</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -863,7 +888,7 @@
 })();
 </script>
 
-<script src="site.js?v=5" defer></script>
+<script src="site.js?v=6" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>

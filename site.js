@@ -279,10 +279,14 @@
         mensaje: form.querySelector('[name=msg]').value,
         // Opcionales: solo los tiene el formulario de maqueta-gratis.html
         whatsapp: form.querySelector('[name=phone]')?.value || '',
-        sitio_actual: form.querySelector('[name=site]')?.value || ''
+        sitio_actual: form.querySelector('[name=site]')?.value || '',
+        // Como llego el cliente (ChatGPT, la IA de Meta, Google...): para medir
+        // cuantos prospectos mandan las IA, que el analitico no siempre distingue
+        como_nos_encontro: form.querySelector('[name=fuente]')?.value || ''
       };
       if (!payload.whatsapp) delete payload.whatsapp;
       if (!payload.sitio_actual) delete payload.sitio_actual;
+      if (!payload.como_nos_encontro) delete payload.como_nos_encontro;
 
       // Si el envio falla (sin conexion, Web3Forms caido o bloqueado por la CSP
       // de Cloudflare, como paso en sep-2026) el prospecto no se pierde: se le
@@ -298,6 +302,7 @@
           'Correo: ' + payload.email,
           payload.whatsapp ? 'WhatsApp: ' + payload.whatsapp : '',
           payload.sitio_actual ? 'Sitio o redes: ' + payload.sitio_actual : '',
+          payload.como_nos_encontro ? 'Nos encontró por: ' + payload.como_nos_encontro : '',
           payload.mensaje ? 'Mensaje: ' + payload.mensaje : ''
         ].filter(Boolean).join('\n');
         const box = document.createElement('div');
