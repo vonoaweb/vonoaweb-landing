@@ -8,7 +8,7 @@
   roots.forEach(function (root) {
     var cur = (root.dataset.currency || 'MXN').toUpperCase();
     var isUsd = cur === 'USD';
-    var planMonthly = parseInt(root.dataset.planMonthly || (isUsd ? '495' : '3900'), 10);
+    var planMonthly = parseInt(root.dataset.planMonthly || (isUsd ? '495' : '3500'), 10);
     var waNum = root.dataset.wa || '5215644645574';
 
     var inMsgs = root.querySelector('[data-roi-msgs]');

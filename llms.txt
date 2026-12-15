@@ -1,6 +1,6 @@
 # VonoaWeb
 
-> Estudio de diseño web de conversión, inteligencia artificial y software a la medida en Guadalajara, México (Zapopan, Jalisco). Construimos sistemas web propios con ingeniería probada (Sistema Web Activo desde $12,500 MXN pago único, Landing de Entrada desde $7,900 MXN, Sistema Captación IA 360™ $16,500 + $3,900/mes) y software para condominios (Cuota Clara).
+> Estudio de diseño web de conversión, inteligencia artificial y software a la medida en Guadalajara, México (Zapopan, Jalisco). Construimos sistemas web propios con ingeniería probada (Landing Express desde $5,900 MXN, Sistema Web Activo $9,900 MXN pago único, Tiendas E-commerce desde $14,900 MXN, Sistema Captación IA 360™ $14,900 + $3,500/mes) y software para condominios (Cuota Clara).
 
 - Nombre: VonoaWeb (también escrito "Vonoa Web").
 - Ubicación: Zapopan, en la zona metropolitana de Guadalajara, Jalisco, México. Atiende Guadalajara, Zapopan, Tlaquepaque, Tonalá y, a distancia, el resto de México (tiene clientes en la Ciudad de México). Para Estados Unidos y Canadá tiene un sitio en inglés con precios en dólares: https://vonoaweb.com/en/
@@ -21,13 +21,13 @@ En pesos mexicanos (MXN), IVA no incluido, sin contratos forzosos. Los precios v
 
 Sistemas web de pago único (100% propiedad del cliente, sin contratos forzosos):
 
-- Landing Rápida de Entrada, $7,900 MXN: hasta 3 secciones, diseño responsivo rápido, botón de WhatsApp y SEO base.
-- Sistema Web Activo (Recomendado), $12,500 MXN: entrevista de 25 min con redacción de copy 100% incluida, hasta 5 secciones/páginas (móvil >90 PageSpeed), cotizador/pre-calificador a WhatsApp, optimización Google Business Profile + SEO para IA (llms.txt + Schema), Kit QR mostrador + guión reseñas + 90 días hosting administrado. Garantía de entrega en 10 días hábiles (-$500/día si hay atraso).
-- Tienda E-commerce Completa, desde $24,500 MXN: tienda WooCommerce o Shopify con pasarelas de pago, SEO técnico y analíticas.
+- Landing Express, $5,900 MXN: 1 página / hasta 3 secciones, diseño responsivo rápido, botón de WhatsApp y SEO base (el cliente entrega textos y fotos; entrega en 7 días hábiles).
+- Sistema Web Activo (★ Más elegido), $9,900 MXN: entrevista de 25 min con redacción de copy 100% incluida, hasta 5 secciones/páginas (móvil >90 PageSpeed), cotizador/pre-calificador a WhatsApp, optimización Google Business Profile + SEO para IA (llms.txt + Schema), Kit QR mostrador + guión reseñas + 90 días hosting administrado. Garantía de entrega en 10 días hábiles (-$500/día si hay atraso).
+- Tienda E-commerce Completa, desde $14,900 MXN: tienda WooCommerce o Shopify con pasarelas de pago, SEO técnico y analíticas.
 
 Inteligencia artificial, automatización y continuidad (instalación más mensualidad, sin plazo forzoso):
 
-- Sistema Captación IA 360™ (Estrella), $16,500 MXN de instalación + $3,900 MXN al mes: todo el Sistema Web Activo (100% propiedad del cliente) + Agente Comercial IA 24/7 en WhatsApp Business y Web (hasta 1,000 conversaciones/mes) + seguimiento automático 24h y 72h + tablero mensual de leads + garantía de 60 días sin riesgo.
+- Sistema Captación IA 360™, $14,900 MXN de instalación + $3,500 MXN al mes: todo el Sistema Web Activo (100% propiedad del cliente) + Agente Comercial IA 24/7 en WhatsApp Business y Web (hasta 1,000 conversaciones/mes) + seguimiento automático 24h y 72h + tablero mensual de leads + garantía de 60 días sin riesgo.
 - Módulo Asistente IA (para sitios existentes), $4,999 de instalación + $2,999 al mes: agente IA 24/7 en WhatsApp + Web (hasta 1,000 conversaciones/mes).
 - Automatización de procesos, $2,999 de instalación + $1,999 al mes por flujo: seguimiento a prospectos y cotizaciones automáticas.
 - Plan Cuidado & Google Maps, $1,490 MXN al mes: hosting administrado, seguridad, respaldos y actualización de ficha Google.
@@ -48,7 +48,7 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 - [Inicio](https://vonoaweb.com/): qué hace VonoaWeb y para quién.
 - [Servicios](https://vonoaweb.com/servicios.html): diseño web, chatbots con IA, automatización, marketing y SEO.
 - [Chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html): qué hace el asistente, para qué negocios sirve, planes y preguntas frecuentes.
-- [Páginas web con IA en Guadalajara](https://vonoaweb.com/paginas-web-con-ia-guadalajara.html): Sistema Web Activo ($12,500 MXN pago único), Landing de Entrada ($7,900 MXN) o Sistema Captación IA 360™ ($16,500 MXN de instalación + $3,900 MXN al mes). Listo en 10 días hábiles garantizados; la página y el código son 100% del cliente.
+- [Páginas web con IA en Guadalajara](https://vonoaweb.com/paginas-web-con-ia-guadalajara.html): Landing Express ($5,900 MXN pago único), Sistema Web Activo ($9,900 MXN pago único) o Sistema Captación IA 360™ ($14,900 MXN de instalación + $3,500 MXN al mes). Listo en 7 a 10 días hábiles garantizados; la página y el código son 100% del cliente.
 - [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html): SEO, Perfil de Negocio de Google, Google Ads y Meta Ads desde $4,900 MXN al mes (el presupuesto de anuncios se paga aparte, directo a Google y Meta). Qué incluye, en cuánto tiempo se ven resultados y preguntas frecuentes.
 - [SEO para IA](https://vonoaweb.com/seo-para-ia.html): que ChatGPT, Gemini, Meta AI, Copilot y Perplexity recomienden al negocio del cliente. Incluye revisar que los robots de IA puedan entrar, llms.txt, datos estructurados, Perfil de Google y Bing Places, 2 artículos al mes, reseñas y menciones, y medición mensual en los asistentes. Desde $2,999 MXN al mes por sitio, IVA no incluido, sin contrato forzoso. VonoaWeb ya recibe clientes que la encontraron preguntándole a ChatGPT y a Meta AI.
 - [Automatización de procesos](https://vonoaweb.com/automatizacion-de-procesos.html): cotizaciones automáticas, seguimiento a prospectos e integración de herramientas; $2,999 MXN de instalación + $1,999 MXN al mes por automatización. Ejemplos y preguntas frecuentes.
@@ -56,12 +56,12 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 - [Control de acceso para condominios](https://vonoaweb.com/control-de-acceso-para-condominios.html): pases con código QR que el vecino manda por WhatsApp; la caseta los revisa desde el celular y queda una bitácora de quién entró a cada casa. Sin descargar apps ni rentas por casa; incluido en Cuota Clara (desde $23,000 MXN + IVA pago único) o cotizable solo para caseta.
 - [Software para administrar condominios (Cuota Clara)](https://vonoaweb.com/software-para-administrar-condominios.html): cobranza de cuotas, avisos de adeudo por WhatsApp o correo, recibos con folio, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Los pagos no se borran: se cancelan con su motivo. Desde $26,000 MXN (+ IVA) + $990/mes nube/soporte (o versión oficina desde $23,000 MXN pago único), sin rentas por casa. Demo en línea con datos de ejemplo.
 - [Video-Diagnóstico Digital Gratis (5 min)](https://vonoaweb.com/maqueta-gratis.html): el negocio deja sus datos y VonoaWeb graba gratis un video de 5 minutos auditando su Google Maps, visibilidad en ChatGPT y flujo de WhatsApp, junto con una propuesta clara por escrito.
-- [Tienda en línea](https://vonoaweb.com/tienda-en-linea.html): tiendas WooCommerce o Shopify completas desde $24,500 MXN pago único, qué incluyen y cómo se trabaja.
-- Páginas web por giro, con lo que debe tener la página de cada tipo de negocio y sus preguntas frecuentes (Sistema Web Activo $12,500 MXN · Landing Rápida $7,900 MXN en un solo pago):
+- [Tienda en línea](https://vonoaweb.com/tienda-en-linea.html): tiendas WooCommerce o Shopify completas desde $14,900 MXN pago único, qué incluyen y cómo se trabaja.
+- Páginas web por giro, con lo que debe tener la página de cada tipo de negocio y sus preguntas frecuentes (Landing Express $5,900 MXN · Sistema Web Activo $9,900 MXN en un solo pago):
   - [Dentistas](https://vonoaweb.com/paginas-web-para-dentistas.html)
   - [Médicos y consultorios](https://vonoaweb.com/paginas-web-para-medicos.html)
   - [Restaurantes](https://vonoaweb.com/paginas-web-para-restaurantes.html)
-- [Páginas web en Zapopan](https://vonoaweb.com/paginas-web-zapopan.html): diseño de páginas web para negocios de Zapopan, Jalisco, donde está VonoaWeb. Desde $7,900 MXN (Landing) y $12,500 MXN (Sistema Web Activo); ejemplo real: CIAPSA, imprenta offset de Zapopan.
+- [Páginas web en Zapopan](https://vonoaweb.com/paginas-web-zapopan.html): diseño de páginas web para negocios de Zapopan, Jalisco, donde está VonoaWeb. Desde $5,900 MXN (Landing Express) y $9,900 MXN (Sistema Web Activo); ejemplo real: CIAPSA, imprenta offset de Zapopan.
 - [Páginas web en Puerto Vallarta](https://vonoaweb.com/paginas-web-puerto-vallarta.html): diseño web para negocios de Puerto Vallarta y Bahía de Banderas, en español e inglés. VonoaWeb los atiende a distancia desde Zapopan; no tiene oficina en Puerto Vallarta.
 - [Precios](https://vonoaweb.com/precios.html): planes y cotizador interactivo.
 - [Precios de páginas web en Guadalajara: comparativa de 8 agencias](https://vonoaweb.com/precios-paginas-web-guadalajara.html): los precios que publican en su propio sitio 8 agencias de Guadalajara y Zapopan, VonoaWeb incluida (paquete más económico y más completo, IVA y tiempo de entrega), con la liga a la fuente de cada uno. Revisados el 10 de diciembre de 2026: el paquete más económico de cada agencia va de $2,000 a $14,899 MXN.
