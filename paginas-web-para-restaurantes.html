@@ -48,7 +48,7 @@
   @font-face{font-family:'DM Sans Fallback';font-weight:400 500;src:local('Arial'),local('ArialMT'),local('Helvetica');size-adjust:104%;ascent-override:95%;descent-override:30%;line-gap-override:0%}
   @font-face{font-family:'DM Sans Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:102%;ascent-override:97%;descent-override:30%;line-gap-override:0%}
 </style>
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=12">
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
        justa (870px de contenido y el burger entra a los 900). */
@@ -310,8 +310,9 @@
       <a class="btn primary" href="contacto.html">Cotizar mi página →</a>
     </div>
     <div class="svc-detail-vis svc-detail-vis--media">
-      <div class="svc-visual-card">
-        <img src="assets/svc-diseno-web.webp" alt="Render 3D de laptop y celular mostrando diseño web con menú digital rápido y reservaciones WhatsApp para restaurantes en Guadalajara" width="960" height="720" loading="eager" fetchpriority="high" decoding="async">
+      <div class="svc-3d-stage" data-scene-3d data-model="assets/models/svc-diseno-web.glb" role="img" aria-label="Diorama 3D interactivo estilo clay hecho en Blender: estudio de diseño web con menú móvil y reservaciones WhatsApp para restaurantes en Guadalajara">
+        <img class="svc-3d-poster" src="assets/svc-diseno-web.webp?v=2" alt="Diorama 3D interactivo estilo clay hecho en Blender: estudio de diseño web con menú móvil y reservaciones WhatsApp para restaurantes en Guadalajara" width="800" height="600" loading="eager" fetchpriority="high" decoding="async">
+        <span class="svc-3d-hint" aria-hidden="true">↻ 3D interactivo · Arrastra para girar</span>
       </div>
     </div>
   </div>
@@ -528,6 +529,7 @@
 <script src="/vona-chat.js?v=6" defer></script>
 
 <script src="site.js?v=8" defer></script>
+<script type="module" src="svc-3d.js?v=1"></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>
