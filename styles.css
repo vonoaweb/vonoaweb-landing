@@ -353,8 +353,8 @@ a.gr-card p{font-size:14px;color:#D4DDEF;line-height:1.7;flex:1;margin:0}
 .page-hero .lede{margin:16px auto 0;max-width:540px;color:var(--fg-muted);font-size:17px}
 
 /* SERVICE DETAIL (servicios.html) */
-.svc-detail{display:grid;grid-template-columns:1.1fr .8fr;gap:64px;align-items:center}
-.svc-detail.reverse{grid-template-columns:.8fr 1.1fr}
+.svc-detail{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.svc-detail.reverse{grid-template-columns:.95fr 1.05fr}
 .svc-detail.reverse .svc-detail-text{order:2}
 .svc-detail.reverse .svc-detail-vis{order:1}
 .svc-detail-text{display:flex;flex-direction:column;gap:16px}
@@ -369,6 +369,11 @@ a.gr-card p{font-size:14px;color:#D4DDEF;line-height:1.7;flex:1;margin:0}
 .svc-icon-big{width:180px;height:180px;border-radius:32px;background:radial-gradient(circle at 30% 30%,rgba(28,160,244,.2),rgba(46,233,185,.06));border:1px solid var(--border);display:flex;align-items:center;justify-content:center;transition:transform .4s}
 .svc-icon-big:hover{transform:scale(1.05)}
 .svc-icon-big.featured{border-color:rgba(46,233,185,.3);box-shadow:0 0 60px rgba(46,233,185,.12)}
+.svc-visual-card{position:relative;width:100%;max-width:500px;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#07102A;border:1px solid rgba(46,233,185,.22);box-shadow:0 24px 64px rgba(3,8,22,.6),0 0 44px rgba(28,160,244,.12);transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s}
+.svc-visual-card::after{content:"";position:absolute;inset:0;border-radius:24px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);pointer-events:none}
+.svc-visual-card:hover{transform:translateY(-4px) scale(1.015);border-color:rgba(46,233,185,.45);box-shadow:0 30px 72px rgba(3,8,22,.7),0 0 56px rgba(46,233,185,.18)}
+.svc-visual-card.featured{border-color:rgba(46,233,185,.38);box-shadow:0 26px 68px rgba(3,8,22,.65),0 0 60px rgba(46,233,185,.18)}
+.svc-visual-card img{width:100%;height:100%;object-fit:cover;display:block}
 
 /* PORTFOLIO CARDS */
 .folio-card{background:var(--vw-midnight,#0F2040);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .24s}
@@ -575,9 +580,12 @@ body.menu-open #wa-fab,body.menu-open #quote-fab,body.menu-open #vonoa-root,body
   .form .fine{grid-column:1}
 
   /* Service details */
-  .svc-detail,.svc-detail.reverse{grid-template-columns:1fr;gap:32px}
+  .svc-detail,.svc-detail.reverse{grid-template-columns:1fr;gap:28px}
   .svc-detail.reverse .svc-detail-text,.svc-detail.reverse .svc-detail-vis{order:unset}
   .svc-detail-vis{display:none}
+  .svc-detail-vis.svc-detail-vis--media{display:flex;order:-1}
+  .svc-detail.reverse .svc-detail-vis.svc-detail-vis--media{order:-1}
+  .svc-visual-card{max-width:100%;border-radius:18px}
 
   /* Interior pages */
   .page-hero{padding:100px 0 48px}
