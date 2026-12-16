@@ -29,6 +29,8 @@
 
   /* ───── Motor común: esperas que se pausan fuera de pantalla, selector y avance automático ───── */
   function motor(fig, cfg) {
+    const ini = fig.dataset.sdInicio, pos = cfg.orden.indexOf(ini);
+    if (pos > 0) cfg.orden = cfg.orden.slice(pos).concat(cfg.orden.slice(0, pos));
     const chips = $$(fig, '.sd-chip');
     const caja = cfg.caja || null;
     let turno = 0, visible = false, empezo = false, automatico = true, despertar = [], remedir = false, anchoCaja = 0;

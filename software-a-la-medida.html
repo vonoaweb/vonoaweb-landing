@@ -49,6 +49,7 @@
   @font-face{font-family:'DM Sans Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:102%;ascent-override:97%;descent-override:30%;line-gap-override:0%}
 </style>
 <link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="svc-demos.css?v=1">
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
        justa (870px de contenido y el burger entra a los 900). */
@@ -348,7 +349,7 @@
 </section>
 
 <section class="section" id="caso">
-  <div class="container svc-detail">
+  <div class="container svc-detail svc-detail--demo">
     <div class="svc-detail-text">
       <span class="overline">Caso real</span>
       <h2>Plataforma de operaciones con dashboard</h2>
@@ -361,10 +362,34 @@
       <a class="btn ghost" href="portafolio.html">Ver más proyectos en el portafolio →</a>
     </div>
     <div class="svc-detail-vis svc-detail-vis--media">
-      <div class="svc-3d-stage" data-scene-3d data-sprites="assets/3d/svc-sistemas-ia-hd-0.webp?v=1,assets/3d/svc-sistemas-ia-hd-1.webp?v=1" data-frames="24" data-cols="4" data-rows="3" role="img" aria-label="Diorama 3D interactivo estilo clay hecho en Blender: edificio arquitectónico modular con tarjeta de código QR escaneable, caseta y candado de propiedad total para software a la medida sin rentas">
-        <img class="svc-3d-poster" src="assets/svc-sistemas-ia.webp?v=4" alt="Diorama 3D interactivo estilo clay hecho en Blender: edificio arquitectónico modular con tarjeta de código QR escaneable, caseta y candado de propiedad total para software a la medida sin rentas" width="800" height="600" loading="eager" fetchpriority="high" decoding="async">
-        <span class="svc-3d-hint" aria-hidden="true">↻ 3D interactivo · Arrastra para girar</span>
-      </div>
+      <figure class="sd sd-sw" data-sd="sw">
+        <div class="sd-chips">
+          <span class="sd-chips-label" id="sd-sw-t">Sistemas que ya hacemos</span>
+          <div class="sd-chips-row" role="group" aria-labelledby="sd-sw-t">
+            <button type="button" class="sd-chip" data-k="cobranza" aria-pressed="true">Cobranza</button>
+            <button type="button" class="sd-chip" data-k="caseta" aria-pressed="false">Caseta con QR</button>
+            <button type="button" class="sd-chip" data-k="inventario" aria-pressed="false">Inventario</button>
+          </div>
+        </div>
+        <div class="sd-stage">
+          <div class="sd-app" aria-hidden="true">
+            <div class="sd-rail">
+              <i data-v="cobranza" class="is-on"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>
+              <i data-v="caseta"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg></i>
+              <i data-v="inventario"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></i>
+              <i class="sd-rail-fin"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></i>
+            </div>
+            <div class="sd-main">
+              <div class="sd-vista"></div>
+              <div class="sd-toast"><span class="sd-aviso-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="sd-toast-t"></span><small></small></span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="sd-cap">
+          <span class="sd-cap-txt">Sistema de ejemplo con datos ficticios · cobranza de un condominio</span>
+          <span class="sd-sr">Tres sistemas de ejemplo con datos ficticios. En la cobranza de un condominio preguntas en español quién debe más de dos meses y mandas los recordatorios por WhatsApp. En la caseta, el sistema lee el pase con QR del visitante y registra su entrada. En el inventario de una tienda te dice qué se va a acabar esta semana y arma el pedido al proveedor.</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -501,7 +526,7 @@
 <script src="/vona-chat.js?v=6" defer></script>
 
 <script src="site.js?v=9" defer></script>
-<script defer src="svc-3d.js?v=3"></script>
+<script defer src="svc-demos.js?v=2"></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>
