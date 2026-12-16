@@ -50,6 +50,7 @@
 </style>
 <link rel="stylesheet" href="styles.css?v=14">
 <link rel="stylesheet" href="chat-demo.css?v=1">
+<link rel="stylesheet" href="svc-demos.css?v=1">
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
        justa (870px de contenido y el burger entra a los 900). */
@@ -375,7 +376,7 @@
 
 <!-- ======= SERVICIO 2: AUTOMATIZACIÓN ======= -->
 <section class="section alt" id="automatizacion">
-  <div class="container svc-detail reverse reveal">
+  <div class="container svc-detail reverse svc-detail--demo reveal">
     <div class="svc-detail-text">
       <span class="overline">Servicio 02</span>
       <h2>Automatización de Procesos</h2>
@@ -396,17 +397,48 @@
       <a class="btn ghost" href="automatizacion-de-procesos.html">Conoce la automatización a detalle →</a>
     </div>
     <div class="svc-detail-vis svc-detail-vis--media">
-      <div class="svc-3d-stage" data-scene-3d data-sprites="assets/3d/svc-automatizacion-hd-0.webp?v=1,assets/3d/svc-automatizacion-hd-1.webp?v=1" data-frames="24" data-cols="4" data-rows="3" role="img" aria-label="Diorama 3D interactivo estilo clay hecho en Blender: engranaje giratorio, rayo luminoso y flujo de módulos automatizados 24/7 para cotizaciones y seguimiento de leads">
-        <img class="svc-3d-poster" src="assets/svc-automatizacion.webp?v=4" alt="Diorama 3D interactivo estilo clay hecho en Blender: engranaje giratorio, rayo luminoso y flujo de módulos automatizados 24/7 para cotizaciones y seguimiento de leads" width="800" height="600" loading="lazy" decoding="async">
-        <span class="svc-3d-hint" aria-hidden="true">↻ 3D interactivo · Arrastra para girar</span>
-      </div>
+      <figure class="sd sd-auto" data-sd="auto">
+        <div class="sd-chips">
+          <span class="sd-chips-label" id="sd-auto-t">Elige un proceso</span>
+          <div class="sd-chips-row" role="group" aria-labelledby="sd-auto-t">
+            <button type="button" class="sd-chip" data-k="cotizacion" aria-pressed="true">Cotización</button>
+            <button type="button" class="sd-chip" data-k="seguimiento" aria-pressed="false">Seguimiento</button>
+            <button type="button" class="sd-chip" data-k="reporte" aria-pressed="false">Reporte semanal</button>
+          </div>
+        </div>
+        <div class="sd-stage">
+          <div class="sd-flow" aria-hidden="true">
+            <div class="sd-flow-head">
+              <span class="sd-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 13h6"/><path d="M9 17h4"/></svg></span>
+              <span class="sd-flow-tit"><b>Cotización automática</b><small>Se activa cuando alguien pide precio en tu página</small></span>
+              <span class="sd-on">Activo</span>
+            </div>
+            <div class="sd-trig">
+              <span class="sd-et">Cuando</span>
+              <span class="sd-trig-txt">Llega una solicitud desde tu página</span>
+              <dl class="sd-ficha"></dl>
+            </div>
+            <span class="sd-et sd-et-luego">Entonces, solo</span>
+            <ol class="sd-steps"></ol>
+            <div class="sd-flow-foot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span></span></div>
+          </div>
+          <div class="sd-aviso" aria-hidden="true">
+            <span class="sd-aviso-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+            <span><span class="sd-aviso-t"></span><span class="sd-aviso-x"></span></span>
+          </div>
+        </div>
+        <figcaption class="sd-cap">
+          <span class="sd-cap-txt">Flujo de ejemplo · una solicitud a las 11:02 a.m.</span>
+          <span class="sd-sr">Tres flujos de ejemplo que corren solos. Cuando alguien pide precio en tu página, el sistema guarda al cliente, calcula el precio con tu tabulador, arma la cotización en PDF y se la manda por WhatsApp y correo. Si una cotización lleva dos días sin respuesta, le escribe al cliente y te avisa cuando contesta. Y cada lunes te manda por WhatsApp el resumen de ventas de la semana.</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
 <!-- ======= SERVICIO 3: DISEÑO WEB ======= -->
 <section class="section" id="diseno">
-  <div class="container svc-detail reveal">
+  <div class="container svc-detail svc-detail--demo reveal">
     <div class="svc-detail-text">
       <span class="overline">Servicio 03</span>
       <h2>Diseño de Páginas Web</h2>
@@ -427,17 +459,40 @@
       <a class="btn ghost" href="tienda-en-linea.html">¿Quieres vender en línea? Tiendas →</a>
     </div>
     <div class="svc-detail-vis svc-detail-vis--media">
-      <div class="svc-3d-stage" data-scene-3d data-sprites="assets/3d/svc-diseno-web-hd-0.webp?v=1,assets/3d/svc-diseno-web-hd-1.webp?v=1" data-frames="24" data-cols="4" data-rows="3" role="img" aria-label="Diorama 3D interactivo estilo clay hecho en Blender: mini estudio creativo con laptop, interfaz flotante, vista móvil, taza de café y paleta de diseño web UX/UI en Guadalajara">
-        <img class="svc-3d-poster" src="assets/svc-diseno-web.webp?v=4" alt="Diorama 3D interactivo estilo clay hecho en Blender: mini estudio creativo con laptop, interfaz flotante, vista móvil, taza de café y paleta de diseño web UX/UI en Guadalajara" width="800" height="600" loading="lazy" decoding="async">
-        <span class="svc-3d-hint" aria-hidden="true">↻ 3D interactivo · Arrastra para girar</span>
-      </div>
+      <figure class="sd sd-web" data-sd="web">
+        <div class="sd-chips">
+          <span class="sd-chips-label" id="sd-web-t">Proyectos reales</span>
+          <div class="sd-chips-row" role="group" aria-labelledby="sd-web-t">
+            <button type="button" class="sd-chip" data-k="casahidalgo" aria-pressed="true">Casa Hidalgo</button>
+            <button type="button" class="sd-chip" data-k="wabit" aria-pressed="false">Wabit Seguros</button>
+            <button type="button" class="sd-chip" data-k="krol" aria-pressed="false">KROL</button>
+          </div>
+        </div>
+        <div class="sd-stage">
+          <div class="sd-browser" aria-hidden="true">
+            <div class="sd-bar">
+              <span class="sd-dots"><i></i><i></i><i></i></span>
+              <span class="sd-url"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="sd-url-txt">casahidalgo.art</span></span>
+            </div>
+            <div class="sd-view"><img class="sd-shot" src="assets/demos/web-casahidalgo-compu.webp?v=1" alt="" width="1000" height="2500" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="sd-cel" aria-hidden="true">
+            <div class="sd-cel-view"><img class="sd-shot" src="assets/demos/web-casahidalgo-cel.webp?v=1" alt="" width="280" height="2424" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+        <figcaption class="sd-cap">
+          <span class="sd-cap-txt">Proyecto real · casahidalgo.art, medallas de colección</span>
+          <span class="sd-sr">Tres sitios reales hechos por VonoaWeb que se recorren solos en compu y en celular: Casa Hidalgo, medallas de colección; Wabit Seguros, agencia de seguros; y KROL, constructora.</span>
+          <a class="sd-link" href="portafolio.html">Ver más proyectos en el portafolio →</a>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
 <!-- ======= SERVICIO 4: MARKETING + SEO ======= -->
 <section class="section alt" id="marketing">
-  <div class="container svc-detail reverse reveal">
+  <div class="container svc-detail reverse svc-detail--demo reveal">
     <div class="svc-detail-text">
       <span class="overline">Servicio 04</span>
       <h2>Marketing Digital + SEO</h2>
@@ -459,17 +514,85 @@
       <a class="btn ghost" href="seo-para-ia.html">SEO para ChatGPT y la IA →</a>
     </div>
     <div class="svc-detail-vis svc-detail-vis--media">
-      <div class="svc-3d-stage" data-scene-3d data-sprites="assets/3d/svc-marketing-seo-hd-0.webp?v=1,assets/3d/svc-marketing-seo-hd-1.webp?v=1" data-frames="24" data-cols="4" data-rows="3" role="img" aria-label="Diorama 3D interactivo estilo clay hecho en Blender: isla de crecimiento con barras ascendentes, cohete 3D, pin de Google Maps y 5 estrellas representando marketing digital y SEO en Guadalajara">
-        <img class="svc-3d-poster" src="assets/svc-marketing-seo.webp?v=4" alt="Diorama 3D interactivo estilo clay hecho en Blender: isla de crecimiento con barras ascendentes, cohete 3D, pin de Google Maps y 5 estrellas representando marketing digital y SEO en Guadalajara" width="800" height="600" loading="lazy" decoding="async">
-        <span class="svc-3d-hint" aria-hidden="true">↻ 3D interactivo · Arrastra para girar</span>
-      </div>
+      <figure class="sd sd-mkt" data-sd="mkt">
+        <div class="sd-chips">
+          <span class="sd-chips-label" id="sd-mkt-t">Dónde te encuentran</span>
+          <div class="sd-chips-row" role="group" aria-labelledby="sd-mkt-t">
+            <button type="button" class="sd-chip" data-k="mapa" aria-pressed="true">Google Maps</button>
+            <button type="button" class="sd-chip" data-k="ia" aria-pressed="false">Respuesta de IA</button>
+            <button type="button" class="sd-chip" data-k="anuncio" aria-pressed="false">Anuncio</button>
+          </div>
+        </div>
+        <div class="sd-stage">
+          <div class="sd-phone" aria-hidden="true">
+            <div class="sd-screen">
+              <span class="sd-island"></span>
+              <div class="sd-status">
+                <span class="sd-clock">5:42</span>
+                <span class="sd-sys">
+                    <svg width="17" height="11" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx=".7"/><rect x="5" y="5.5" width="3" height="6.5" rx=".7"/><rect x="10" y="3" width="3" height="9" rx=".7"/><rect x="15" y="0" width="3" height="12" rx=".7"/></svg>
+                    <svg width="15" height="11" viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.6 5.7 9.2a3.3 3.3 0 0 1 4.6 0Z"/><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.4 1.4a4.7 4.7 0 0 0-6.6 0Z"/><path d="M.9 4.4a10.1 10.1 0 0 1 14.2 0l-1.4 1.4a8.1 8.1 0 0 0-11.4 0Z"/></svg>
+                    <svg width="25" height="11" viewBox="0 0 27 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="16" height="8" rx="1.6" fill="currentColor"/><path d="M24.5 4v4c.8-.3 1.4-1.1 1.4-2s-.6-1.7-1.4-2Z" fill="currentColor" opacity=".5"/></svg>
+                  </span>
+              </div>
+              <div class="sd-scrs">
+                <div class="sd-scr is-on" data-scr="mapa">
+                  <div class="sd-busca"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="sd-typed" data-ph="Buscar aquí"></span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></div>
+                  <div class="sd-mapa">
+                    <span class="sd-pin" style="left:22%;top:44%"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8Z"/><circle cx="12" cy="10" r="3" fill="#0D2C45"/></svg></span>
+                    <span class="sd-pin" style="left:80%;top:36%"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8Z"/><circle cx="12" cy="10" r="3" fill="#0D2C45"/></svg></span>
+                    <span class="sd-pin es-tuyo" style="left:54%;top:74%"><span class="sd-pin-tag">Tu estética</span><svg width="30" height="30" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8Z"/><circle cx="12" cy="10" r="3" fill="#0D2C45"/></svg></span>
+                  </div>
+                  <div class="sd-res es-tuyo sd-in">
+                    <b>Tu estética</b>
+                    <span class="sd-res-meta">4.9 <span class="sd-estrellas"><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg width="11" height="11" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span><em>(127)</em> · Uñas · 1.2 km</span>
+                    <span class="sd-res-sub"><strong>Abierto</strong> · Cierra a las 8 p.m.</span>
+                    <span class="sd-acciones">
+                      <span class="sd-accion es-principal sd-tap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Llamar</span>
+                      <span class="sd-accion"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></svg>Cómo llegar</span>
+                      <span class="sd-accion">Sitio web</span>
+                    </span>
+                  </div>
+              <div class="sd-res sd-in"><span class="sd-hueso" style="width:44%"></span><span class="sd-hueso" style="width:70%"></span><span class="sd-hueso" style="width:30%"></span></div>
+              <div class="sd-res sd-in"><span class="sd-hueso" style="width:56%"></span><span class="sd-hueso" style="width:62%"></span><span class="sd-hueso" style="width:38%"></span></div>
+                </div>
+                <div class="sd-scr" data-scr="ia">
+                  <div class="sd-ia-head"><span class="sd-ia-logo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg></span>Asistente de IA</div>
+                  <div class="sd-ia-chat">
+                    <div class="sd-preg sd-in">¿Dónde me hago uñas acrílicas en Zapopan?</div>
+                    <div class="sd-resp sd-in"><span class="sd-puntos" hidden><i></i><i></i><i></i></span><span class="sd-resp-txt"></span></div>
+                    <span class="sd-fuente sd-in"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>Fuentes: tu sitio web y tus reseñas</span>
+                    <div class="sd-ficha-ia sd-in"><span class="sd-post-av"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span><span><b>Tu estética</b><small>4.9 de 5 · 127 reseñas · Zapopan</small></span><span class="sd-accion es-principal sd-tap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Escribir por WhatsApp</span></div>
+                  </div>
+                  <div class="sd-ia-input"><span class="sd-typed" data-ph="Pregunta lo que quieras"></span><span class="sd-ia-send sd-tap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></span></div>
+                </div>
+                <div class="sd-scr" data-scr="anuncio">
+                  <div class="sd-post-head sd-in"><span class="sd-post-av"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span><span><b>Tu estética</b><small>Publicidad · Zapopan</small></span></div>
+                  <div class="sd-post-img sd-in"><span class="sd-unas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sd-post-k">Solo esta semana</span><span class="sd-post-t">Uñas de gel con el diseño de regalo</span></div>
+                  <div class="sd-post-cta sd-in"><span><b>Aparta tu cita</b><small>Por WhatsApp</small></span><span class="sd-accion es-principal sd-tap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Enviar mensaje</span></div>
+                  <div class="sd-post-txt sd-in"><b>Tu estética</b> Aparta tu lugar para esta semana y el diseño va por nuestra cuenta.</div>
+                  <div class="sd-alcance sd-in"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>Solo lo ve gente a 3 km de tu estética</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sd-aviso" aria-hidden="true">
+            <span class="sd-aviso-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+            <span><span class="sd-aviso-t"></span><span class="sd-aviso-x"></span></span>
+          </div>
+        </div>
+        <figcaption class="sd-cap">
+          <span class="sd-cap-txt">Búsqueda de ejemplo · alguien busca uñas cerca de tu estética</span>
+          <span class="sd-sr">Tres ejemplos de cómo te encuentra un cliente: buscando en Google Maps, donde tu negocio sale primero con sus reseñas y el botón para llamar; preguntándole a una inteligencia artificial, que recomienda tu negocio; y con un anuncio en redes que solo ve la gente cerca de ti.</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
 <!-- ======= SERVICIO 5: SISTEMAS CON IA ======= -->
 <section class="section" id="sistemas">
-  <div class="container svc-detail reveal">
+  <div class="container svc-detail svc-detail--demo reveal">
     <div class="svc-detail-text">
       <span class="overline">Servicio 05</span>
       <h2>Sistemas Personalizados con IA</h2>
@@ -492,10 +615,34 @@
       <p style="margin-top:20px;font-size:15px">Sistemas que ya funcionan: <a href="control-de-acceso-para-condominios.html" style="color:#1CA0F4;font-weight:600">control de acceso con QR para condominios</a> y <a href="software-para-administrar-condominios.html" style="color:#1CA0F4;font-weight:600">software para administrar condominios</a>.</p>
     </div>
     <div class="svc-detail-vis svc-detail-vis--media">
-      <div class="svc-3d-stage" data-scene-3d data-sprites="assets/3d/svc-sistemas-ia-hd-0.webp?v=1,assets/3d/svc-sistemas-ia-hd-1.webp?v=1" data-frames="24" data-cols="4" data-rows="3" role="img" aria-label="Diorama 3D interactivo estilo clay hecho en Blender: edificio arquitectónico modular con tarjeta de código QR escaneable, caseta y candado de propiedad total para software a la medida sin rentas">
-        <img class="svc-3d-poster" src="assets/svc-sistemas-ia.webp?v=4" alt="Diorama 3D interactivo estilo clay hecho en Blender: edificio arquitectónico modular con tarjeta de código QR escaneable, caseta y candado de propiedad total para software a la medida sin rentas" width="800" height="600" loading="lazy" decoding="async">
-        <span class="svc-3d-hint" aria-hidden="true">↻ 3D interactivo · Arrastra para girar</span>
-      </div>
+      <figure class="sd sd-sw" data-sd="sw">
+        <div class="sd-chips">
+          <span class="sd-chips-label" id="sd-sw-t">Sistemas que ya hacemos</span>
+          <div class="sd-chips-row" role="group" aria-labelledby="sd-sw-t">
+            <button type="button" class="sd-chip" data-k="cobranza" aria-pressed="true">Cobranza</button>
+            <button type="button" class="sd-chip" data-k="caseta" aria-pressed="false">Caseta con QR</button>
+            <button type="button" class="sd-chip" data-k="inventario" aria-pressed="false">Inventario</button>
+          </div>
+        </div>
+        <div class="sd-stage">
+          <div class="sd-app" aria-hidden="true">
+            <div class="sd-rail">
+              <i data-v="cobranza" class="is-on"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i>
+              <i data-v="caseta"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg></i>
+              <i data-v="inventario"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></i>
+              <i class="sd-rail-fin"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></i>
+            </div>
+            <div class="sd-main">
+              <div class="sd-vista"></div>
+              <div class="sd-toast"><span class="sd-aviso-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="sd-toast-t"></span><small></small></span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="sd-cap">
+          <span class="sd-cap-txt">Sistema de ejemplo con datos ficticios · cobranza de un condominio</span>
+          <span class="sd-sr">Tres sistemas de ejemplo con datos ficticios. En la cobranza de un condominio preguntas en español quién debe más de dos meses y mandas los recordatorios por WhatsApp. En la caseta, el sistema lee el pase con QR del visitante y registra su entrada. En el inventario de una tienda te dice qué se va a acabar esta semana y arma el pedido al proveedor.</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -593,7 +740,7 @@
 <script src="/vona-chat.js?v=6" defer></script>
 
 <script src="site.js?v=8" defer></script>
-<script defer src="svc-3d.js?v=3"></script>
+<script defer src="svc-demos.js?v=1"></script>
 <script defer src="chat-demo.js?v=1"></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
