@@ -172,6 +172,10 @@ p{color:#B6C2D8;font-size:17px;line-height:1.65;margin:0;text-wrap:pretty}
 .vono-sparkle.s1{top:8%;right:6%;animation-delay:0s}
 .vono-sparkle.s2{bottom:30%;left:-4%;animation-delay:1.7s;font-size:18px}
 @keyframes vono-spark{0%,100%{opacity:0;transform:scale(.4) rotate(-20deg)}40%,60%{opacity:1;transform:scale(1) rotate(0deg)}}
+/* site.js pone .anim-pausa a los robots y al encabezado mientras estan fuera de pantalla */
+.anim-pausa,.anim-pausa::before,.anim-pausa::after,.anim-pausa *,.anim-pausa *::before,.anim-pausa *::after{animation-play-state:paused!important}
+/* Quien pidio "reducir movimiento" en su telefono o compu no ve los adornos en movimiento */
+@media (prefers-reduced-motion:reduce){.hero .ring,.chip i,.chip-float,.vono-stage::before,.vono-shadow,.vono-wrap,.vono-img,.vono-bubbles span,.vono-sparkle{animation:none!important}}
 
 .benefits-vis{display:flex;align-items:center;justify-content:center}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
@@ -303,6 +307,12 @@ a.gr-card p{font-size:14px;color:#D4DDEF;line-height:1.7;flex:1;margin:0}
 .gr-cta a{display:inline-flex;align-items:center;gap:8px;background:rgba(15,32,64,.9);border:1px solid rgba(148,163,184,.25);border-radius:999px;padding:11px 22px;font-size:14px;font-weight:600;color:#fff;text-decoration:none;transition:border-color .2s,background .2s}
 .gr-cta a:hover{border-color:rgba(46,233,185,.5);background:rgba(15,32,64,1)}
 .gr-cta a svg{width:20px;height:20px}
+/* Franja de resenas debajo del encabezado de la portada */
+.resenas-band{padding:72px 0}
+.resenas-pie{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px 28px;margin-top:36px}
+.resenas-mas{color:#1CA0F4;font-size:15px;font-weight:600;text-decoration:none}
+.resenas-mas:hover{text-decoration:underline}
+@media (max-width:900px){.resenas-band{padding:56px 0}}
 
 /* CONTACT */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
@@ -320,10 +330,10 @@ a.gr-card p{font-size:14px;color:#D4DDEF;line-height:1.7;flex:1;margin:0}
 .captcha-check svg{width:26px;height:26px;transition:transform .2s}
 .captcha-check:hover svg{transform:scale(1.1)}
 .captcha-label{flex:1;font-size:14px;font-weight:500;color:#D4DDEF;user-select:none}
-.captcha-brand{display:flex;align-items:center;gap:6px;opacity:.5;flex-shrink:0}
-.captcha-brand svg{width:20px;height:20px}
-.captcha-brand span{font-size:9px;line-height:1.3;color:#94a3b8;text-align:right}
-.captcha-brand em{font-style:normal;color:var(--vw-cyan)}
+.captcha-brand{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.captcha-brand svg{width:20px;height:20px;opacity:.5}
+.captcha-brand span{font-size:10px;line-height:1.3;color:#7f8ca1;text-align:right}
+.captcha-brand em{font-style:normal;color:#20a885}
 .form .btn{grid-column:1 / -1;margin-top:4px}
 .form .fine{grid-column:1 / -1;font-size:12px;color:var(--fg-muted);margin:0;text-align:center}
 .form .fine a{color:var(--vw-cyan);text-decoration:underline}

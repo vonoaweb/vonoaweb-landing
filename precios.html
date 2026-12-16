@@ -48,7 +48,7 @@
   @font-face{font-family:'DM Sans Fallback';font-weight:400 500;src:local('Arial'),local('ArialMT'),local('Helvetica');size-adjust:104%;ascent-override:95%;descent-override:30%;line-gap-override:0%}
   @font-face{font-family:'DM Sans Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:102%;ascent-override:97%;descent-override:30%;line-gap-override:0%}
 </style>
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
        justa (870px de contenido y el burger entra a los 900). */
@@ -81,7 +81,191 @@
       },
       "breadcrumb": {
         "@id": "https://vonoaweb.com/precios.html#migas"
+      },
+      "mainEntity": {
+        "@id": "https://vonoaweb.com/precios.html#planes"
       }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://vonoaweb.com/precios.html#planes",
+      "name": "Planes de sistemas web e IA (MXN, IVA no incluido)",
+      "url": "https://vonoaweb.com/precios.html",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Landing Express",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Landing de 1 página / hasta 3 secciones, diseño móvil rápido, botón de WhatsApp y SEO base. El cliente entrega textos y fotos. Pago único.",
+          "price": 5900,
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diseño de página web"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Sistema Web Activo",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Entrevista de 25 min con redacción de textos incluida, hasta 5 secciones/páginas (>90 PageSpeed móvil), cotizador a WhatsApp, Google Maps + SEO para IA y garantía de entrega en 10 días hábiles. Pago único.",
+          "price": 9900,
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Sistema web de conversión"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Sistema Captación IA 360",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Sistema Web Activo completo + Agente Comercial IA 24/7 en WhatsApp y Web (hasta 1,000 conv./mes) + seguimiento automático 24h y 72h + garantía 60 días sin riesgo. $14,900 de instalación + $3,500 al mes.",
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "name": "Instalación",
+              "price": 14900,
+              "priceCurrency": "MXN",
+              "valueAddedTaxIncluded": false
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "name": "Mensualidad",
+              "price": 3500,
+              "priceCurrency": "MXN",
+              "unitCode": "MON",
+              "valueAddedTaxIncluded": false
+            }
+          ],
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Página web con agente comercial de IA"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Tienda E-commerce Completa",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Tienda WooCommerce o Shopify con pasarelas de pago, SEO técnico y analíticas. Pago único.",
+          "price": 14900,
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tienda en línea"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Módulo Asistente IA",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Agente IA 24/7 en WhatsApp y web para sitios existentes (hasta 1,000 conversaciones al mes). $4,999 de instalación + $2,999 al mes.",
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "name": "Instalación",
+              "price": 4999,
+              "priceCurrency": "MXN",
+              "valueAddedTaxIncluded": false
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "name": "Mensualidad",
+              "price": 2999,
+              "priceCurrency": "MXN",
+              "unitCode": "MON",
+              "valueAddedTaxIncluded": false
+            }
+          ],
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Chatbot con IA para WhatsApp y web"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Plan Cuidado y Google Maps",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Hosting administrado, seguridad, respaldos y actualización de ficha Google Maps. $1,490 al mes.",
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "name": "Mensualidad",
+            "price": 1490,
+            "priceCurrency": "MXN",
+            "unitCode": "MON",
+            "valueAddedTaxIncluded": false
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Mantenimiento web y Google Maps"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "SEO para IA (GEO)",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Posicionamiento para aparecer recomendado en ChatGPT, Gemini, Meta AI y Perplexity. $2,999 al mes.",
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "name": "Mensualidad",
+            "price": 2999,
+            "priceCurrency": "MXN",
+            "unitCode": "MON",
+            "valueAddedTaxIncluded": false
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "SEO para inteligencia artificial"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Crecimiento (Ads + SEO + GEO)",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Gestión de campañas Google Ads / Meta Ads de alta intención + SEO local y para IA. $4,900 al mes.",
+          "priceCurrency": "MXN",
+          "url": "https://vonoaweb.com/precios.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "name": "Mensualidad",
+            "price": 4900,
+            "priceCurrency": "MXN",
+            "unitCode": "MON",
+            "valueAddedTaxIncluded": false
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Marketing digital y SEO local"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -869,7 +1053,7 @@
 })();
 </script>
 
-<script src="site.js?v=8" defer></script>
+<script src="site.js?v=9" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>

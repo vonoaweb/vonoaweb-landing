@@ -213,6 +213,19 @@
     setTimeout(revealVisibleNow, 650);
   }
 
+  // ── Pausa de animaciones decorativas fuera de pantalla ──
+  // Los robots y el aro del encabezado se mueven igual cuando se ven. Fuera de
+  // vista se pausan (.anim-pausa en styles.css): el robot de beneficios no se
+  // puede mover en la tarjeta de video y, sin esto, el celular recalculaba la
+  // pagina en cada cuadro aunque nadie lo estuviera viendo.
+  const decorados = document.querySelectorAll('.vono-stage, .hero');
+  if (decorados.length && 'IntersectionObserver' in window) {
+    const pausaObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => e.target.classList.toggle('anim-pausa', !e.isIntersecting));
+    }, { rootMargin: '150px 0px' });
+    decorados.forEach(el => pausaObs.observe(el));
+  }
+
   // ── Counter Animation (rapida, respeta <small> y prefers-reduced-motion) ──
   const statNums = document.querySelectorAll('.stat .num');
   if (statNums.length && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
@@ -478,14 +491,21 @@
     '#wa-fab{position:fixed;left:20px;bottom:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9998;display:flex;align-items:center;gap:9px;' +
     'background:#25D366;color:#fff;text-decoration:none;padding:11px 17px 11px 12px;border-radius:50px;' +
     'font-family:inherit;font-weight:700;font-size:14px;line-height:1;box-shadow:0 6px 20px rgba(37,211,102,.42);' +
-    'transition:opacity .22s ease,transform .22s ease,box-shadow .2s ease;animation:waPulse 2.6s infinite}' +
+    'transition:opacity .22s ease,transform .22s ease,box-shadow .2s ease}' +
+    /* El latido es un aro aparte que solo cambia de tamano y transparencia: lo mueve
+       la tarjeta de video sin volver a pintar la pagina en cada cuadro (antes era
+       box-shadow). Es del mismo verde que el boton, asi que por dentro no se nota. */
+    '#wa-fab::before{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(37,211,102,.45);' +
+    'z-index:-1;pointer-events:none;animation:waPulse 2.6s infinite}' +
     '#wa-fab.fab-hidden{opacity:0;pointer-events:none;transform:translateY(14px)}' +
     '#wa-fab:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,211,102,.6)}' +
     '#wa-fab svg{width:24px;height:24px;flex:0 0 auto}' +
-    '@keyframes waPulse{0%{box-shadow:0 6px 20px rgba(37,211,102,.42),0 0 0 0 rgba(37,211,102,.45)}' +
-    '70%{box-shadow:0 6px 20px rgba(37,211,102,.42),0 0 0 12px rgba(37,211,102,0)}' +
-    '100%{box-shadow:0 6px 20px rgba(37,211,102,.42),0 0 0 0 rgba(37,211,102,0)}}' +
-    '@media(max-width:600px){#wa-fab span{display:none}#wa-fab{left:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:13px;border-radius:50%}}';
+    /* Crece unos 12px por lado, igual que la sombra de antes: en la pastilla de
+       escritorio (~140x46) eso es 1.17 a lo ancho y 1.52 a lo alto. */
+    '@keyframes waPulse{0%{transform:scale(1);opacity:1}70%{transform:scale(1.17,1.52);opacity:0}100%{transform:scale(1);opacity:0}}' +
+    '@media(max-width:600px){#wa-fab span{display:none}#wa-fab{left:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:13px;border-radius:50%}' +
+    '@keyframes waPulse{0%{transform:scale(1);opacity:1}70%{transform:scale(1.48);opacity:0}100%{transform:scale(1);opacity:0}}}' +
+    '@media (prefers-reduced-motion:reduce){#wa-fab::before{animation:none;opacity:0}}';
   document.head.appendChild(css);
   var a = document.createElement('a');
   a.id = 'wa-fab';
