@@ -1,8 +1,8 @@
-version: 1.1.15
+version: 1.1.16
 files:
-  - url: Cuota-Clara-Mallorca-1.1.15.exe
-    sha512: nTdf3UBDa0iwX/Ayvvs7MfhGQFhQ9U+Ro4emZbiRzGMt7lS+FeUFF/Jjtf1B8gr/FTx4rxfwkOqaJAQsPq0p+w==
-    size: 102487583
-path: Cuota-Clara-Mallorca-1.1.15.exe
-sha512: nTdf3UBDa0iwX/Ayvvs7MfhGQFhQ9U+Ro4emZbiRzGMt7lS+FeUFF/Jjtf1B8gr/FTx4rxfwkOqaJAQsPq0p+w==
-releaseDate: '2026-12-22T15:24:03.158Z'
+  - url: Cuota-Clara-Mallorca-1.1.16.exe
+    sha512: kBfr7jUg4AFn2BuF8gu50zUp9TPP7guTz8VMjzDVFbgQ1XY3ZKdVpg0kpoUPK+Rb7OfNMx9gpEmnRBkVxHQXbg==
+    size: 102496926
+path: Cuota-Clara-Mallorca-1.1.16.exe
+sha512: kBfr7jUg4AFn2BuF8gu50zUp9TPP7guTz8VMjzDVFbgQ1XY3ZKdVpg0kpoUPK+Rb7OfNMx9gpEmnRBkVxHQXbg==
+releaseDate: '2026-12-22T15:58:33.817Z'
