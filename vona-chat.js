@@ -32,7 +32,7 @@
     '- Sistemas web pago único (100% tuyos, sin rentas): Landing Express $5,900 (1 página / hasta 3 secciones, textos del cliente, 7 días) · Sistema Web Activo ★ $9,900 (entrevista 25 min con copy redactado + hasta 5 secciones + cotizador WA + Maps + SEO IA + garantía 10 días) · Tienda E-commerce desde $14,900.',
     '- Sistema Captación IA 360™: $14,900 setup + $3,500/mes (Sistema Web Activo + Agente IA 24/7 hasta 1,000 conv./mes + seguimiento 24h/72h + garantía 60 días).',
     '- Módulo Asistente IA solo: $4,999 + $2,999/mes · Cuidado & Maps: $1,490/mes · SEO para IA (GEO): $2,999/mes · Crecimiento: $4,900/mes.',
-    '- Cuota Clara (condominios + QR): desde $26,000 + $990/mes (oficina $23,000) · Software a medida desde $45,000.',
+    '- Cuota Clara (condominios): desde $23,000 pago único, versión de oficina (en la nube con pases QR y soporte: desde $26,000 + $990/mes) · Software a medida desde $45,000.',
     '',
     'REGLAS:',
     '- Responde PRIMERO exactamente lo que el visitante pidió (si pide una página web con WhatsApp, dale primero los planes web de pago único y ofrece el video-diagnóstico gratis de 5 min; menciona IA solo como extra opcional).',

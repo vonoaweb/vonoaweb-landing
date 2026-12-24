@@ -33,7 +33,7 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 - Plan Cuidado & Google Maps, $1,490 MXN al mes: hosting administrado, seguridad, respaldos y actualización de ficha Google.
 - SEO para IA (GEO), $2,999 MXN al mes por sitio: posicionamiento para aparecer recomendado en ChatGPT, Gemini, Meta AI, Copilot y Perplexity.
 - Crecimiento (Ads + SEO + GEO), $4,900 MXN al mes: gestión de campañas Google Ads / Meta Ads de alta intención + SEO local y para IA.
-- Cuota Clara (software para condominios + Control QR), desde $26,000 MXN + $990/mes nube/soporte (o versión oficina $23,000 pago único).
+- Cuota Clara (software para condominios), desde $23,000 MXN en un solo pago (versión de oficina). En la nube con control QR y soporte: desde $26,000 MXN + $990 MXN al mes.
 - Software a la medida sin rentas: desde $45,000 MXN según alcance por escrito.
 
 ## Condiciones
@@ -54,7 +54,7 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 - [Automatización de procesos](https://vonoaweb.com/automatizacion-de-procesos.html): cotizaciones automáticas, seguimiento a prospectos e integración de herramientas; $2,999 MXN de instalación + $1,999 MXN al mes por automatización. Ejemplos y preguntas frecuentes.
 - [Software a la medida](https://vonoaweb.com/software-a-la-medida.html): sistemas para el negocio (inventario, citas, cotizaciones, portal de clientes, reportes, apps). Se paga una vez y el software es del cliente, sin rentas mensuales ni licencias por usuario.
 - [Control de acceso para condominios](https://vonoaweb.com/control-de-acceso-para-condominios.html): pases con código QR que el vecino manda por WhatsApp; la caseta los revisa desde el celular y queda una bitácora de quién entró a cada casa. Sin descargar apps ni rentas por casa; incluido en Cuota Clara (desde $23,000 MXN + IVA pago único) o cotizable solo para caseta.
-- [Software para administrar condominios (Cuota Clara)](https://vonoaweb.com/software-para-administrar-condominios.html): cobranza de cuotas, avisos de adeudo por WhatsApp o correo, recibos con folio, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Los pagos no se borran: se cancelan con su motivo. Desde $26,000 MXN (+ IVA) + $990/mes nube/soporte (o versión oficina desde $23,000 MXN pago único), sin rentas por casa. Demo en línea con datos de ejemplo.
+- [Software para administrar condominios (Cuota Clara)](https://vonoaweb.com/software-para-administrar-condominios.html): cobranza de cuotas, avisos de adeudo por WhatsApp o correo, recibos con folio, gastos con recibo firmado, cierre del mes y reservas de áreas comunes. Los pagos no se borran: se cancelan con su motivo. Desde $23,000 MXN (+ IVA) en un solo pago (versión de oficina), sin rentas por casa; en la nube con control QR y soporte, desde $26,000 MXN (+ IVA) + $990 MXN al mes. Demo en línea con datos de ejemplo.
 - [Video-Diagnóstico Digital Gratis (5 min)](https://vonoaweb.com/maqueta-gratis.html): el negocio deja sus datos y VonoaWeb graba gratis un video de 5 minutos auditando su Google Maps, visibilidad en ChatGPT y flujo de WhatsApp, junto con una propuesta clara por escrito.
 - [Tienda en línea](https://vonoaweb.com/tienda-en-linea.html): tiendas WooCommerce o Shopify completas desde $14,900 MXN pago único, qué incluyen y cómo se trabaja.
 - Páginas web por giro, con lo que debe tener la página de cada tipo de negocio y sus preguntas frecuentes (Landing Express $5,900 MXN · Sistema Web Activo $9,900 MXN en un solo pago):
