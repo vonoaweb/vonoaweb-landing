@@ -170,6 +170,44 @@
         },
         {
           "@type": "Offer",
+          "name": "Sistema ya hecho y adaptado al negocio",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Partimos de un sistema que ya funciona, como inventario con cotizaciones en PDF, y lo ajustamos al negocio. Desde $10,000, pago único.",
+          "url": "https://vonoaweb.com/software-a-la-medida.html#precio",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 10000,
+            "priceCurrency": "MXN",
+            "valueAddedTaxIncluded": false
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Sistema adaptado al negocio"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Software desde cero",
+          "offeredBy": {
+            "@id": "https://vonoaweb.com/#negocio"
+          },
+          "description": "Software hecho solo para la operación del cliente, con el alcance por escrito antes de empezar. Desde $45,000, pago único.",
+          "url": "https://vonoaweb.com/software-a-la-medida.html#precio",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 45000,
+            "priceCurrency": "MXN",
+            "valueAddedTaxIncluded": false
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Desarrollo de software a la medida"
+          }
+        },
+        {
+          "@type": "Offer",
           "name": "Módulo Asistente IA",
           "offeredBy": {
             "@id": "https://vonoaweb.com/#negocio"
@@ -374,6 +412,83 @@
     .faq-list p{margin-top:12px;font-size:14.5px;line-height:1.65;color:var(--fg-muted)}
   </style>
 <style>.garantia-box{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;padding:36px;border:1px solid rgba(46,233,185,.35);border-radius:20px;background:rgba(46,233,185,.06)}.garantia-box ul{list-style:none;padding:0;margin:12px 0 0}.garantia-box li{padding:10px 0;border-bottom:1px solid rgba(148,163,184,.08);font-size:15px;color:#D4DDEF;display:flex;gap:10px;line-height:1.5}.garantia-box li::before{content:"✓";color:var(--vw-cyan);font-weight:700}.garantia-box li b{color:#fff;font-weight:600;display:contents}.garantia-box p{color:var(--fg-muted);line-height:1.7;margin:0 0 16px}@media(max-width:800px){.garantia-box{grid-template-columns:1fr;gap:28px;padding:24px}}</style>
+  <style>
+    /* COTIZADOR. La base está en styles.css (COST CALCULATOR BUILDER); aquí va lo que cambia. */
+    .calc-radio{position:relative}
+    .calc-radio-box{display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:14px;row-gap:4px;align-items:center;padding:16px}
+    .calc-radio-info{display:contents}
+    .calc-radio-name{font-size:15px;line-height:1.35;grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+    .calc-radio-desc{font-size:13px;line-height:1.5;grid-column:2/4;grid-row:2}
+    .calc-radio-price{font-size:16px;grid-column:3;grid-row:1}
+    .calc-radio-price small{font-family:var(--font-body);font-size:12px;font-weight:500;color:var(--fg-muted)}
+    /* "No necesito" viene marcado al abrir: que no llame más la atención que las opciones */
+    .calc-no input:checked ~ .calc-radio-box{border-color:rgba(148,163,184,.22);background:rgba(7,15,33,.4)}
+    .calc-no .calc-radio-name{font-size:14px;font-weight:500;color:#B6C2D8}
+    .calc-tag{font-style:normal;font-size:11px;font-weight:600;color:#2EE9B9;border:1px solid rgba(46,233,185,.4);border-radius:999px;padding:2px 8px;white-space:nowrap}
+    .calc-toggle{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:4px;align-items:center;padding:16px}
+    .calc-toggle-name{font-size:15px;line-height:1.35}
+    .calc-toggle-desc{font-size:13px;line-height:1.5;grid-column:1/3}
+    .calc-toggle-price{font-size:13px;color:var(--fg-muted);grid-column:1/3;margin-top:4px}
+    .calc-toggle-price b{font-size:14px;font-weight:600;color:var(--vw-cyan)}
+    .calc-si-incluido,.incluido .calc-si-suelto{display:none}
+    .incluido .calc-si-incluido{display:inline}
+    .calc-toggle.incluido,.calc-toggle.incluido .calc-slider{cursor:default}
+    .incluido .calc-slider{background:rgba(46,233,185,.14);border-color:rgba(46,233,185,.25)}
+    .incluido .calc-slider::after{transform:translateX(22px);background:rgba(46,233,185,.55);box-shadow:none}
+    /* Quien navega con teclado ve en qué opción está */
+    .calc-radio input:focus-visible ~ .calc-radio-box,.calc-switch input:focus-visible + .calc-slider{outline:2px solid #2EE9B9;outline-offset:2px}
+
+    .calc-summary{scroll-margin-top:84px}
+    .calc-summary-head{margin-bottom:12px}
+    .calc-summary-head h3{margin-top:0}
+    .calc-empty{opacity:1;padding:18px 0;font-size:14px;color:var(--fg-muted);text-align:left}
+    .calc-item{align-items:flex-start;gap:16px;animation:none}
+    .calc-item-name{font-size:14px;line-height:1.4}
+    .calc-item-price{font-size:14px;line-height:1.4;text-align:right}
+    .calc-item-price small{display:block;font-size:12px;font-weight:500;color:var(--fg-muted)}
+    .calc-totals{flex-direction:row;gap:12px;border-top:0;padding-top:0}
+    .calc-total{flex:1;display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:12px;background:rgba(7,15,33,.55)}
+    .calc-total span{font-size:13px;color:var(--fg-muted)}
+    .calc-total b{font-family:var(--font-display);font-size:24px;font-weight:700;line-height:1.15;color:#fff;font-variant-numeric:tabular-nums lining-nums}
+    .calc-totals[hidden],.calc-total[hidden]{display:none}
+    .calc-nota{font-size:13px;line-height:1.5;color:#B6C2D8;margin:0 0 14px}
+    .calc-tip{font-size:13px;line-height:1.5;color:#D4DDEF;margin:0 0 16px;padding:12px 14px;border-radius:10px;background:rgba(46,233,185,.06);border:1px solid rgba(46,233,185,.15)}
+    .calc-form{display:block;padding:13px 0;text-align:center;font-size:14px;font-weight:600;color:#B6C2D8}
+    .calc-form:hover{color:#fff}
+    .calc-fine{font-size:12px;line-height:1.5;margin-top:0}
+
+    .calc-bar{display:none}
+    /* En computadora, si la lista crece se desliza ella: el total y el botón no se salen de la pantalla */
+    @media(min-width:901px){
+      .calc-summary-inner{display:flex;flex-direction:column;max-height:calc(100vh - 106px)}
+      .calc-summary-inner>*{flex-shrink:0}
+      .calc-summary-inner>.calc-summary-items{flex-shrink:1;overflow-y:auto;min-height:96px;scrollbar-width:thin;scrollbar-color:rgba(148,163,184,.35) transparent}
+    }
+    /* Laptops de pantalla baja */
+    @media(min-width:901px) and (max-height:760px){
+      .calc-summary-inner{padding:20px 24px}
+      .calc-summary-head{margin-bottom:4px}
+      .calc-item{padding:8px 0}
+      .calc-total{padding:10px 14px}
+      .calc-summary-items,.calc-totals,.calc-nota,.calc-tip{margin-bottom:10px}
+      .calc-tip{padding:9px 12px}
+    }
+    @media(max-width:900px){
+      .calc-layout{grid-template-columns:minmax(0,1fr)}
+      .calc-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:68px;z-index:20;padding:10px 12px 10px 16px;border-radius:14px;background:#0B1833;border:1px solid rgba(46,233,185,.35);box-shadow:0 12px 30px rgba(0,0,0,.45);color:#fff}
+      .calc-bar-txt{display:flex;flex-direction:column;gap:1px;min-width:0}
+      .calc-bar small{font-size:12px;color:var(--fg-muted)}
+      .calc-bar b{font-family:var(--font-display);font-size:15px;font-weight:700;line-height:1.25;font-variant-numeric:tabular-nums lining-nums}
+      .calc-bar-ver{flex:0 0 auto;font-size:14px;font-weight:600;color:#07102a;background:#2EE9B9;border-radius:999px;padding:9px 18px}
+      .calc-toggle{flex-wrap:initial}
+    }
+    @media(max-width:600px){
+      .calc-radio-box{padding:14px 12px;column-gap:12px}
+      .calc-radio-price{font-size:15px}
+      .calc-toggle{padding:14px 12px}
+      .calc-toggle-name{font-size:15px}
+    }
+  </style>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -515,7 +630,7 @@
         <strong>$4,900 MXN / mes</strong>
       </div>
     </div>
-    <p class="small" style="text-align:center;margin-top:18px">¿Buscas <b>Tienda E-commerce completa</b> (desde <b>$14,900 MXN</b> pago único), <b>Cuota Clara</b> para condominios (desde <b>$23,000 MXN</b>) o <b>Software a la medida</b> (desde <b>$45,000 MXN</b>)? Configúralo en el cotizador de abajo.</p>
+    <p class="small" style="text-align:center;margin-top:18px">¿Buscas <b>Tienda E-commerce completa</b> (desde <b>$14,900 MXN</b> pago único), un <b>sistema adaptado a tu negocio</b> (desde <b>$10,000 MXN</b>), <b>Cuota Clara</b> para condominios (desde <b>$23,000 MXN</b>) o <b>software desde cero</b> (desde <b>$45,000 MXN</b>)? Ármalo en el cotizador de abajo.</p>
   </div>
 </section>
 
@@ -559,202 +674,232 @@
   </div>
 </section>
 
-<!-- ======= COST CALCULATOR ======= -->
+<!-- ======= COTIZADOR =======
+     Los precios se leen de data-setup (una sola vez) y data-monthly (cada mes).
+     data-desde marca los que empiezan en esa cifra. El precio de paquete está en el script. -->
 <section class="section alt" id="calculadora">
   <div class="container">
     <div class="section-head reveal">
-      <span class="overline">Cotizador Interactivo</span>
-      <h2>Arma <span class="g">tu plan ideal</span></h2>
-      <p class="lede-sec">Selecciona los servicios que necesitas y obtén tu cotización al instante. Sin compromisos.</p>
+      <span class="overline">Cotizador</span>
+      <h2>Arma <span class="g">tu cotización</span></h2>
+      <p class="lede-sec">Marca lo que necesitas y ve el precio al momento. Al terminar nos la mandas por WhatsApp, sin compromiso.</p>
     </div>
 
     <div class="calc-layout reveal">
-      <!-- LEFT: Options -->
+      <!-- IZQUIERDA: opciones -->
       <div class="calc-options">
 
-        <!-- Category: Web -->
+        <!-- Solo en celular: el total siempre a la vista -->
+        <a class="calc-bar" href="#calc-summary">
+          <span class="calc-bar-txt"><small>Tu cotización</small><b id="calc-bar-num">Elige lo que necesitas</b></span>
+          <span class="calc-bar-ver">Ver</span>
+        </a>
+
+        <!-- Página web -->
         <div class="calc-cat">
           <div class="calc-cat-head">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2EE9B9" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            <span>Página Web</span>
-            <small>Elige una opción</small>
+            <span id="calc-t-web">Página web</span>
+            <small>Elige una</small>
           </div>
-          <div class="calc-radios" id="calc-web">
+          <div class="calc-radios" id="calc-web" role="radiogroup" aria-labelledby="calc-t-web">
             <label class="calc-radio">
-              <input type="radio" name="web" value="0" data-setup="0" data-label="Sin página web" checked>
-              <div class="calc-radio-box">
-                <div class="calc-radio-dot"></div>
-                <div class="calc-radio-info">
-                  <span class="calc-radio-name">No necesito página web</span>
-                  <span class="calc-radio-desc">Ya tengo sitio o solo quiero servicios de IA</span>
-                </div>
-                <span class="calc-radio-price">$0</span>
-              </div>
-            </label>
-            <label class="calc-radio">
-              <input type="radio" name="web" value="5900" data-setup="5900" data-label="Landing Express">
+              <input type="radio" name="web" value="5900" data-setup="5900" data-label="Landing Express" data-servicio="Diseño de páginas web">
               <div class="calc-radio-box">
                 <div class="calc-radio-dot"></div>
                 <div class="calc-radio-info">
                   <span class="calc-radio-name">Landing Express</span>
-                  <span class="calc-radio-desc">1 página / hasta 3 secciones · Móvil rápido · Botón WhatsApp · Textos del cliente</span>
+                  <span class="calc-radio-desc">Una página de hasta 3 secciones con botón de WhatsApp. Tú nos pasas textos y fotos. Lista en 7 días hábiles.</span>
                 </div>
                 <span class="calc-radio-price">$5,900</span>
               </div>
             </label>
             <label class="calc-radio">
-              <input type="radio" name="web" value="9900" data-setup="9900" data-label="Sistema Web Activo">
+              <input type="radio" name="web" value="9900" data-setup="9900" data-label="Sistema Web Activo" data-servicio="Diseño de páginas web">
               <div class="calc-radio-box">
                 <div class="calc-radio-dot"></div>
                 <div class="calc-radio-info">
-                  <span class="calc-radio-name">Sistema Web Activo (★ Más elegido)</span>
-                  <span class="calc-radio-desc">Copy redactado · Hasta 5 secciones · Cotizador WA · Google Maps + SEO para IA · 10 días garantizados</span>
+                  <span class="calc-radio-name">Sistema Web Activo <em class="calc-tag">Recomendado</em></span>
+                  <span class="calc-radio-desc">Página de hasta 5 secciones. Te entrevistamos, escribimos tus textos y optimizamos tu ficha de Google Maps. Lista 10 días hábiles después de la entrevista o te descontamos $500 por cada día hábil de atraso.</span>
                 </div>
                 <span class="calc-radio-price">$9,900</span>
               </div>
             </label>
             <label class="calc-radio">
-              <input type="radio" name="web" value="14900" data-setup="14900" data-label="Tienda E-commerce Completa">
+              <input type="radio" name="web" value="14900" data-setup="14900" data-desde data-label="Tienda en línea" data-servicio="Diseño de páginas web">
               <div class="calc-radio-box">
                 <div class="calc-radio-dot"></div>
                 <div class="calc-radio-info">
-                  <span class="calc-radio-name">Tienda E-commerce Completa</span>
-                  <span class="calc-radio-desc">WooCommerce / Shopify · Pasarelas de pago · SEO técnico · Analíticas</span>
+                  <span class="calc-radio-name">Tienda en línea</span>
+                  <span class="calc-radio-desc">Catálogo, carrito y pagos en línea, en Shopify o WooCommerce.</span>
                 </div>
-                <span class="calc-radio-price">$14,900</span>
+                <span class="calc-radio-price"><small>desde</small> $14,900</span>
+              </div>
+            </label>
+            <label class="calc-radio calc-no">
+              <input type="radio" name="web" value="0" data-setup="0" data-label="Sin página web" checked>
+              <div class="calc-radio-box">
+                <div class="calc-radio-dot"></div>
+                <div class="calc-radio-info">
+                  <span class="calc-radio-name">No necesito página</span>
+                </div>
               </div>
             </label>
           </div>
         </div>
 
-        <!-- Category: IA -->
+        <!-- Sistema -->
         <div class="calc-cat">
           <div class="calc-cat-head">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1CA0F4" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/></svg>
-            <span>Inteligencia Artificial</span>
-            <small>Agrega lo que necesites</small>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1CA0F4" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg>
+            <span id="calc-t-sis">Sistema para llevar tu negocio</span>
+            <small>Elige uno</small>
           </div>
-          <div class="calc-toggles">
-            <div class="calc-toggle">
-              <div class="calc-toggle-info">
-                <span class="calc-toggle-name">🤖 Agente Comercial IA (WhatsApp + Web)</span>
-                <span class="calc-toggle-desc">Atención &lt;30s 24/7 · Calificación de leads · Hasta 1,000 conversaciones/mes</span>
-              </div>
-              <div class="calc-toggle-right">
-                <div class="calc-toggle-prices">
-                  <span class="calc-toggle-setup">Setup: $4,999</span>
-                  <span class="calc-toggle-monthly">$2,999/mes</span>
+          <div class="calc-radios" id="calc-sistema" role="radiogroup" aria-labelledby="calc-t-sis">
+            <label class="calc-radio">
+              <input type="radio" name="sistema" value="adaptado" data-setup="10000" data-desde data-label="Sistema ya hecho y adaptado" data-servicio="Software a la medida (sin rentas)">
+              <div class="calc-radio-box">
+                <div class="calc-radio-dot"></div>
+                <div class="calc-radio-info">
+                  <span class="calc-radio-name">Sistema ya hecho y adaptado a ti</span>
+                  <span class="calc-radio-desc">Partimos de uno que ya tenemos, como el de inventario con cotizaciones en PDF, y lo ajustamos a tu negocio. Si lo quieres en línea, el servidor se cotiza aparte.</span>
                 </div>
-                <label class="calc-switch">
-                  <input type="checkbox" id="cb-chatbot" data-setup="4999" data-monthly="2999" data-label="Agente Comercial IA" aria-label="Agregar Agente Comercial IA">
-                  <span class="calc-slider"></span>
-                </label>
+                <span class="calc-radio-price"><small>desde</small> $10,000</span>
               </div>
-            </div>
-            <div class="calc-toggle">
-              <div class="calc-toggle-info">
-                <span class="calc-toggle-name">⚡ Seguimiento automático 24h/72h (×1 flujo)</span>
-                <span class="calc-toggle-desc">Reactiva prospectos en visto · Cotizaciones automáticas</span>
-              </div>
-              <div class="calc-toggle-right">
-                <div class="calc-toggle-prices">
-                  <span class="calc-toggle-setup">Setup: $2,999</span>
-                  <span class="calc-toggle-monthly">$1,999/mes</span>
+            </label>
+            <label class="calc-radio">
+              <input type="radio" name="sistema" value="cuota-clara" data-setup="23000" data-desde data-label="Cuota Clara para condominios" data-servicio="Software para condominios (Cuota Clara)">
+              <div class="calc-radio-box">
+                <div class="calc-radio-dot"></div>
+                <div class="calc-radio-info">
+                  <span class="calc-radio-name">Cuota Clara, para condominios</span>
+                  <span class="calc-radio-desc">Cuotas, recibos y adeudos de cada casa. Se instala en la oficina; la versión en línea se cotiza aparte.</span>
                 </div>
-                <label class="calc-switch">
-                  <input type="checkbox" id="cb-auto1" data-setup="2999" data-monthly="1999" data-label="Seguimiento Automático ×1" aria-label="Agregar Seguimiento Automático">
-                  <span class="calc-slider"></span>
-                </label>
+                <span class="calc-radio-price"><small>desde</small> $23,000</span>
               </div>
-            </div>
-            <div class="calc-toggle">
-              <div class="calc-toggle-info">
-                <span class="calc-toggle-name">🔍 SEO para IA / GEO (ChatGPT, Gemini, Perplexity)</span>
-                <span class="calc-toggle-desc">Posicionamiento en asistentes de IA + 2 artículos optimizados/mes</span>
-              </div>
-              <div class="calc-toggle-right">
-                <div class="calc-toggle-prices">
-                  <span class="calc-toggle-setup">Sin setup</span>
-                  <span class="calc-toggle-monthly">$2,999/mes</span>
+            </label>
+            <label class="calc-radio">
+              <input type="radio" name="sistema" value="cero" data-setup="45000" data-desde data-label="Software desde cero" data-servicio="Software a la medida (sin rentas)">
+              <div class="calc-radio-box">
+                <div class="calc-radio-dot"></div>
+                <div class="calc-radio-info">
+                  <span class="calc-radio-name">Software desde cero</span>
+                  <span class="calc-radio-desc">Para lo que ningún sistema resuelve. Te entregamos el alcance por escrito antes de empezar.</span>
                 </div>
-                <label class="calc-switch">
-                  <input type="checkbox" id="cb-auto2" data-setup="0" data-monthly="2999" data-label="SEO para IA (GEO)" aria-label="Agregar SEO para IA">
-                  <span class="calc-slider"></span>
-                </label>
+                <span class="calc-radio-price"><small>desde</small> $45,000</span>
               </div>
-            </div>
+            </label>
+            <label class="calc-radio calc-no">
+              <input type="radio" name="sistema" value="0" data-setup="0" data-label="Sin sistema" checked>
+              <div class="calc-radio-box">
+                <div class="calc-radio-dot"></div>
+                <div class="calc-radio-info">
+                  <span class="calc-radio-name">No necesito sistema</span>
+                </div>
+              </div>
+            </label>
           </div>
         </div>
 
-        <!-- Category: Marketing -->
+        <!-- Atención con IA -->
         <div class="calc-cat">
           <div class="calc-cat-head">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2EE9B9" stroke-width="2" aria-hidden="true"><path d="M3 20l4-8 4 4 4-6 4 2"/><circle cx="19" cy="12" r="2"/></svg>
-            <span>Marketing y Extras</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2EE9B9" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>
+            <span>Atención con IA</span>
             <small>Opcional</small>
           </div>
           <div class="calc-toggles">
-            <div class="calc-toggle">
-              <div class="calc-toggle-info">
-                <span class="calc-toggle-name">📈 Marketing Digital + SEO</span>
-                <span class="calc-toggle-desc">Google Ads · Meta Ads · SEO · Google Business Profile · Reportes</span>
-              </div>
-              <div class="calc-toggle-right">
-                <div class="calc-toggle-prices">
-                  <span class="calc-toggle-monthly">$4,900/mes</span>
-                </div>
-                <label class="calc-switch">
-                  <input type="checkbox" id="cb-mkt" data-setup="0" data-monthly="4900" data-label="Crecimiento (Ads + SEO + GEO)" aria-label="Agregar Crecimiento Ads + SEO + GEO">
-                  <span class="calc-slider"></span>
-                </label>
-              </div>
-            </div>
+            <label class="calc-toggle">
+              <span class="calc-toggle-name">Agente Comercial IA</span>
+              <span class="calc-switch">
+                <input type="checkbox" id="cb-chatbot" data-setup="4999" data-monthly="2999" data-label="Agente Comercial IA" data-servicio="Chatbots con IA" aria-label="Agregar Agente Comercial IA" aria-describedby="calc-d-agente calc-p-agente">
+                <span class="calc-slider"></span>
+              </span>
+              <span class="calc-toggle-desc" id="calc-d-agente">Contesta tu WhatsApp y el chat de tu página a cualquier hora. Hasta 1,000 conversaciones al mes.</span>
+              <span class="calc-toggle-price" id="calc-p-agente"><b>$2,999 al mes</b> + $4,999 de instalación</span>
+            </label>
+            <label class="calc-toggle">
+              <span class="calc-toggle-name">Seguimiento automático</span>
+              <span class="calc-switch">
+                <input type="checkbox" id="cb-auto1" data-setup="2999" data-monthly="1999" data-label="Seguimiento automático" data-servicio="Automatización de procesos" aria-label="Agregar Seguimiento automático" aria-describedby="calc-d-seguir calc-p-seguir">
+                <span class="calc-slider"></span>
+              </span>
+              <span class="calc-toggle-desc" id="calc-d-seguir">Vuelve a escribirle, a las 24 y a las 72 horas, a quien te dejó en visto.</span>
+              <span class="calc-toggle-price" id="calc-p-seguir"><b>$1,999 al mes</b> + $2,999 de instalación</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Mantenimiento y publicidad -->
+        <div class="calc-cat">
+          <div class="calc-cat-head">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1CA0F4" stroke-width="2" aria-hidden="true"><path d="M3 20l4-8 4 4 4-6 4 2"/><circle cx="19" cy="12" r="2"/></svg>
+            <span>Mantenimiento y publicidad</span>
+            <small>Opcional</small>
+          </div>
+          <div class="calc-toggles">
+            <label class="calc-toggle">
+              <span class="calc-toggle-name">Plan Cuidado y Google Maps</span>
+              <span class="calc-switch">
+                <input type="checkbox" id="cb-cuidado" data-setup="0" data-monthly="1490" data-label="Plan Cuidado y Google Maps" data-servicio="Marketing Digital + SEO" aria-label="Agregar Plan Cuidado y Google Maps" aria-describedby="calc-d-cuidado calc-p-cuidado">
+                <span class="calc-slider"></span>
+              </span>
+              <span class="calc-toggle-desc" id="calc-d-cuidado">Hosting, seguridad, respaldos y tu ficha de Google al día.</span>
+              <span class="calc-toggle-price" id="calc-p-cuidado"><b>$1,490 al mes</b></span>
+            </label>
+            <label class="calc-toggle" id="calc-fila-geo">
+              <span class="calc-toggle-name">SEO para IA</span>
+              <span class="calc-switch">
+                <input type="checkbox" id="cb-auto2" data-setup="0" data-monthly="2999" data-label="SEO para IA" data-servicio="SEO para IA (ChatGPT / Gemini)" aria-label="Agregar SEO para IA" aria-describedby="calc-d-geo calc-p-geo">
+                <span class="calc-slider"></span>
+              </span>
+              <span class="calc-toggle-desc" id="calc-d-geo">Trabajamos para que ChatGPT, Gemini y Perplexity recomienden tu negocio. Incluye 2 artículos al mes.</span>
+              <span class="calc-toggle-price" id="calc-p-geo"><b class="calc-si-suelto">$2,999 al mes</b><b class="calc-si-incluido">Ya viene en Crecimiento</b></span>
+            </label>
+            <label class="calc-toggle">
+              <span class="calc-toggle-name">Crecimiento</span>
+              <span class="calc-switch">
+                <input type="checkbox" id="cb-mkt" data-setup="0" data-monthly="4900" data-label="Crecimiento (anuncios, SEO local y SEO para IA)" data-servicio="Marketing Digital + SEO" aria-label="Agregar Crecimiento" aria-describedby="calc-d-crecer calc-p-crecer">
+                <span class="calc-slider"></span>
+              </span>
+              <span class="calc-toggle-desc" id="calc-d-crecer">Campañas en Google y Meta, SEO local y SEO para IA. El presupuesto de los anuncios va aparte.</span>
+              <span class="calc-toggle-price" id="calc-p-crecer"><b>$4,900 al mes</b></span>
+            </label>
           </div>
         </div>
       </div>
 
-      <!-- RIGHT: Summary -->
+      <!-- DERECHA: resumen -->
       <div class="calc-summary" id="calc-summary">
         <div class="calc-summary-inner">
           <div class="calc-summary-head">
-            <span class="overline">Tu cotización</span>
-            <h3>Resumen del plan</h3>
+            <h3>Tu cotización</h3>
           </div>
 
           <div class="calc-summary-items" id="calc-items">
-            <div class="calc-empty" id="calc-empty">
-              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="rgba(148,163,184,0.3)" stroke-width="1.5" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="4"/><path d="M16 16h16M16 24h10M16 32h14"/></svg>
-              <p>Selecciona al menos un servicio para ver tu cotización personalizada.</p>
-            </div>
+            <p class="calc-empty">Marca lo que necesitas y aquí aparece el precio.</p>
           </div>
 
-          <div class="calc-totals" id="calc-totals" style="display:none">
-            <div class="calc-total-row">
-              <span>Inversión inicial (una vez)</span>
-              <span class="calc-val" id="calc-setup-total">$0</span>
+          <div class="calc-totals" id="calc-totals" role="status" hidden>
+            <div class="calc-total" id="calc-caja-pago">
+              <span id="calc-t-pago">Una sola vez</span>
+              <b id="calc-setup-total">$0</b>
             </div>
-            <div class="calc-total-row monthly">
-              <span>Inversión mensual</span>
-              <span class="calc-val" id="calc-monthly-total">$0</span>
-            </div>
-            <div class="calc-total-row grand">
-              <span>Total primer mes</span>
-              <span class="calc-val" id="calc-grand-total">$0</span>
+            <div class="calc-total" id="calc-caja-mes">
+              <span>Cada mes</span>
+              <b id="calc-monthly-total">$0</b>
             </div>
           </div>
+          <p class="calc-nota" id="calc-nota" hidden></p>
+          <p class="calc-tip" id="calc-tip" hidden></p>
 
-          <div class="calc-savings" id="calc-savings" style="display:none">
-            <span>💡</span>
-            <p id="calc-savings-text">Tip: El plan Transformación IA incluye web + chatbot + 1 automatización por menos.</p>
-          </div>
-
-          <a class="btn primary full calc-cta" id="calc-cta" href="https://wa.me/5215644645574" target="_blank" rel="noopener">
-            Cotizar por WhatsApp →
+          <a class="btn primary full calc-cta" id="calc-cta" href="https://wa.me/5215644645574?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20VonoaWeb." target="_blank" rel="noopener">
+            Mandar por WhatsApp →
           </a>
-          <a class="btn ghost full" href="contacto.html" style="margin-top:8px">
-            O envía un formulario →
+          <a class="calc-form" id="calc-form" href="contacto.html">
+            Prefiero el formulario →
           </a>
-          <p class="calc-fine">Precios en MXN · IVA no incluido · Sin contratos forzosos</p>
+          <p class="calc-fine">Precios en pesos, más IVA. El precio final va por escrito antes de empezar.</p>
         </div>
       </div>
     </div>
@@ -774,7 +919,7 @@
         <li><strong>El alcance de tu sitio web.</strong> Una Landing Express de 1 página / hasta 3 secciones (tú nos pasas textos y fotos) cuesta $5,900 MXN. El Sistema Web Activo completo (hasta 5 secciones/páginas, redacción de textos tras entrevista de 25 min, velocidad &gt;90 móvil y garantía de entrega en 10 días) cuesta $9,900 MXN.</li>
         <li><strong>Si quieres captar y calificar clientes 24/7 con IA.</strong> El <b>Sistema Captación IA 360™</b> incluye todo el Sistema Web Activo + Agente Comercial IA en WhatsApp y Web (hasta 1,000 conv./mes) + seguimiento automático 24h y 72h por $14,900 MXN de instalación más $3,500 MXN al mes. Si ya tienes web, el módulo <a href="chatbot-whatsapp-ia.html">chatbot con IA para WhatsApp</a> cuesta $4,999 de instalación + $2,999/mes.</li>
         <li><strong>Si vas a vender en línea.</strong> Una <a href="tienda-en-linea.html">tienda en línea</a> WooCommerce o Shopify optimizada para conversión con pasarelas de pago y analíticas inicia desde $14,900 MXN pago único.</li>
-        <li><strong>Si necesitas un sistema para tu operación</strong> (condominios con <a href="software-para-administrar-condominios.html">Cuota Clara</a> desde $23,000 MXN, o portales, citas y cotizadores). Se cotiza por proyecto, se paga una sola vez y es tuyo: <a href="software-a-la-medida.html">software a la medida</a>.</li>
+        <li><strong>Si necesitas un sistema para llevar tu negocio.</strong> Uno que ya tenemos y adaptamos a ti, como inventario con cotizaciones en PDF, cuesta desde $10,000 MXN. Un <a href="software-a-la-medida.html">software hecho desde cero</a>, desde $45,000 MXN. Para condominios está <a href="software-para-administrar-condominios.html">Cuota Clara</a>, desde $23,000 MXN. Los tres se pagan una sola vez.</li>
       </ul>
       <p>Precios en pesos mexicanos, IVA no incluido. ¿Quieres compararlos? Juntamos los precios que publican 8 agencias de Guadalajara y Zapopan en esta <a href="precios-paginas-web-guadalajara.html">comparativa de precios de páginas web en Guadalajara</a>. Para comparar también con freelancers o con plataformas para hacerla tú mismo, lee nuestra guía <a href="https://blog.vonoaweb.com/posts/cuanto-cuesta-pagina-web-guadalajara-2026/">cuánto cuesta una página web en Guadalajara</a>.</p>
     </div>
@@ -858,198 +1003,177 @@
 
 <script>
 /* ═══════════════════════════════════════════
-   COST CALCULATOR LOGIC
+   COTIZADOR
    ═══════════════════════════════════════════ */
 (function(){
   var WA = '5215644645574';
-  function fmt(n){ return '$' + n.toLocaleString('es-MX'); }
+  // Sistema Captación IA 360™ = Sistema Web Activo + agente + seguimiento
+  var PAQUETE = { web: '9900', pago: 14900, mes: 3500 };
+  // Con cualquier otra página, el agente y el seguimiento juntos llevan este descuento
+  var CON_OTRA_PAGINA = { pago: 2500, mes: 1498 };
 
-  // Save empty element before it gets overwritten
-  var emptyHTML = document.getElementById('calc-empty').outerHTML;
+  function id(x){ return document.getElementById(x); }
+  function num(el, attr){ return parseInt(el.getAttribute(attr), 10) || 0; }
+  function pesos(n){ return '$' + n.toLocaleString('es-MX'); }
+  function marcado(grupo){ return document.querySelector('#calculadora input[name="' + grupo + '"]:checked'); }
 
-  function calc(){
-    var setupTotal = 0, monthlyTotal = 0;
-    var items = [];
+  var agente = id('cb-chatbot'), seguir = id('cb-auto1');
+  var cuidado = id('cb-cuidado'), geo = id('cb-auto2'), crecer = id('cb-mkt');
+  var opcionales = [agente, seguir, cuidado, geo, crecer];
+  var actual = null;
 
-    // Web radio
-    var radios = document.querySelectorAll('input[name="web"]');
-    for(var i=0; i<radios.length; i++){
-      if(radios[i].checked){
-        var ws = parseInt(radios[i].getAttribute('data-setup')) || 0;
-        var wl = radios[i].getAttribute('data-label');
-        if(ws > 0){
-          setupTotal += ws;
-          items.push({ name: wl, price: fmt(ws) });
-        }
-        break;
-      }
-    }
-
-    // Checkboxes
-    var cbs = document.querySelectorAll('.calc-switch input[type="checkbox"]');
-    for(var j=0; j<cbs.length; j++){
-      var cb = cbs[j];
-      var toggle = cb.closest('.calc-toggle');
-      if(cb.checked){
-        if(toggle) toggle.classList.add('active');
-        var s = parseInt(cb.getAttribute('data-setup')) || 0;
-        var m = parseInt(cb.getAttribute('data-monthly')) || 0;
-        var label = cb.getAttribute('data-label');
-        setupTotal += s;
-        monthlyTotal += m;
-        var priceStr = '';
-        if(s > 0 && m > 0) priceStr = fmt(s) + ' + ' + fmt(m) + '/mes';
-        else if(m > 0) priceStr = fmt(m) + '/mes';
-        else priceStr = fmt(s);
-        items.push({ name: label, price: priceStr });
-      } else {
-        if(toggle) toggle.classList.remove('active');
-      }
-    }
-
-    // Smart savings tip & bundle discounts
-    var savingsEl = document.getElementById('calc-savings');
-    var savingsText = document.getElementById('calc-savings-text');
-    var chatbotOn = document.getElementById('cb-chatbot').checked;
-    var auto1On = document.getElementById('cb-auto1').checked;
-    var auto2On = document.getElementById('cb-auto2').checked;
-    var mktOn = document.getElementById('cb-mkt').checked;
-    
-    var webSetup = 0;
-    for(var r=0; r<radios.length; r++){
-      if(radios[r].checked){ webSetup = parseInt(radios[r].getAttribute('data-setup')) || 0; break; }
-    }
-
-    if(webSetup === 9900 && chatbotOn && auto1On) {
-      // Bundle Sistema Captación IA 360™ ($14,900 setup + $3,500/mes)
-      var discountSetup = 2998;
-      var discountMonthly = 1498;
-      setupTotal -= discountSetup;
-      monthlyTotal -= discountMonthly;
-      items.push({ name: '🎁 Bonificación Sistema Captación IA 360™', price: '-' + fmt(discountSetup) + ' (Setup) / -' + fmt(discountMonthly) + '/mes' });
-      savingsEl.style.display = 'flex';
-      savingsText.textContent = '¡Listo! Se aplicó el precio paquete de Sistema Captación IA 360™ ($14,900 setup + $3,500/mes) con garantía de 60 días.';
-    } else if(webSetup > 0 && chatbotOn && auto1On) {
-      var bundleDiscSetup = 2500;
-      var bundleDiscMonthly = 1498;
-      setupTotal -= bundleDiscSetup;
-      monthlyTotal -= bundleDiscMonthly;
-      items.push({ name: '🎁 Descuento combo Web + Agente IA', price: '-' + fmt(bundleDiscSetup) + ' (Setup) / -' + fmt(bundleDiscMonthly) + '/mes' });
-      savingsEl.style.display = 'flex';
-      savingsText.textContent = 'Se aplicó el descuento de paquete Web + IA sobre tu configuración.';
-    } else if(items.length > 2){
-      savingsEl.style.display = 'flex';
-      savingsText.textContent = 'Tip: Al combinar Sistema Web Activo + Agente IA + Seguimiento ahorras $2,998 en setup y $1,498/mes.';
-    } else {
-      savingsEl.style.display = 'none';
-    }
-
-    // Render items
-    var itemsEl = document.getElementById('calc-items');
-    var totalsEl = document.getElementById('calc-totals');
-
-    if(items.length === 0){
-      itemsEl.innerHTML = emptyHTML;
-      totalsEl.style.display = 'none';
-    } else {
-      var html = '';
-      for(var k=0; k<items.length; k++){
-        html += '<div class="calc-item"><span class="calc-item-name">' + items[k].name + '</span><span class="calc-item-price">' + items[k].price + '</span></div>';
-      }
-      itemsEl.innerHTML = html;
-      totalsEl.style.display = '';
-    }
-
-    // Update totals
-    document.getElementById('calc-setup-total').textContent = fmt(setupTotal);
-    document.getElementById('calc-monthly-total').textContent = monthlyTotal > 0 ? fmt(monthlyTotal) + '/mes' : '$0';
-    document.getElementById('calc-grand-total').textContent = fmt(setupTotal + monthlyTotal);
-
-    // Update WhatsApp CTA
-    var labels = [];
-    for(var l=0; l<items.length; l++) labels.push(items[l].name);
-    var msg = 'Hola, me interesa cotizar: ' + (labels.length > 0 ? labels.join(', ') : 'un plan personalizado') + '. ' +
-      (setupTotal > 0 ? 'Inversión inicial: ' + fmt(setupTotal) + '. ' : '') +
-      (monthlyTotal > 0 ? 'Mensual: ' + fmt(monthlyTotal) + '. ' : '') +
-      '¿Podemos platicar?';
-    document.getElementById('calc-cta').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+  // Descuento por llevar agente + seguimiento con esa página
+  function descuentoCon(web){
+    if (!num(web, 'data-setup')) return null;
+    if (web.value !== PAQUETE.web) return CON_OTRA_PAGINA;
+    return {
+      pago: num(web, 'data-setup') + num(agente, 'data-setup') + num(seguir, 'data-setup') - PAQUETE.pago,
+      mes: num(agente, 'data-monthly') + num(seguir, 'data-monthly') - PAQUETE.mes
+    };
   }
 
-  // Listen on radio changes
-  var radios = document.querySelectorAll('input[name="web"]');
-  for(var i=0; i<radios.length; i++){
-    radios[i].addEventListener('change', calc);
+  // Un solo consejo, y solo cuando le cambia el precio a quien cotiza
+  function consejo(web, desc){
+    var ambos = agente.checked && seguir.checked;
+    if (desc && ambos) {
+      return (web.value === PAQUETE.web ? 'Con esto se arma Captación IA 360™' : 'Por llevarlos con tu página') +
+        ': ahorras ' + pesos(desc.pago) + ' de instalación y ' + pesos(desc.mes) + ' cada mes.';
+    }
+    if (desc && (agente.checked || seguir.checked)) {
+      var falta = agente.checked ? seguir : agente;
+      return 'Agrega ' + (falta === seguir ? 'el seguimiento automático' : 'el Agente Comercial IA') +
+        ' y se arma paquete: solo suma ' + pesos(num(falta, 'data-monthly') - desc.mes) + ' al mes y ' +
+        pesos(num(falta, 'data-setup') - desc.pago) + ' de instalación.';
+    }
+    if (ambos) {
+      var hoy = num(agente, 'data-monthly') + num(seguir, 'data-monthly');
+      return 'Si agregas una página, estos dos te bajan de ' + pesos(hoy) + ' a ' + pesos(hoy - CON_OTRA_PAGINA.mes) + ' al mes.';
+    }
+    return '';
   }
-  
-  // Listen on checkbox changes  
-  var cbs = document.querySelectorAll('.calc-switch input[type="checkbox"]');
-  for(var j=0; j<cbs.length; j++){
-    cbs[j].addEventListener('change', calc);
-  }
-  
-  // Click anywhere on toggle div to toggle checkbox
-  var toggles = document.querySelectorAll('.calc-toggle');
-  for(var t=0; t<toggles.length; t++){
-    toggles[t].addEventListener('click', function(e){
-      if(e.target.closest('.calc-switch')) return;
-      var checkbox = this.querySelector('input[type="checkbox"]');
-      if(checkbox){
-        checkbox.checked = !checkbox.checked;
-        calc();
-      }
+
+  function cotizar(){
+    var c = { lineas: [], pago: 0, mes: 0, desde: false, proyecto: 0, servicio: '' };
+    function suma(el){
+      var p = num(el, 'data-setup'), m = num(el, 'data-monthly'), d = el.hasAttribute('data-desde');
+      c.pago += p; c.mes += m; c.desde = c.desde || d;
+      c.servicio = c.servicio || el.getAttribute('data-servicio') || '';
+      c.lineas.push({ nombre: el.getAttribute('data-label'), pago: p, mes: m, desde: d });
+    }
+    var web = marcado('web');
+    [web, marcado('sistema')].forEach(function(r){
+      if (num(r, 'data-setup')) { suma(r); c.proyecto += num(r, 'data-setup'); }
     });
+    opcionales.forEach(function(cb){
+      // Crecimiento ya incluye el SEO para IA: no se cobra dos veces
+      if (cb.checked && !(cb === geo && crecer.checked)) suma(cb);
+    });
+    var desc = descuentoCon(web);
+    if (desc && agente.checked && seguir.checked) {
+      c.pago -= desc.pago; c.mes -= desc.mes;
+      c.lineas.push({ nombre: 'Descuento de paquete', pago: desc.pago, mes: desc.mes, resta: true });
+    }
+    c.consejo = consejo(web, desc);
+    return c;
   }
 
-  // Pre-fill helper from table buttons
-  window.seleccionarPlan = function(plan) {
-    // Reset
-    document.querySelector('input[name="web"][value="0"]').checked = true;
-    document.getElementById('cb-chatbot').checked = false;
-    document.getElementById('cb-auto1').checked = false;
-    document.getElementById('cb-auto2').checked = false;
-    document.getElementById('cb-mkt').checked = false;
+  // El mismo renglón en texto: para WhatsApp y para el formulario
+  function enTexto(l){
+    if (l.resta) return '-' + pesos(l.pago) + ' de instalación y -' + pesos(l.mes) + ' al mes';
+    if (l.pago && l.mes) return pesos(l.mes) + ' al mes + ' + pesos(l.pago) + ' de instalación';
+    if (l.mes) return pesos(l.mes) + ' al mes';
+    return (l.desde ? 'desde ' : '') + pesos(l.pago);
+  }
+  function mensaje(c){
+    if (!c.lineas.length) return 'Hola, quiero una cotización de VonoaWeb.';
+    var r = ['Hola, armé esta cotización en vonoaweb.com:', ''];
+    c.lineas.forEach(function(l){ r.push('• ' + l.nombre + ': ' + enTexto(l)); });
+    r.push('');
+    if (c.pago) r.push('Una sola vez: ' + (c.desde ? 'desde ' : '') + pesos(c.pago));
+    if (c.mes) r.push('Cada mes: ' + pesos(c.mes));
+    r.push('Más IVA.', '', '¿Me ayudan a revisarla?');
+    return r.join('\n');
+  }
 
-    if (plan === 'asistente') {
-      document.getElementById('cb-chatbot').checked = true;
-    } else if (plan === 'captacion' || plan === 'transformacion') {
-      document.querySelector('input[name="web"][value="9900"]').checked = true;
-      document.getElementById('cb-chatbot').checked = true;
-      document.getElementById('cb-auto1').checked = true;
-    } else if (plan === 'escala') {
-      document.querySelector('input[name="web"][value="9900"]').checked = true;
-      document.getElementById('cb-chatbot').checked = true;
-      document.getElementById('cb-auto1').checked = true;
-      document.getElementById('cb-auto2').checked = true;
-      document.getElementById('cb-mkt').checked = true;
-    } else if (plan === 'impulso' || plan === 'entrada') {
-      document.querySelector('input[name="web"][value="5900"]').checked = true;
-    } else if (plan === 'activo' || plan === 'presencia') {
-      document.querySelector('input[name="web"][value="9900"]').checked = true;
-    } else if (plan === 'ecommerce' || plan === 'premium') {
-      document.querySelector('input[name="web"][value="14900"]').checked = true;
-    }
+  function nodo(tag, clase, texto){
+    var n = document.createElement(tag);
+    if (clase) n.className = clase;
+    if (texto) n.textContent = texto;
+    return n;
+  }
+  function escribe(el, texto){ el.textContent = texto; el.hidden = !texto; }
 
-    calc();
-    
-    // Smooth scroll to calc
-    var calcSection = document.getElementById('calculadora');
-    if (calcSection) {
-      window.scrollTo({
-        top: calcSection.offsetTop - 80,
-        behavior: 'smooth'
-      });
-    }
+  function pinta(){
+    var c = actual = cotizar();
+
+    opcionales.forEach(function(cb){ cb.closest('.calc-toggle').classList.toggle('active', cb.checked); });
+    geo.disabled = crecer.checked;
+    id('calc-fila-geo').classList.toggle('incluido', crecer.checked);
+
+    var lista = id('calc-items');
+    lista.textContent = '';
+    if (!c.lineas.length) lista.appendChild(nodo('p', 'calc-empty', 'Marca lo que necesitas y aquí aparece el precio.'));
+    c.lineas.forEach(function(l){
+      var fila = nodo('div', 'calc-item'), precio = nodo('span', 'calc-item-price');
+      var signo = l.resta ? '-' : '';
+      precio.textContent = l.mes ? signo + pesos(l.mes) + ' al mes' : (l.desde ? 'desde ' : '') + pesos(l.pago);
+      if (l.mes && l.pago) precio.appendChild(nodo('small', '', (l.resta ? '-' : '+ ') + pesos(l.pago) + ' de instalación'));
+      fila.appendChild(nodo('span', 'calc-item-name', l.nombre));
+      fila.appendChild(precio);
+      lista.appendChild(fila);
+    });
+
+    id('calc-totals').hidden = !c.lineas.length;
+    id('calc-caja-pago').hidden = !c.pago;
+    id('calc-caja-mes').hidden = !c.mes;
+    id('calc-t-pago').textContent = 'Una sola vez' + (c.desde ? ', desde' : '');
+    id('calc-setup-total').textContent = pesos(c.pago);
+    id('calc-monthly-total').textContent = pesos(c.mes);
+
+    // La mitad al empezar aplica a páginas y sistemas; la instalación de la IA se paga al contratar
+    escribe(id('calc-nota'), !c.proyecto ? '' : c.proyecto === c.pago
+      ? 'Empiezas con la mitad, ' + (c.desde ? 'desde ' : '') + pesos(c.pago / 2) + ', y el resto lo pagas al entregar.'
+      : 'La página o el sistema lo pagas mitad al empezar y mitad al entregar.');
+    escribe(id('calc-tip'), c.consejo);
+
+    id('calc-bar-num').textContent = !c.lineas.length ? 'Elige lo que necesitas'
+      : [c.pago ? (c.desde ? 'desde ' : '') + pesos(c.pago) : '', c.mes ? pesos(c.mes) + ' al mes' : ''].filter(Boolean).join(' + ');
+    id('calc-cta').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(mensaje(c));
+  }
+
+  document.querySelector('#calculadora .calc-options').addEventListener('change', pinta);
+  // Al volver con "Atrás", el navegador conserva lo marcado: se vuelve a sumar
+  window.addEventListener('pageshow', pinta);
+
+  // El formulario de contacto recibe la cotización ya escrita
+  id('calc-form').addEventListener('click', function(){
+    try {
+      if (actual.lineas.length) sessionStorage.setItem('vw_cotizacion', JSON.stringify({ texto: mensaje(actual), servicio: actual.servicio }));
+      else sessionStorage.removeItem('vw_cotizacion');
+    } catch (e) { /* sin sessionStorage: el formulario abre vacío */ }
+  });
+
+  // Botones de los planes de arriba y enlaces con ?plan=
+  var PLANES = {
+    entrada: { web: '5900' }, impulso: { web: '5900' },
+    activo: { web: '9900' }, presencia: { web: '9900' },
+    captacion: { web: '9900', mas: [agente, seguir] }, transformacion: { web: '9900', mas: [agente, seguir] },
+    escala: { web: '9900', mas: [agente, seguir, crecer] },
+    ecommerce: { web: '14900' }, premium: { web: '14900' },
+    asistente: { mas: [agente] }, cuidado: { mas: [cuidado] }, geo: { mas: [geo] }, crecimiento: { mas: [crecer] },
+    sistema: { sistema: 'adaptado' }, software: { sistema: 'cero' }, condominios: { sistema: 'cuota-clara' }
+  };
+  window.seleccionarPlan = function(plan){
+    var p = Object.prototype.hasOwnProperty.call(PLANES, plan) ? PLANES[plan] : {};
+    document.querySelector('#calculadora input[name="web"][value="' + (p.web || '0') + '"]').checked = true;
+    document.querySelector('#calculadora input[name="sistema"][value="' + (p.sistema || '0') + '"]').checked = true;
+    opcionales.forEach(function(cb){ cb.checked = (p.mas || []).indexOf(cb) !== -1; });
+    pinta();
+    window.scrollTo({ top: id('calculadora').offsetTop - 80, behavior: 'smooth' });
   };
 
-  // Check URL params for pre-fill
-  var urlParams = new URLSearchParams(window.location.search);
-  var urlPlan = urlParams.get('plan');
-  if (urlPlan) {
-    window.seleccionarPlan(urlPlan);
-  } else {
-    // Initial calculation
-    calc();
-  }
+  var plan = new URLSearchParams(window.location.search).get('plan');
+  if (plan) window.seleccionarPlan(plan); else pinta();
 })();
 </script>
 
