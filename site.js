@@ -308,6 +308,21 @@
   const WEB3_KEY = 'd020189e-7d19-48ea-a42f-d911acc2ff72';
   const form = document.getElementById('contact-form');
   if (form) {
+    // Basta con el WhatsApp o con el correo. Donde el correo lleva "required"
+    // (maqueta-gratis.html) el navegador lo sigue pidiendo.
+    const correo = form.querySelector('[name=email]');
+    const tel = form.querySelector('[name=phone]');
+    const revisaContacto = () => {
+      const digitos = tel.value.replace(/\D/g, '').length;
+      const falta = !digitos && !correo.value.trim() && !correo.required;
+      tel.setCustomValidity(falta ? 'Déjanos tu WhatsApp o tu correo para poder contestarte.'
+        : digitos && digitos < 10 ? 'Revisa tu WhatsApp: deben ser al menos 10 números.' : '');
+    };
+    if (correo && tel) {
+      [correo, tel].forEach(el => el.addEventListener('input', revisaContacto));
+      form.querySelector('button[type=submit]').addEventListener('click', revisaContacto);
+    }
+
     form.addEventListener('submit', async e => {
       e.preventDefault();
       if (!captchaOk) {
@@ -341,9 +356,9 @@
         // Como llego el cliente (ChatGPT, la IA de Meta, Google...)
         como_nos_encontro: val('[name=fuente]')
       };
-      if (!payload.whatsapp) delete payload.whatsapp;
-      if (!payload.sitio_actual) delete payload.sitio_actual;
-      if (!payload.como_nos_encontro) delete payload.como_nos_encontro;
+      ['replyto', 'email', 'whatsapp', 'sitio_actual', 'como_nos_encontro'].forEach(k => { if (!payload[k]) delete payload[k]; });
+      // contacto.html lo marca cuando la persona viene del cotizador
+      const conCotizacion = form.dataset.cotizacion || 'no';
 
       // Si el envio falla (sin conexion, Web3Forms caido o bloqueado por la CSP
       // de Cloudflare, como paso en sep-2026) el prospecto no se pierde: se le
@@ -356,7 +371,7 @@
           payload.negocio ? 'Negocio: ' + payload.negocio : '',
           payload.servicio ? 'Servicio: ' + payload.servicio : '',
           payload.presupuesto ? 'Presupuesto: ' + payload.presupuesto : '',
-          'Correo: ' + payload.email,
+          payload.email ? 'Correo: ' + payload.email : '',
           payload.whatsapp ? 'WhatsApp: ' + payload.whatsapp : '',
           payload.sitio_actual ? 'Sitio o redes: ' + payload.sitio_actual : '',
           payload.como_nos_encontro ? 'Nos encontró por: ' + payload.como_nos_encontro : '',
@@ -399,7 +414,7 @@
           f.appendChild(i);
         });
         try {
-          sessionStorage.setItem('vw_lead', JSON.stringify({ servicio: payload.servicio || '', presupuesto: payload.presupuesto || '' }));
+          sessionStorage.setItem('vw_lead', JSON.stringify({ servicio: payload.servicio || '', presupuesto: payload.presupuesto || '', cotizacion: conCotizacion }));
         } catch (e) { /* sin sessionStorage: /gracias.html no registra la conversion */ }
         document.body.appendChild(f);
         btn.textContent = 'Enviando…';
@@ -425,7 +440,7 @@
             fbq('track', 'Lead', { content_name: payload.servicio || 'contacto_general' });
           }
           if (typeof gtag === 'function') {
-            gtag('event', 'generate_lead', { servicio: payload.servicio || '', presupuesto: payload.presupuesto || '' });
+            gtag('event', 'generate_lead', { servicio: payload.servicio || '', presupuesto: payload.presupuesto || '', con_cotizacion: conCotizacion });
             // TODO Google Ads: cuando crees la etiqueta exclusiva "Formulario enviado", reemplaza el send_to de abajo.
             gtag('event', 'conversion', { send_to: 'AW-10804436682/0icSCKGEqtUcEMq9-p8o' });
           }
@@ -463,7 +478,7 @@
     if (!a) return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
-    const source = a.id === 'wa-fab' ? 'wa_fab' : 'site_link';
+    const source = a.id === 'wa-fab' ? 'wa_fab' : a.id === 'calc-cta' ? 'cotizador' : 'site_link';
     window.dataLayer.push({ event: 'whatsapp_click', source });
     if (typeof fbq === 'function') {
       fbq('track', 'Contact', { content_name: source });

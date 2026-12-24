@@ -48,7 +48,7 @@
   @font-face{font-family:'DM Sans Fallback';font-weight:400 500;src:local('Arial'),local('ArialMT'),local('Helvetica');size-adjust:104%;ascent-override:95%;descent-override:30%;line-gap-override:0%}
   @font-face{font-family:'DM Sans Fallback';font-weight:600 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold');size-adjust:102%;ascent-override:97%;descent-override:30%;line-gap-override:0%}
 </style>
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=17">
   <style>
     /* Enlace al sitio en ingles. Solo a partir de 1000px: por debajo la nav va
        justa (870px de contenido y el burger entra a los 900). */
@@ -457,6 +457,32 @@
     .calc-form:hover{color:#fff}
     .calc-fine{font-size:12px;line-height:1.5;margin-top:0}
 
+    .calc-total .calc-iva{font-size:14px;font-weight:600;line-height:1.35;color:#E6EDF9;font-variant-numeric:tabular-nums lining-nums}
+    .calc-responde{font-size:13px;line-height:1.5;color:#D4DDEF;text-align:center;margin:10px 0 0}
+
+    /* Mientras el cotizador pasa por la parte baja de la pantalla, los botones flotantes no lo tapan */
+    body.cotizando #wa-fab{opacity:0;visibility:hidden;pointer-events:none}
+    @media(max-width:900px){
+      body.cotizando:not(.vona-chat-open) #vonoa-root{opacity:0;visibility:hidden;pointer-events:none}
+    }
+
+    /* Atajos de arriba */
+    .atajos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:1040px;margin:36px auto 0;text-align:left}
+    .atajos p{grid-column:1/-1;margin:0;font-size:15px;font-weight:600;color:#fff;text-align:center}
+    .atajos a{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:16px;border-radius:12px;background:rgba(7,15,33,.6);border:1px solid rgba(148,163,184,.3);color:#fff;transition:border-color .18s,background .18s}
+    .atajos a:hover{border-color:#2EE9B9;background:rgba(7,15,33,.85)}
+    .atajos a:focus-visible{outline:2px solid #2EE9B9;outline-offset:2px}
+    .atajos b{font-size:15px;font-weight:600;line-height:1.35}
+    .atajos span{font-size:14px;line-height:1.35;color:#D4DDEF;font-variant-numeric:tabular-nums lining-nums}
+    .atajos i{display:block;font-style:normal;font-size:12px;color:#B6C2D8}
+    @media(max-width:900px){.atajos{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px}}
+    @media(max-width:600px){
+      .atajos{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:22px}
+      .atajos p{margin-bottom:2px}
+      .atajos a{flex-direction:row;align-items:center;gap:14px;min-height:52px;padding:10px 14px}
+      .atajos span{flex:0 0 auto;text-align:right}
+    }
+
     .calc-bar{display:none}
     /* En computadora, si la lista crece se desliza ella: el total y el botón no se salen de la pantalla */
     @media(min-width:901px){
@@ -536,6 +562,14 @@
     <span class="overline">Precios</span>
     <h1>Precios de páginas web, <span class="g">sin sorpresas</span></h1>
     <p class="lede">Elige el plan ideal para tu negocio. Precios claros en pesos mexicanos (+ IVA), sin contratos forzosos ni letras pequeñas.</p>
+    <!-- Marcan la opción en el cotizador y bajan hasta ella (data-ir = nombre del plan en el script) -->
+    <nav class="atajos" aria-labelledby="atajos-t">
+      <p id="atajos-t">¿Qué necesitas?</p>
+      <a href="?plan=entrada#calculadora" data-ir="entrada"><b>Quiero una página</b><span>desde $5,900</span></a>
+      <a href="?plan=sistema#calculadora" data-ir="sistema"><b>Dejar el Excel</b><span>desde $10,000</span></a>
+      <a href="?plan=asistente#calculadora" data-ir="asistente"><b>Contestar WhatsApp a tiempo</b><span>$2,999 al mes <i>+ $4,999 de instalación</i></span></a>
+      <a href="?plan=condominios#calculadora" data-ir="condominios"><b>Cobrar cuotas del condominio</b><span>desde $23,000</span></a>
+    </nav>
   </div>
 </section>
 
@@ -560,7 +594,7 @@
           <li><b>Hosting y dominio configurados</b> a tu nombre (código 100% tuyo)</li>
           <li><b>Entrega en 7 días hábiles</b> (tú nos compartes textos y fotos)</li>
         </ul>
-        <a class="btn ghost full" href="#calculadora" onclick="seleccionarPlan('entrada')">Configurar en cotizador →</a>
+        <a class="btn ghost full" href="?plan=entrada#calculadora" data-ir="entrada">Configurar en cotizador →</a>
       </div>
 
       <div class="plan hot">
@@ -575,7 +609,7 @@
           <li><b>Google Business Profile + SEO para IA (llms.txt)</b></li>
           <li><b>Bonos:</b> Kit QR mostrador + Guión reseñas + 90 días hosting + garantía 10 días</li>
         </ul>
-        <a class="btn primary full" href="#calculadora" onclick="seleccionarPlan('activo')">Configurar Sistema Web Activo →</a>
+        <a class="btn primary full" href="?plan=activo#calculadora" data-ir="activo">Configurar Sistema Web Activo →</a>
       </div>
 
       <div class="plan">
@@ -590,7 +624,7 @@
           <li><b>Tablero mensual de leads</b> + optimización quincenal</li>
           <li><b>Garantía 60 días sin riesgo</b> + hosting premium incluido</li>
         </ul>
-        <a class="btn ghost full" href="#calculadora" onclick="seleccionarPlan('captacion')">Configurar Captación IA 360™ →</a>
+        <a class="btn ghost full" href="?plan=captacion#calculadora" data-ir="captacion">Configurar Captación IA 360™ →</a>
       </div>
 
     </div>
@@ -691,7 +725,7 @@
 
         <!-- Solo en celular: el total siempre a la vista -->
         <a class="calc-bar" href="#calc-summary">
-          <span class="calc-bar-txt"><small>Tu cotización</small><b id="calc-bar-num">Elige lo que necesitas</b></span>
+          <span class="calc-bar-txt"><small>Tu cotización<span id="calc-bar-iva" hidden>, más IVA</span></small><b id="calc-bar-num">Elige lo que necesitas</b></span>
           <span class="calc-bar-ver">Ver</span>
         </a>
 
@@ -884,10 +918,12 @@
             <div class="calc-total" id="calc-caja-pago">
               <span id="calc-t-pago">Una sola vez</span>
               <b id="calc-setup-total">$0</b>
+              <span class="calc-iva" id="calc-setup-iva"></span>
             </div>
             <div class="calc-total" id="calc-caja-mes">
               <span>Cada mes</span>
               <b id="calc-monthly-total">$0</b>
+              <span class="calc-iva" id="calc-monthly-iva"></span>
             </div>
           </div>
           <p class="calc-nota" id="calc-nota" hidden></p>
@@ -896,7 +932,8 @@
           <a class="btn primary full calc-cta" id="calc-cta" href="https://wa.me/5215644645574?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20VonoaWeb." target="_blank" rel="noopener">
             Mandar por WhatsApp →
           </a>
-          <a class="calc-form" id="calc-form" href="contacto.html">
+          <p class="calc-responde">Te contestamos en menos de 24 horas hábiles.</p>
+          <a class="calc-form" id="calc-form" href="contacto.html#contact-form">
             Prefiero el formulario →
           </a>
           <p class="calc-fine">Precios en pesos, más IVA. El precio final va por escrito antes de empezar.</p>
@@ -1015,6 +1052,7 @@
   function id(x){ return document.getElementById(x); }
   function num(el, attr){ return parseInt(el.getAttribute(attr), 10) || 0; }
   function pesos(n){ return '$' + n.toLocaleString('es-MX'); }
+  function conIva(n){ return pesos(Math.round(n * 1.16)) + ' con IVA'; }
   function marcado(grupo){ return document.querySelector('#calculadora input[name="' + grupo + '"]:checked'); }
 
   var agente = id('cb-chatbot'), seguir = id('cb-auto1');
@@ -1089,9 +1127,9 @@
     var r = ['Hola, armé esta cotización en vonoaweb.com:', ''];
     c.lineas.forEach(function(l){ r.push('• ' + l.nombre + ': ' + enTexto(l)); });
     r.push('');
-    if (c.pago) r.push('Una sola vez: ' + (c.desde ? 'desde ' : '') + pesos(c.pago));
-    if (c.mes) r.push('Cada mes: ' + pesos(c.mes));
-    r.push('Más IVA.', '', '¿Me ayudan a revisarla?');
+    if (c.pago) r.push('Una sola vez: ' + (c.desde ? 'desde ' : '') + pesos(c.pago) + ' más IVA (' + conIva(c.pago) + ')');
+    if (c.mes) r.push('Cada mes: ' + pesos(c.mes) + ' más IVA (' + conIva(c.mes) + ')');
+    r.push('', '¿Me ayudan a revisarla?');
     return r.join('\n');
   }
 
@@ -1129,24 +1167,48 @@
     id('calc-t-pago').textContent = 'Una sola vez' + (c.desde ? ', desde' : '');
     id('calc-setup-total').textContent = pesos(c.pago);
     id('calc-monthly-total').textContent = pesos(c.mes);
+    id('calc-setup-iva').textContent = conIva(c.pago);
+    id('calc-monthly-iva').textContent = conIva(c.mes);
 
     // La mitad al empezar aplica a páginas y sistemas; la instalación de la IA se paga al contratar
     escribe(id('calc-nota'), !c.proyecto ? '' : c.proyecto === c.pago
-      ? 'Empiezas con la mitad, ' + (c.desde ? 'desde ' : '') + pesos(c.pago / 2) + ', y el resto lo pagas al entregar.'
+      ? 'Empiezas con la mitad, ' + (c.desde ? 'desde ' : '') + conIva(c.pago / 2) + ', y el resto lo pagas al entregar.'
       : 'La página o el sistema lo pagas mitad al empezar y mitad al entregar.');
     escribe(id('calc-tip'), c.consejo);
 
+    id('calc-bar-iva').hidden = !c.lineas.length;
     id('calc-bar-num').textContent = !c.lineas.length ? 'Elige lo que necesitas'
       : [c.pago ? (c.desde ? 'desde ' : '') + pesos(c.pago) : '', c.mes ? pesos(c.mes) + ' al mes' : ''].filter(Boolean).join(' + ');
     id('calc-cta').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(mensaje(c));
+    // El botón verde flotante lo crea site.js: en esta página manda la misma cotización
+    var fab = id('wa-fab');
+    if (fab) fab.href = id('calc-cta').href;
   }
 
-  document.querySelector('#calculadora .calc-options').addEventListener('change', pinta);
+  // Qué marca la gente y si manda su cotización: a GA4 y a Clarity, sin datos personales.
+  // content_type y content_id se pueden consultar en GA4 sin dar de alta nada.
+  function registra(evento, como){
+    var nombres = actual.lineas.filter(function(l){ return !l.resta; }).map(function(l){ return l.nombre; });
+    if (!nombres.length) return;
+    window.gtag('event', evento, { content_type: como, content_id: nombres.join(' + ').slice(0, 100), una_vez: actual.pago, al_mes: actual.mes });
+    if (typeof window.clarity === 'function') {
+      window.clarity('event', evento);
+      window.clarity('set', evento, evento === 'cotizador_enviar' ? como : nombres);
+    }
+  }
+  id('calc-cta').addEventListener('click', function(){ registra('cotizador_enviar', 'whatsapp'); });
+  document.addEventListener('click', function(e){ if (e.target.closest('#wa-fab')) registra('cotizador_enviar', 'boton verde'); });
+
+  document.querySelector('#calculadora .calc-options').addEventListener('change', function(e){
+    pinta();
+    if (e.target.checked && num(e.target, 'data-setup') + num(e.target, 'data-monthly')) registra('cotizador_opcion', 'cotizador');
+  });
   // Al volver con "Atrás", el navegador conserva lo marcado: se vuelve a sumar
   window.addEventListener('pageshow', pinta);
 
   // El formulario de contacto recibe la cotización ya escrita
   id('calc-form').addEventListener('click', function(){
+    registra('cotizador_enviar', 'formulario');
     try {
       if (actual.lineas.length) sessionStorage.setItem('vw_cotizacion', JSON.stringify({ texto: mensaje(actual), servicio: actual.servicio }));
       else sessionStorage.removeItem('vw_cotizacion');
@@ -1169,15 +1231,48 @@
     document.querySelector('#calculadora input[name="sistema"][value="' + (p.sistema || '0') + '"]').checked = true;
     opcionales.forEach(function(cb){ cb.checked = (p.mas || []).indexOf(cb) !== -1; });
     pinta();
-    window.scrollTo({ top: id('calculadora').offsetTop - 80, behavior: 'smooth' });
   };
+  // Baja hasta el grupo de la primera opción marcada (en celular, debajo del total fijo)
+  function baja(comoBaja){
+    var opcion = [marcado('web'), marcado('sistema')].concat(opcionales).filter(function(x){
+      return x.checked && num(x, 'data-setup') + num(x, 'data-monthly');
+    })[0];
+    if (!opcion) return;
+    var margen = 92 + document.querySelector('.calc-bar').offsetHeight;
+    window.scrollTo({ top: opcion.closest('.calc-cat').getBoundingClientRect().top + window.scrollY - margen, behavior: comoBaja });
+  }
+  function alCotizador(plan, origen){ window.seleccionarPlan(plan); baja('smooth'); registra('cotizador_opcion', origen); }
+  document.querySelectorAll('[data-ir]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); alCotizador(a.getAttribute('data-ir'), a.closest('.atajos') ? 'atajo' : 'plan'); });
+  });
+
+  // Los botones flotantes viven en la parte baja: se esconden solo cuando el cotizador pasa por ahí
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(v){
+      document.body.classList.toggle('cotizando', v[v.length - 1].isIntersecting);
+    }, { rootMargin: '-82% 0px 0px 0px' }).observe(document.querySelector('#calculadora .calc-layout'));
+  }
 
   var plan = new URLSearchParams(window.location.search).get('plan');
-  if (plan) window.seleccionarPlan(plan); else pinta();
+  if (plan) {
+    window.seleccionarPlan(plan);
+    // El navegador salta solo a #calculadora al terminar de cargar. Después de eso se baja
+    // hasta la opción marcada, salvo que la persona ya se haya movido por su cuenta.
+    var semovio = false;
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(t){
+      window.addEventListener(t, function(){ semovio = true; }, { passive: true, once: true });
+    });
+    function llega(){ if (!semovio) baja('instant'); }
+    window.addEventListener('load', function(){
+      setTimeout(llega, 60);
+      // La letra definitiva puede mover la página unos pixeles
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ setTimeout(llega, 120); });
+    });
+  } else pinta();
 })();
 </script>
 
-<script src="site.js?v=10" defer></script>
+<script src="site.js?v=11" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
   <script>

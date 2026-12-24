@@ -337,6 +337,8 @@ a.gr-card p{font-size:14px;color:#D4DDEF;line-height:1.7;flex:1;margin:0}
 .form .btn{grid-column:1 / -1;margin-top:4px}
 .form .fine{grid-column:1 / -1;font-size:12px;color:var(--fg-muted);margin:0;text-align:center}
 .form .fine a{color:var(--vw-cyan);text-decoration:underline}
+.form-pista{grid-column:1 / -1;margin:-6px 0 0;font-size:13px;line-height:1.5;color:#B6C2D8}
+.form-nota{grid-column:1 / -1;margin:0;padding:12px 14px;border-radius:10px;background:rgba(46,233,185,.08);border:1px solid rgba(46,233,185,.25);font-size:14px;line-height:1.5;color:#E6EDF9}
 .form.sent{display:block;text-align:center;padding:56px 32px}
 .form.sent .check{width:60px;height:60px;border-radius:50%;background:var(--vw-gradient);color:#07102a;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 20px;font-weight:700}
 
@@ -558,7 +560,8 @@ body.menu-open #wa-fab,body.menu-open #quote-fab,body.menu-open #vonoa-root,body
 
   /* Nav */
   .links{display:none}
-  .burger{display:flex}
+  /* A la orilla derecha, al alcance del pulgar y con 44px para tocarlo */
+  .burger{display:flex;margin:-6px -11px -6px auto;padding:14px 11px}
   .cta-sm{display:none}
 
   /* Plans */
@@ -594,7 +597,8 @@ body.menu-open #wa-fab,body.menu-open #quote-fab,body.menu-open #vonoa-root,body
   .f-bot{flex-direction:column;gap:8px;text-align:center}
 
   /* Form */
-  .form{grid-template-columns:1fr}
+  /* minmax(0,…): las listas con textos largos sacaban el formulario 10px de la pantalla */
+  .contact-grid,.form{grid-template-columns:minmax(0,1fr)}
   .form label.full{grid-column:1}
   .form .btn{grid-column:1}
   .form .fine{grid-column:1}

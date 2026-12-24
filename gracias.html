@@ -69,7 +69,7 @@
     dataLayer.push({ event: 'form_submit_contacto', form_name: 'contacto_vonoaweb',
       servicio: lead.servicio || '', presupuesto: lead.presupuesto || '', via: 'envio_tradicional' });
     fbq('track', 'Lead', { content_name: lead.servicio || 'contacto_general' });
-    gtag('event', 'generate_lead', { servicio: lead.servicio || '' });
+    gtag('event', 'generate_lead', { servicio: lead.servicio || '', con_cotizacion: lead.cotizacion || 'no' });
     gtag('event', 'conversion', { send_to: 'AW-10804436682/0icSCKGEqtUcEMq9-p8o' });
   })();
   </script>

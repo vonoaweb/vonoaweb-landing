@@ -58,7 +58,7 @@
   <link rel="preload" as="image" href="assets/voni-cut-800.webp"
     imagesrcset="assets/voni-cut-400.webp 400w, assets/voni-cut-800.webp 800w" imagesizes="380px"
     media="(min-width: 901px)">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=17">
   <!-- Las dos fuentes de la primera pantalla se piden desde el inicio: si llegan
        despues, el navegador vuelve a acomodar toda la pagina (~280 ms en un
        celular lento). Solo las de alfabeto latino: las "-ext" no se usan aqui. -->
@@ -1228,10 +1228,11 @@
         </ul>
       </div>
       <form class="form" id="contact-form">
-        <label><span>Nombre</span><input name="name" required placeholder="Tu nombre"></label>
-        <label><span>Negocio</span><input name="biz" placeholder="Nombre de tu negocio"></label>
-        <label><span>Correo</span><input name="email" type="email" required placeholder="tu@email.com"></label>
-        <label><span>WhatsApp</span><input name="phone" type="tel" inputmode="tel" placeholder="33 1234 5678"></label>
+        <label><span>Nombre</span><input name="name" required autocomplete="name" placeholder="Tu nombre"></label>
+        <label><span>Negocio</span><input name="biz" autocomplete="organization" placeholder="Nombre de tu negocio"></label>
+        <label><span>WhatsApp</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="33 1234 5678"></label>
+        <label><span>Correo</span><input name="email" type="email" autocomplete="email" placeholder="tu@email.com"></label>
+        <p class="form-pista">Con tu WhatsApp o tu correo basta.</p>
         <label><span>Servicio de interés</span>
           <select name="service">
             <option value="">Selecciona...</option>
@@ -1375,7 +1376,7 @@
 
   <!-- ======= CHATBOT IA: vive en /vona-chat.js (una sola version para todo el sitio) ======= -->
   <script src="/vona-chat.js?v=6" defer></script>
-  <script src="site.js?v=10" defer></script>
+  <script src="site.js?v=11" defer></script>
   <script src="roi-calc.js?v=3" defer></script>
 
   <!-- All tracking: loads on first user interaction OR after 3s (whichever first) -->
