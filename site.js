@@ -489,7 +489,7 @@
   var css = document.createElement('style');
   css.textContent =
     '#wa-fab{position:fixed;left:20px;bottom:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9998;display:flex;align-items:center;gap:9px;' +
-    'background:#25D366;color:#fff;text-decoration:none;padding:11px 17px 11px 12px;border-radius:50px;' +
+    'background:#25D366;color:#07102A;text-decoration:none;padding:11px 17px 11px 12px;border-radius:50px;' +
     'font-family:inherit;font-weight:700;font-size:14px;line-height:1;box-shadow:0 6px 20px rgba(37,211,102,.42);' +
     'transition:opacity .22s ease,transform .22s ease,box-shadow .2s ease}' +
     /* El latido es un aro aparte que solo cambia de tamano y transparencia: lo mueve
@@ -514,7 +514,7 @@
   a.target = '_blank';
   a.rel = 'noopener noreferrer';
   a.setAttribute('aria-label', 'Escríbenos por WhatsApp');
-  a.innerHTML = '<svg viewBox="0 0 32 32" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.5 2 7.8L.4 31.6l8.1-2.1a15.4 15.4 0 0 0 7.5 1.9c8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.7 12.7 0 0 1-2-6.8C3.2 8.8 8.9 3.2 16 3.2c3.4 0 6.6 1.3 9 3.7a12.6 12.6 0 0 1 3.7 9c0 7.1-5.7 12.8-12.7 12.8zm7-9.5c-.4-.2-2.3-1.1-2.6-1.3-.3-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.4 3.6 1.5 3.8c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/></svg>' +
+  a.innerHTML = '<svg viewBox="0 0 32 32" fill="#07102A" xmlns="http://www.w3.org/2000/svg"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.5 2 7.8L.4 31.6l8.1-2.1a15.4 15.4 0 0 0 7.5 1.9c8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.7 12.7 0 0 1-2-6.8C3.2 8.8 8.9 3.2 16 3.2c3.4 0 6.6 1.3 9 3.7a12.6 12.6 0 0 1 3.7 9c0 7.1-5.7 12.8-12.7 12.8zm7-9.5c-.4-.2-2.3-1.1-2.6-1.3-.3-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.4 3.6 1.5 3.8c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/></svg>' +
     '<span>Escríbenos</span>';
   document.body.appendChild(a);
   if (hasHero) {
