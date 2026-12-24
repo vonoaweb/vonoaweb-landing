@@ -52,7 +52,7 @@
     '',
     'PRICING (all USD):',
     '- Conversion Website Sprint: $2,500 one-time (up to 6 pages, done-for-you English copywriting, 60-sec quote qualifier, Local + AI Search SEO, 14-day launch guarantee).',
-    '- Zero-Leak Site + Bilingual AI Receptionist (Most Popular): $4,500 setup + $495/month (everything in Sprint + 24/7 EN/ES AI lead qualifier on site & WhatsApp/SMS + 60-day performance guarantee).',
+    '- Zero-Leak Site + Bilingual AI Receptionist (recommended): $4,500 setup + $495/month (everything in Sprint + 24/7 EN/ES AI lead qualifier on site & WhatsApp/SMS + 60-day performance guarantee).',
     '- E-commerce & Custom Web Apps: from $7,500. Care & SEO Retainers: $650–$1,250/month.',
     '- Terms: 50% up front, 50% at launch (Card, wire, PayPal or Wise). 100% code & domain ownership.',
     '',

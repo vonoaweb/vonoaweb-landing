@@ -22,7 +22,7 @@ En pesos mexicanos (MXN), IVA no incluido, sin contratos forzosos. Los precios v
 Sistemas web de pago único (100% propiedad del cliente, sin contratos forzosos):
 
 - Landing Express, $5,900 MXN: 1 página / hasta 3 secciones, diseño responsivo rápido, botón de WhatsApp y SEO base (el cliente entrega textos y fotos; entrega en 7 días hábiles).
-- Sistema Web Activo (★ Más elegido), $9,900 MXN: entrevista de 25 min con redacción de copy 100% incluida, hasta 5 secciones/páginas (móvil >90 PageSpeed), cotizador/pre-calificador a WhatsApp, optimización Google Business Profile + SEO para IA (llms.txt + Schema), Kit QR mostrador + guión reseñas + 90 días hosting administrado. Garantía de entrega en 10 días hábiles (-$500/día si hay atraso).
+- Sistema Web Activo (recomendado), $9,900 MXN: entrevista de 25 min con redacción de copy 100% incluida, hasta 5 secciones/páginas (móvil >90 PageSpeed), cotizador/pre-calificador a WhatsApp, optimización Google Business Profile + SEO para IA (llms.txt + Schema), Kit QR mostrador + guión reseñas + 90 días hosting administrado. Garantía de entrega en 10 días hábiles (-$500/día si hay atraso).
 - Tienda E-commerce Completa, desde $14,900 MXN: tienda WooCommerce o Shopify con pasarelas de pago, SEO técnico y analíticas.
 
 Inteligencia artificial, automatización y continuidad (instalación más mensualidad, sin plazo forzoso):
