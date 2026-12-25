@@ -27,8 +27,8 @@ Sistemas web de pago único (100% propiedad del cliente, sin contratos forzosos)
 
 Inteligencia artificial, automatización y continuidad (instalación más mensualidad, sin plazo forzoso):
 
-- Sistema Captación IA 360™, $14,900 MXN de instalación + $3,500 MXN al mes: todo el Sistema Web Activo (100% propiedad del cliente) + Agente Comercial IA 24/7 en WhatsApp Business y Web (hasta 1,000 conversaciones/mes) + seguimiento automático 24h y 72h + tablero mensual de leads + garantía de 60 días sin riesgo.
-- Módulo Asistente IA (para sitios existentes), $4,999 de instalación + $2,999 al mes: agente IA 24/7 en WhatsApp + Web (hasta 1,000 conversaciones/mes).
+- Sistema Captación IA 360™, $14,900 MXN de instalación + $3,500 MXN al mes: todo el Sistema Web Activo (100% propiedad del cliente) + Agente Comercial IA 24/7 en WhatsApp Business y Web (hasta 1,000 conversaciones/mes) + seguimiento automático 24h y 72h + tablero mensual de leads + garantía de 90 días sin riesgo.
+- Módulo Asistente IA (para sitios existentes), $4,999 de instalación + $2,999 al mes: agente IA 24/7 en WhatsApp + Web (hasta 1,000 conversaciones/mes). El seguimiento a las 24 y 72 horas se contrata aparte.
 - Automatización de procesos, $2,999 de instalación + $1,999 al mes por flujo: seguimiento a prospectos y cotizaciones automáticas.
 - Plan Cuidado & Google Maps, $1,490 MXN al mes: hosting administrado, seguridad, respaldos y actualización de ficha Google.
 - SEO para IA (GEO), $2,999 MXN al mes por sitio: posicionamiento para aparecer recomendado en ChatGPT, Gemini, Meta AI, Copilot y Perplexity.
@@ -89,4 +89,4 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 
 ## English
 
-- [English site](https://vonoaweb.com/en/): senior nearshore web design and bilingual AI studio in Mexico working on US Central Time for SMBs in the US and Canada. Prices in USD: Conversion Website Sprint $2,500 one-time (14-day launch guarantee, done-for-you copywriting, 100% ownership), Zero-Leak Site + Bilingual AI Receptionist $4,500 setup + $495/month (60-day performance guarantee), E-commerce & Custom Web Apps from $7,500, Care & SEO Retainers $650–$1,250/month.
+- [English site](https://vonoaweb.com/en/): senior nearshore web design and bilingual AI studio in Mexico working on US Central Time for SMBs in the US and Canada. Prices in USD: Conversion Website Sprint $2,500 one-time (14-day launch guarantee, done-for-you copywriting, 100% ownership), Zero-Leak Site + Bilingual AI Receptionist $4,500 setup + $495/month (90-day performance guarantee), E-commerce & Custom Web Apps from $7,500, Care & SEO Retainers $650–$1,250/month.

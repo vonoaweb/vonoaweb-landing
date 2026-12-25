@@ -7,7 +7,7 @@
   <!-- ── INICIO ── -->
   <url>
     <loc>https://vonoaweb.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   <!-- ── LANDING EN INGLES (mercado US/CA) ── -->
   <url>
     <loc>https://vonoaweb.com/en/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -31,7 +31,7 @@
   <!-- ── PAGINAS DE SERVICIO DEDICADAS ── -->
   <url>
     <loc>https://vonoaweb.com/chatbot-whatsapp-ia.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,7 +44,7 @@
 
   <url>
     <loc>https://vonoaweb.com/software-a-la-medida.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
