@@ -3,8 +3,6 @@
 # recomienden. No agregar bloqueos por bot sin revisar ese objetivo.
 # Resumen para modelos de lenguaje: https://vonoaweb.com/llms.txt
 User-agent: *
-Allow: /
-
 # Bloquear archivos que no son contenido web.
 # El CSS NO se bloquea: Google lo necesita para ver la pagina como un visitante.
 Disallow: /*.py$
@@ -20,6 +18,14 @@ Disallow: /update_*
 Disallow: /read_*
 Disallow: /take_*
 Disallow: /convert_*
+# Bloquear endpoints internos de Cloudflare/API y carpetas privadas o no indexables
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /social/
+Disallow: /descargas/
+Disallow: /cuota-clara/
+Disallow: /qr/
+Allow: /
 
 # Sitemaps
 Sitemap: https://vonoaweb.com/sitemap.xml
