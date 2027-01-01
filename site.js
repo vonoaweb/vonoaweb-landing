@@ -518,7 +518,8 @@
     /* Crece unos 12px por lado, igual que la sombra de antes: en la pastilla de
        escritorio (~140x46) eso es 1.17 a lo ancho y 1.52 a lo alto. */
     '@keyframes waPulse{0%{transform:scale(1);opacity:1}70%{transform:scale(1.17,1.52);opacity:0}100%{transform:scale(1);opacity:0}}' +
-    '@media(max-width:600px){#wa-fab span{display:none}#wa-fab{left:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:13px;border-radius:50%}' +
+    '@media(max-width:600px){#wa-fab{left:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}}' +
+    '@media(max-width:1559px){#wa-fab span{display:none}#wa-fab{padding:13px;border-radius:50%}' +
     '@keyframes waPulse{0%{transform:scale(1);opacity:1}70%{transform:scale(1.48);opacity:0}100%{transform:scale(1);opacity:0}}}' +
     '@media (prefers-reduced-motion:reduce){#wa-fab::before{animation:none;opacity:0}}';
   document.head.appendChild(css);

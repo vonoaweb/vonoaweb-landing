@@ -85,6 +85,7 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 - [Wabit Seguros](https://wabit.com.mx/): broker de seguros de gastos médicos en la Ciudad de México, con cotizador de 60 segundos a WhatsApp.
 - [KROL Edificación Estructural](https://kroledificacion.com/): constructora en Guadalajara especializada en estructuras de concreto y obra industrial.
 - [Unidad de Alta Especialidad en Cabeza y Cuello](https://unidaddecabezaycuello.com/): unidad médica en Tepatitlán, Jalisco, con agenda de citas en línea.
+- [Azul de Metileno México](https://azuldemetileno.com.mx/): tienda en línea en WooCommerce con envíos a todo México.
 - [Talent Connect](https://talent-connect.com.mx/): agencia de reclutamiento en Guadalajara.
 - [The Omar Omega](https://omaromega.com/): press kit (EPK) one-page para artista musical.
 
