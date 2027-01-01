@@ -24,7 +24,7 @@
     '',
     'SOBRE VONOAWEB:',
     '- Estudio en Zapopan / Guadalajara con +10 años en UX/UI e ingeniería web (Fernando González, Robert Lint y Karina Cruz).',
-    '- Proyectos reales: Casa Hidalgo (bilingüe 3D), Wabit Seguros (cotizador 60s), KROL Edificación, CIAPSA, LuBlend, Reciclaje y Pipas de la Costa, Ye6 Otay (San Diego) y Jesas Cleaning Service (Canadá). No inventes clientes ni cifras.',
+    '- Proyectos reales: Casa Hidalgo (bilingüe 3D), Wabit Seguros (cotizador 60s), KROL Edificación, CIAPSA, Unidad de Cabeza y Cuello (agenda de citas), Talent Connect (reclutamiento), Reciclaje y Pipas de la Costa, Ye6 Otay (San Diego) y Jesas Cleaning Service (Canadá). No inventes clientes ni cifras.',
     '- Horario: lunes a viernes, 9:00 a 18:00 (hora centro). Entregas desde 7 a 10 días hábiles.',
     '',
     'OFERTA Y PRECIOS (MXN, + IVA):',

@@ -75,7 +75,6 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 ## Sitios de clientes en línea
 
 - [Ye6 Otay](https://ye6otay.com/): almacenaje, estacionamiento de tráileres y cross-docking en Otay Mesa, San Diego. Sitio bilingüe.
-- [LuBlend](https://lublend.com/): tienda en línea de mezclas gourmet para bebidas (WooCommerce).
 - [Reciclaje de la Costa](https://reciclajedelacosta.com/): gestión integral de residuos para empresas.
 - [Desazolves de la Costa](https://desazolvesdelacosta.com/): desazolves, fosas sépticas y pipas para clientes públicos y privados.
 - [Pipas de la Costa](https://pipasdelacosta.com/): suministro de agua en pipas, llenado de cisternas y riego industrial.
@@ -85,6 +84,8 @@ Inteligencia artificial, automatización y continuidad (instalación más mensua
 - [Casa Hidalgo](https://casahidalgo.art/): medallas de colección con leyendas de México (Ciudad de México). Sitio bilingüe.
 - [Wabit Seguros](https://wabit.com.mx/): broker de seguros de gastos médicos en la Ciudad de México, con cotizador de 60 segundos a WhatsApp.
 - [KROL Edificación Estructural](https://kroledificacion.com/): constructora en Guadalajara especializada en estructuras de concreto y obra industrial.
+- [Unidad de Alta Especialidad en Cabeza y Cuello](https://unidaddecabezaycuello.com/): unidad médica en Tepatitlán, Jalisco, con agenda de citas en línea.
+- [Talent Connect](https://talent-connect.com.mx/): agencia de reclutamiento en Guadalajara.
 - [The Omar Omega](https://omaromega.com/): press kit (EPK) one-page para artista musical.
 
 ## English
