@@ -27,6 +27,28 @@
     var barCost = root.querySelector('[data-bar-cost]');
     var cta = root.querySelector('[data-roi-cta]');
 
+    // Si la mensualidad cuesta mas de lo que se recupera, se dice tal cual.
+    var pay = root.querySelector('.roi-payback');
+    var aviso = null;
+    if (pay) {
+      aviso = document.createElement('div');
+      aviso.className = 'roi-payback roi-aviso';
+      aviso.hidden = true;
+      aviso.textContent = isUsd
+        ? 'At these numbers, the monthly care costs more than you would recover. A website without the AI assistant is a better first step.'
+        : 'Con estos números, la mensualidad cuesta más de lo que recuperarías. Te conviene empezar solo con una página con botón de WhatsApp, desde $5,900 MXN.';
+      pay.parentNode.insertBefore(aviso, pay.nextSibling);
+    }
+    var ctaTxt = cta ? cta.textContent : '';
+    var estimate = '';
+    if (cta && isUsd) {
+      cta.addEventListener('click', function () {
+        var msgEl = document.querySelector('#contact-form-en [name="msg"]');
+        // Solo escribe si esta vacio o si trae una estimacion anterior de aqui mismo.
+        if (msgEl && (!msgEl.value.trim() || msgEl.value.indexOf('ROI calculator estimate:') === 0)) msgEl.value = estimate;
+      });
+    }
+
     function fmt(n) {
       return '$' + Math.round(n).toLocaleString(isUsd ? 'en-US' : 'es-MX') + (isUsd ? ' USD' : ' MXN');
     }
@@ -36,12 +58,13 @@
       var ticket = parseInt(inTicket.value, 10) || 0;
       var missPct = parseInt(inMiss.value, 10) || 0;
 
-      // Estimacion conservadora: de las consultas enfriadas por demora (>15 min / noche),
+      // Supuesto de la estimacion: de las consultas enfriadas por demora (>15 min / noche),
       // un 22% se cierra cuando se atiende en <30 seg con pre-calificacion.
       var coldLeads = Math.max(1, Math.round(msgs * (missPct / 100)));
-      var recoveredSales = Math.max(1, Math.round(coldLeads * 0.22));
-      var monthlyLoss = recoveredSales * ticket;
+      // Sin redondear a clientes enteros: antes contaba como 1 venta hasta 0.4 y el monto brincaba.
+      var monthlyLoss = coldLeads * 0.22 * ticket;
       var yearlyLoss = monthlyLoss * 12;
+      var conviene = monthlyLoss >= planMonthly;
       var clientsToPay = Math.max(1, Math.ceil(planMonthly / Math.max(1, ticket)));
 
       if (outMsgs) outMsgs.textContent = msgs.toLocaleString(isUsd ? 'en-US' : 'es-MX');
@@ -58,23 +81,25 @@
 
       if (barLoss && barCost) {
         var maxV = Math.max(monthlyLoss, planMonthly, 1);
-        barLoss.style.width = Math.max(18, Math.round((monthlyLoss / maxV) * 100)) + '%';
-        barCost.style.width = Math.max(8, Math.round((planMonthly / maxV) * 100)) + '%';
+        barLoss.style.width = Math.max(3, Math.round((monthlyLoss / maxV) * 100)) + '%';
+        barCost.style.width = Math.max(3, Math.round((planMonthly / maxV) * 100)) + '%';
       }
 
+      if (pay) { pay.hidden = !conviene; aviso.hidden = conviene; }
+      inMsgs.setAttribute('aria-valuetext', msgs + (isUsd ? ' inquiries per month' : ' consultas al mes'));
+      inTicket.setAttribute('aria-valuetext', fmt(ticket));
+      inMiss.setAttribute('aria-valuetext', missPct + '%');
+
       if (cta) {
+        cta.textContent = conviene ? ctaTxt : (isUsd ? 'See what fits me · Free quote →' : 'Ver qué me conviene · WhatsApp →');
         if (isUsd) {
-          cta.addEventListener('click', function () {
-            var msgEl = document.querySelector('#contact-form-en [name="msg"]');
-            if (msgEl && !msgEl.value.trim()) {
-              msgEl.value = 'ROI calculator estimate: ~' + msgs + ' inquiries/mo, avg job ' + fmt(ticket) +
-                ', ~' + missPct + '% after-hours/slow replies (~' + fmt(monthlyLoss) + '/mo left on the table).';
-            }
-          }, { once: true });
+          estimate = 'ROI calculator estimate: ~' + msgs + ' inquiries/mo, avg job ' + fmt(ticket) +
+            ', ~' + missPct + '% after-hours/slow replies (~' + fmt(monthlyLoss) + '/mo left on the table).';
         } else {
           var txt = 'Hola, usé la calculadora en vonoaweb.com: recibimos ~' + msgs +
             ' consultas/mes, nuestro ticket promedio es de ' + fmt(ticket) +
-            ' y calculamos ~' + fmt(monthlyLoss) + '/mes en ventas enfriadas. Quiero agendar mi diagnóstico de 15 min.';
+            ' y calculamos ~' + fmt(monthlyLoss) + '/mes en ventas enfriadas. ' +
+            (conviene ? 'Quiero agendar mi diagnóstico de 15 min.' : '¿Qué me conviene para empezar?');
           cta.href = 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(txt);
         }
       }
